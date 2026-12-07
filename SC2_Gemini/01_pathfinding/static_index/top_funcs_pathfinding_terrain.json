@@ -1,0 +1,2920 @@
+[
+  {
+    "func_va": "0x1400e5f50",
+    "func_size": 102768,
+    "unique_string_hits": 94,
+    "strings": [
+      "AIAttackWaveAddWaypoint",
+      "AIAttackWaveClearWaypoints",
+      "AIAttackWaveSetTargetGatherD",
+      "AIAttackWaveSetTargetRegion",
+      "AIGetBestCreepSpot",
+      "AIGetBuildingPlacement",
+      "AIGetGatherDefLocation",
+      "AILaneWaypointAdd",
+      "AILaneWaypointCalcClosestDataForLane",
+      "AILaneWaypointClearAll",
+      "AILaneWaypointConvertPointToWaydist",
+      "AILaneWaypointConvertWaydistOffsetToPoint",
+      "AILaneWaypointGetCalcDataClosestDist",
+      "AILaneWaypointGetCalcDataClosestPoint",
+      "AILaneWaypointGetCalcDataClosestWaypointIndex",
+      "AILaneWaypointGetCalcDataSecondWaypointIndex",
+      "AILaneWaypointGetClosestLane",
+      "AILaneWaypointGetWaypointPosWithOffset",
+      "AIPathingCostMap",
+      "AIPathingCostUnit",
+      "AIPlacementNearbyFindTest",
+      "AIResetBullyRebuildCountsInRegion",
+      "AISetCreepBuilding",
+      "AISetGroupForceMover",
+      "AISetUnitForceMover"
+    ]
+  },
+  {
+    "func_va": "0x1400acbc0",
+    "func_size": 75353,
+    "unique_string_hits": 70,
+    "strings": [
+      "Creep",
+      "CreepEngulfmentStart",
+      "CreepEngulfmentStartTransition",
+      "CreepEngulfmentStop",
+      "CreepEngulfmentStopTransition",
+      "HerdLevel",
+      "HerdSpeed",
+      "Mover",
+      "MoverArrived",
+      "MoverMove",
+      "MoverSetAcceleration",
+      "MoverSetDeceleration",
+      "MoverSetDestination2D",
+      "MoverSetDestinationFrom",
+      "MoverSetDestinationH",
+      "MoverSetDestinationZ",
+      "MoverSetSpeed",
+      "MoverSetSpeedMax",
+      "MoverStop",
+      "MoverStopNow",
+      "MoverStopped",
+      "PhysicsClothCollisionVolumeSetLink",
+      "PhysicsImpactTerrainReject",
+      "PhysicsImpactTerrainValidate",
+      "QueryRegion"
+    ]
+  },
+  {
+    "func_va": "0x1402a0590",
+    "func_size": 177536,
+    "unique_string_hits": 54,
+    "strings": [
+      "BoostedCliffLevel",
+      "CFlagArray<e_cliffLevelCompareCount>",
+      "CFootprintLink",
+      "CHerdNodeLink",
+      "CTerrainLink",
+      "CliffLevelFlags",
+      "CliffTests",
+      "ContainerTerrainSquibMap",
+      "ContainerTerrainSquibModel",
+      "ContainerTerrainSquibSound",
+      "CreepEngulfmentModel",
+      "CreepHeightClass",
+      "CreepHeightClasses",
+      "CreepRateGrow",
+      "CreepRateShrink",
+      "CreepRates",
+      "DamageTerrainSquibMap",
+      "DamageTerrainSquibModel",
+      "DamageTerrainSquibSound",
+      "DistanceMaxFromTerrainToCreate",
+      "EActorRegionFlag",
+      "EActorSiteOpTerrainAndWaterFlag",
+      "EActorTerrainDeformerFlag",
+      "EActorTerrainSquibVisualFlag",
+      "ECliffLevelCompare"
+    ]
+  },
+  {
+    "func_va": "0x1404827d0",
+    "func_size": 19149,
+    "unique_string_hits": 29,
+    "strings": [
+      "CCliffLink",
+      "CTerrainTexLink",
+      "CliffSets",
+      "CreepBaseNormalMapTileValue",
+      "CreepBaseSpecularMap",
+      "CreepBaseTexture",
+      "CreepBaseTextureTileValue",
+      "CreepDiffuseColorTint",
+      "CreepEdgeNormalMap",
+      "CreepEdgeNormalMapMinRampThreshold",
+      "CreepEdgeNormalMapTileValue",
+      "CreepGroundNormalBlend",
+      "CreepHeightMap",
+      "CreepHeightMapStrength",
+      "CreepNoiseMap",
+      "CreepNoiseSpeed",
+      "CreepNoiseStrength",
+      "CreepNoiseTiling",
+      "CreepOpaqueAlphaThreshold",
+      "CreepSettingsArray",
+      "CreepTextureRotation",
+      "CreepTranslucentMaxThreshold",
+      "CreepTranslucentMinThreshold",
+      "CreepTranslucentPassEmissiveFactor",
+      "CreepTranslucentPassTint"
+    ]
+  },
+  {
+    "func_va": "0x14143f5c0",
+    "func_size": 1802,
+    "unique_string_hits": 28,
+    "strings": [
+      "TerrainAlphaMask",
+      "TerrainDoodad",
+      "b_creepEnabled",
+      "b_iCreepOutputMode",
+      "b_iCreepPass",
+      "b_iCreepUseGroundNormalMap",
+      "b_iTriPlanarCreep",
+      "p_InvCreepTextureRotation",
+      "p_cCreepAdditiveColor",
+      "p_cCreepDiffuseTintColor",
+      "p_fCreepOpaqueAlphaThreshold",
+      "p_sCreepDiffuseColor",
+      "p_sCreepEdgeNormalMapAndAlphaMultiplier",
+      "p_sCreepGameCoverage",
+      "p_sCreepGroundNormalMap",
+      "p_sCreepInteriorNormalMap",
+      "p_sCreepSpecularMask",
+      "p_sTerrainDiffuse",
+      "p_sTerrainNormal",
+      "p_vCreepBaseNormalMapTiling",
+      "p_vCreepBaseTextureTiling",
+      "p_vCreepEdgeNormalMapTiling",
+      "p_vCreepHeightRamp",
+      "p_vCreepTextureRotation",
+      "p_vCreepTransparentRampConstants"
+    ]
+  },
+  {
+    "func_va": "0x1403de160",
+    "func_size": 70467,
+    "unique_string_hits": 20,
+    "strings": [
+      "CancelPlacementModeButtonFace",
+      "ENydusRegion",
+      "PlacementColorBlindDefaultColor",
+      "PlacementColorBlindErrorColor",
+      "PlacementColorBlindWarningColor",
+      "PlacementDisplayBonusRadius",
+      "PlacementDisplayMinimumRadius",
+      "PlacementErrorColor",
+      "PlacementGridDimensions",
+      "PlacementPerfectColor",
+      "PlacementWarningColor",
+      "PossibleEnemyPlacementPingColor",
+      "PossibleEnemyPlacementPingDuration",
+      "PossibleEnemyPlacementPingModel",
+      "RegionNameSize",
+      "SRegionUrlList",
+      "WayPointLineWidth",
+      "WayPointMultiUnitFadeAlpha",
+      "WayPointMultiUnitFadePoint",
+      "WayPointTileLength"
+    ]
+  },
+  {
+    "func_va": "0x1403ad3d0",
+    "func_size": 94164,
+    "unique_string_hits": 19,
+    "strings": [
+      "CMoverLink",
+      "CreepFlags",
+      "EEffectCreepFlag",
+      "EHeightMap",
+      "EMoverPatternType",
+      "HeightMap",
+      "MoverExecuteJump",
+      "MoverExecutePattern",
+      "MoverExecuteRange",
+      "MoverRollingJump",
+      "MoverRollingPattern",
+      "Movers",
+      "PlacementArc",
+      "PlacementAround",
+      "PlacementMinDistance",
+      "PlacementRange",
+      "ReturnMovers",
+      "SEffectMover",
+      "UnCreep"
+    ]
+  },
+  {
+    "func_va": "0x140495700",
+    "func_size": 69137,
+    "unique_string_hits": 19,
+    "strings": [
+      "AlliedPushPriority",
+      "AttackSpeedMultiplierCreep",
+      "BoostedCliffLevel",
+      "CFootprintLink",
+      "CMoverLink",
+      "DeadFootprint",
+      "EHeightMap",
+      "EnergyRegenRateCreep",
+      "Footprint",
+      "FormationRank",
+      "LifeRegenRateCreep",
+      "Mover",
+      "PlacementFootprint",
+      "PushPriority",
+      "SeparationRadius",
+      "ShieldRegenRateCreep",
+      "SpeedBonusCreep",
+      "SpeedMultiplierCreep",
+      "TCliffLevel"
+    ]
+  },
+  {
+    "func_va": "0x14140a5a0",
+    "func_size": 11386,
+    "unique_string_hits": 16,
+    "strings": [
+      "SSAOBlockerLookup",
+      "TerrainTextureHiResCacheSize",
+      "TerrainTextureLowResCacheSize",
+      "TerrainTextureSize",
+      "creepQuality",
+      "creepUseGroundNormalTexture",
+      "creepnormalmap",
+      "creepselfshadow",
+      "creeptrans",
+      "lightingregionmapmodels",
+      "lightingregionmapterrain",
+      "particleterrain",
+      "preBlendedCreep",
+      "preblendedCreepLow",
+      "terrainHeightmapBlend",
+      "terrainparallax"
+    ]
+  },
+  {
+    "func_va": "0x140213d10",
+    "func_size": 51679,
+    "unique_string_hits": 15,
+    "strings": [
+      "AirFormationDiameter",
+      "CreepBlendTime",
+      "CreepDecayLimit",
+      "CreepDecaySound",
+      "CreepDecayTime",
+      "CreepDecayWeightMultiplier",
+      "CreepDecayWeightUnscaledBonus",
+      "CreepGrowSound",
+      "EPathingConfig",
+      "FormationSeparationFactor",
+      "GenerateWaterPathing",
+      "MixedFormationDiameter",
+      "PathingConfig",
+      "SprayButtonReplacementTarget",
+      "UnpathableMargin"
+    ]
+  },
+  {
+    "func_va": "0x1400c9ec0",
+    "func_size": 26819,
+    "unique_string_hits": 15,
+    "strings": [
+      "CreepCanEngulf",
+      "CreepEngulfs",
+      "CreepIntersects",
+      "MoverLink",
+      "PhysicsImpactCollisionArea",
+      "SActorTermCreepCanEngulf",
+      "SActorTermCreepEngulfs",
+      "SActorTermCreepIntersects",
+      "SActorTermMoverLink",
+      "SActorTermOverkillType",
+      "SActorTermPhysicsImpactCollisionArea",
+      "SActorTermTerrainPhysicsMaterial",
+      "SActorTermTerrainPhysicsMaterialAtActor",
+      "TerrainPhysicsMaterial",
+      "TerrainPhysicsMaterialAtActor"
+    ]
+  },
+  {
+    "func_va": "0x140435ec0",
+    "func_size": 18669,
+    "unique_string_hits": 12,
+    "strings": [
+      "AdaptableParabolaClearance",
+      "Clearance",
+      "ClearanceAcceleration",
+      "ClearanceIgnoresTargetProximity",
+      "ClearanceLookahead",
+      "EHeightMap",
+      "EMoverFlag",
+      "EPlacement",
+      "HeightMap",
+      "IgnoresTerrain",
+      "PlacementArray",
+      "SPathingData"
+    ]
+  },
+  {
+    "func_va": "0x14033f6a0",
+    "func_size": 89236,
+    "unique_string_hits": 11,
+    "strings": [
+      "CFlagArray<e_cliffLevelCompareCount>",
+      "CFootprintLink",
+      "CHerdNodeLink",
+      "CMoverLink",
+      "CliffLevelFlags",
+      "ECliffLevelCompare",
+      "HerdNode",
+      "Mover",
+      "MoverDown",
+      "MoverUp",
+      "PlacementMinPowerLevel"
+    ]
+  },
+  {
+    "func_va": "0x1403cd520",
+    "func_size": 5416,
+    "unique_string_hits": 11,
+    "strings": [
+      "CFlagArray<e_footprintFlagCount>",
+      "EFootprintFlag",
+      "EFootprintLayer",
+      "EFootprintShapeMode",
+      "SFootprintBitSet",
+      "SFootprintLayer",
+      "SFootprintShape",
+      "SPlacementBits",
+      "TFootprintBorders",
+      "TFootprintMask",
+      "TFootprintOffsets"
+    ]
+  },
+  {
+    "func_va": "0x142022cc0",
+    "func_size": 5364,
+    "unique_string_hits": 11,
+    "strings": [
+      "AUTH_CANT_RETRIEVE_PORTAL_LIST",
+      "AUTH_DARK_PORTAL_DOES_NOT_EXIST",
+      "AUTH_DARK_PORTAL_FILE_CORRUPTED",
+      "Access to your account has been temporarily locked because payment for the product has been cancelled or disputed by the user. Please contact customer support for more information.",
+      "All accounts in the Southeast Asia region are migrating to the Americas region! Set your region to Americas before logging in.",
+      "GLOBAL_NEEDS_REPLACEMENT",
+      "Game client version mismatch with selected region.  You may be able to continue playing if you exit the client, patch from the launcher, and restart.",
+      "This game account is not of the correct region.",
+      "Your account from the Southeast Asia region has migrated to the Americas region! Set your region to Americas before logging in.",
+      "Your account has no game accounts that can be used in this region. Are you using the correct client?",
+      "Your login information was incorrect. Please try again."
+    ]
+  },
+  {
+    "func_va": "0x1420241c0",
+    "func_size": 5364,
+    "unique_string_hits": 11,
+    "strings": [
+      "AUTH_CANT_RETRIEVE_PORTAL_LIST",
+      "AUTH_DARK_PORTAL_DOES_NOT_EXIST",
+      "AUTH_DARK_PORTAL_FILE_CORRUPTED",
+      "Access to your account has been temporarily locked because payment for the product has been cancelled or disputed by the user. Please contact customer support for more information.",
+      "All accounts in the Southeast Asia region are migrating to the Americas region! Set your region to Americas before logging in.",
+      "GLOBAL_NEEDS_REPLACEMENT",
+      "Game client version mismatch with selected region.  You may be able to continue playing if you exit the client, patch from the launcher, and restart.",
+      "This game account is not of the correct region.",
+      "Your account from the Southeast Asia region has migrated to the Americas region! Set your region to Americas before logging in.",
+      "Your account has no game accounts that can be used in this region. Are you using the correct client?",
+      "Your login information was incorrect. Please try again."
+    ]
+  },
+  {
+    "func_va": "0x141354bd0",
+    "func_size": 5563,
+    "unique_string_hits": 9,
+    "strings": [
+      "SCollisionCacheData",
+      "SCollisionSharedData",
+      "SCreepMaterialData",
+      "SDisplacementMaterialData",
+      "SMeshTriangle16",
+      "SMeshTriangle32",
+      "SMeshTriangle_ver2",
+      "SSplatTerrainBakeMaterialData",
+      "STerrainMaterialData"
+    ]
+  },
+  {
+    "func_va": "0x1422ffda0",
+    "func_size": 26443,
+    "unique_string_hits": 8,
+    "strings": [
+      "Cutscenes/Category/LightTerrain",
+      "Cutscenes/Property/EnvironmentLight/CreepHDRDiffuseMultiplier",
+      "Cutscenes/Property/EnvironmentLight/CreepHDREmisMultiplier",
+      "Cutscenes/Property/EnvironmentLight/CreepHDRSpecMultiplier",
+      "Cutscenes/Property/EnvironmentLight/CreepSpecularExp",
+      "Cutscenes/Property/EnvironmentLight/TerrainHDRDiffuse",
+      "Cutscenes/Property/EnvironmentLight/TerrainHDRSpecular",
+      "Cutscenes/Property/EnvironmentLight/TerrainSpecularExp"
+    ]
+  },
+  {
+    "func_va": "0x14050d820",
+    "func_size": 8412,
+    "unique_string_hits": 8,
+    "strings": [
+      "EActorRegionFlag",
+      "EActorSiteOpTerrainAndWaterFlag",
+      "EActorTerrainDeformerFlag",
+      "EActorTerrainSquibVisualFlag",
+      "e_actorRegionFlag",
+      "e_actorSiteOpTerrainAndWaterFlag",
+      "e_actorTerrainDeformerFlag",
+      "e_actorTerrainSquibVisualFlag"
+    ]
+  },
+  {
+    "func_va": "0x1404fb680",
+    "func_size": 7404,
+    "unique_string_hits": 8,
+    "strings": [
+      "ECliffLevelCompare",
+      "EHeightMap",
+      "EPathingConfig",
+      "EPlacementTest",
+      "e_cliffLevelCompare",
+      "e_heightMap",
+      "e_pathingConfig",
+      "e_placementTest"
+    ]
+  },
+  {
+    "func_va": "0x14003cb10",
+    "func_size": 77018,
+    "unique_string_hits": 7,
+    "strings": [
+      "EnterTournamentPortalButton",
+      "LeaveTournamentPortalButton",
+      "TournamentPortalAdvertisementFrame",
+      "TournamentPortalClosingDialog",
+      "TournamentPortalEnteredDialog",
+      "TournamentPortalFrame",
+      "UserProfileLadderPlacementsFrame"
+    ]
+  },
+  {
+    "func_va": "0x140361d00",
+    "func_size": 15692,
+    "unique_string_hits": 7,
+    "strings": [
+      "DisplacementMin",
+      "ECameraHeightMap",
+      "HeightDisplacementFactor",
+      "HeightDisplacementMax",
+      "HeightDisplacementPitchMax",
+      "HeightDisplacementPitchMin",
+      "HeightMap"
+    ]
+  },
+  {
+    "func_va": "0x1412713b0",
+    "func_size": 10158,
+    "unique_string_hits": 7,
+    "strings": [
+      "cliffCellList",
+      "cliffDoodad",
+      "cliffDoodadList",
+      "cliffSet",
+      "cliffSetList",
+      "heightMap",
+      "terrain"
+    ]
+  },
+  {
+    "func_va": "0x1420295c0",
+    "func_size": 5364,
+    "unique_string_hits": 7,
+    "strings": [
+      "AUTH_CANT_RETRIEVE_PORTAL_LIST",
+      "AUTH_DARK_PORTAL_DOES_NOT_EXIST",
+      "AUTH_DARK_PORTAL_FILE_CORRUPTED",
+      "GLOBAL_NEEDS_REPLACEMENT",
+      "L'account non ha account di gioco utilizzabili in questa regione. Stai usando il client giusto?",
+      "La versione del client di gioco non corrisponde alla regione selezionata. Puoi continuare a giocare uscendo dal gioco, applicando l'aggiornamento e riavviando.",
+      "Stiamo migrando tutti gli account della regione Sud-est asiatico alla regione Americhe! Imposta la regione su Americhe per accedere."
+    ]
+  },
+  {
+    "func_va": "0x1404878c0",
+    "func_size": 3462,
+    "unique_string_hits": 7,
+    "strings": [
+      "BoostedCliffLevel",
+      "CCliffLink",
+      "CFootprintLink",
+      "CTerrainLink",
+      "CliffSet",
+      "Footprint",
+      "TCliffLevel"
+    ]
+  },
+  {
+    "func_va": "0x1400e57b0",
+    "func_size": 714,
+    "unique_string_hits": 7,
+    "strings": [
+      "creepHDRDiffuseMultiplier",
+      "creepHDREmisMultiplier",
+      "creepHDRSpecMultiplier",
+      "creepSpecularExp",
+      "terrainHDRDiffuse",
+      "terrainHDRSpecular",
+      "terrainSpecularExp"
+    ]
+  },
+  {
+    "func_va": "0x141270d90",
+    "func_size": 530,
+    "unique_string_hits": 7,
+    "strings": [
+      "cliffCellList",
+      "cliffDoodad",
+      "cliffDoodadList",
+      "cliffSet",
+      "cliffSetList",
+      "heightMap",
+      "terrain"
+    ]
+  },
+  {
+    "func_va": "0x14052d360",
+    "func_size": 460,
+    "unique_string_hits": 7,
+    "strings": [
+      "EClassIdCFootprint",
+      "EFootprintFlag",
+      "EFootprintLayer",
+      "EFootprintShapeMode",
+      "e_footprintFlag",
+      "e_footprintLayer",
+      "e_footprintShapeMode"
+    ]
+  },
+  {
+    "func_va": "0x1404cab00",
+    "func_size": 61230,
+    "unique_string_hits": 6,
+    "strings": [
+      "CFlagArray<e_pathingTypeCount>",
+      "CMoverLink",
+      "CTerrainLink",
+      "EPathingType",
+      "Pathing",
+      "TCliffLevel"
+    ]
+  },
+  {
+    "func_va": "0x140415860",
+    "func_size": 12065,
+    "unique_string_hits": 6,
+    "strings": [
+      "ETonemapRegionTypes",
+      "LightRegions",
+      "LightingRegionMap",
+      "Region",
+      "SLightRegionInfo",
+      "TerrainUseBackLight"
+    ]
+  },
+  {
+    "func_va": "0x1420217c0",
+    "func_size": 5364,
+    "unique_string_hits": 6,
+    "strings": [
+      "AUTH_CANT_RETRIEVE_PORTAL_LIST",
+      "AUTH_DARK_PORTAL_DOES_NOT_EXIST",
+      "AUTH_DARK_PORTAL_FILE_CORRUPTED",
+      "Dieser Spielaccount hat nicht die korrekte Region.",
+      "GLOBAL_NEEDS_REPLACEMENT",
+      "Ihre Login-Informationen waren inkorrekt. Bitte versuchen Sie es erneut."
+    ]
+  },
+  {
+    "func_va": "0x140488f50",
+    "func_size": 3042,
+    "unique_string_hits": 5,
+    "strings": [
+      "HeightMapOffset",
+      "HeightMapScale",
+      "Heightmap",
+      "PlacementRadius",
+      "STerrainDoodad"
+    ]
+  },
+  {
+    "func_va": "0x140533240",
+    "func_size": 1916,
+    "unique_string_hits": 5,
+    "strings": [
+      "EClassIdCMover",
+      "EMoverFlag",
+      "EPlacement",
+      "e_moverFlag",
+      "e_placement"
+    ]
+  },
+  {
+    "func_va": "0x140ad80af",
+    "func_size": 763,
+    "unique_string_hits": 5,
+    "strings": [
+      "Creep base texture",
+      "Creep edge normal map",
+      "Creep height map",
+      "Creep noise map",
+      "Creep specular texture"
+    ]
+  },
+  {
+    "func_va": "0x14212d590",
+    "func_size": 686,
+    "unique_string_hits": 5,
+    "strings": [
+      "isBetaRegion",
+      "isPTRRegion",
+      "localesThatDefaultToThisRegion",
+      "region",
+      "registryRegion"
+    ]
+  },
+  {
+    "func_va": "0x140fe0e60",
+    "func_size": 574,
+    "unique_string_hits": 5,
+    "strings": [
+      "@UI/TournamentPortalClosedDialog/Message",
+      "@UI/TournamentPortalClosedDialog/Title",
+      "@UI/TournamentPortalClosingExpiredDialog/Message",
+      "@UI/TournamentPortalClosingExpiredDialog/Title",
+      "TournamentDialogs/TournamentPortalClosedDialogTemplate"
+    ]
+  },
+  {
+    "func_va": "0x1422d1ec0",
+    "func_size": 12008,
+    "unique_string_hits": 4,
+    "strings": [
+      "Cutscenes/Property/BlendToTerrain",
+      "Cutscenes/Property/FollowTerrainOffset",
+      "blendToTerrain",
+      "followTerrainOffset"
+    ]
+  },
+  {
+    "func_va": "0x1420256c0",
+    "func_size": 5364,
+    "unique_string_hits": 4,
+    "strings": [
+      "AUTH_CANT_RETRIEVE_PORTAL_LIST",
+      "AUTH_DARK_PORTAL_DOES_NOT_EXIST",
+      "AUTH_DARK_PORTAL_FILE_CORRUPTED",
+      "GLOBAL_NEEDS_REPLACEMENT"
+    ]
+  },
+  {
+    "func_va": "0x142026bc0",
+    "func_size": 5364,
+    "unique_string_hits": 4,
+    "strings": [
+      "AUTH_CANT_RETRIEVE_PORTAL_LIST",
+      "AUTH_DARK_PORTAL_DOES_NOT_EXIST",
+      "AUTH_DARK_PORTAL_FILE_CORRUPTED",
+      "GLOBAL_NEEDS_REPLACEMENT"
+    ]
+  },
+  {
+    "func_va": "0x1420280c0",
+    "func_size": 5364,
+    "unique_string_hits": 4,
+    "strings": [
+      "AUTH_CANT_RETRIEVE_PORTAL_LIST",
+      "AUTH_DARK_PORTAL_DOES_NOT_EXIST",
+      "AUTH_DARK_PORTAL_FILE_CORRUPTED",
+      "GLOBAL_NEEDS_REPLACEMENT"
+    ]
+  },
+  {
+    "func_va": "0x14202aac0",
+    "func_size": 5364,
+    "unique_string_hits": 4,
+    "strings": [
+      "AUTH_CANT_RETRIEVE_PORTAL_LIST",
+      "AUTH_DARK_PORTAL_DOES_NOT_EXIST",
+      "AUTH_DARK_PORTAL_FILE_CORRUPTED",
+      "GLOBAL_NEEDS_REPLACEMENT"
+    ]
+  },
+  {
+    "func_va": "0x14202bfc0",
+    "func_size": 5364,
+    "unique_string_hits": 4,
+    "strings": [
+      "AUTH_CANT_RETRIEVE_PORTAL_LIST",
+      "AUTH_DARK_PORTAL_DOES_NOT_EXIST",
+      "AUTH_DARK_PORTAL_FILE_CORRUPTED",
+      "GLOBAL_NEEDS_REPLACEMENT"
+    ]
+  },
+  {
+    "func_va": "0x14202d4c0",
+    "func_size": 5364,
+    "unique_string_hits": 4,
+    "strings": [
+      "AUTH_CANT_RETRIEVE_PORTAL_LIST",
+      "AUTH_DARK_PORTAL_DOES_NOT_EXIST",
+      "AUTH_DARK_PORTAL_FILE_CORRUPTED",
+      "GLOBAL_NEEDS_REPLACEMENT"
+    ]
+  },
+  {
+    "func_va": "0x14202e9c0",
+    "func_size": 5364,
+    "unique_string_hits": 4,
+    "strings": [
+      "AUTH_CANT_RETRIEVE_PORTAL_LIST",
+      "AUTH_DARK_PORTAL_DOES_NOT_EXIST",
+      "AUTH_DARK_PORTAL_FILE_CORRUPTED",
+      "GLOBAL_NEEDS_REPLACEMENT"
+    ]
+  },
+  {
+    "func_va": "0x14202fec0",
+    "func_size": 5364,
+    "unique_string_hits": 4,
+    "strings": [
+      "AUTH_CANT_RETRIEVE_PORTAL_LIST",
+      "AUTH_DARK_PORTAL_DOES_NOT_EXIST",
+      "AUTH_DARK_PORTAL_FILE_CORRUPTED",
+      "GLOBAL_NEEDS_REPLACEMENT"
+    ]
+  },
+  {
+    "func_va": "0x1420313c0",
+    "func_size": 5364,
+    "unique_string_hits": 4,
+    "strings": [
+      "AUTH_CANT_RETRIEVE_PORTAL_LIST",
+      "AUTH_DARK_PORTAL_DOES_NOT_EXIST",
+      "AUTH_DARK_PORTAL_FILE_CORRUPTED",
+      "GLOBAL_NEEDS_REPLACEMENT"
+    ]
+  },
+  {
+    "func_va": "0x141e594c2",
+    "func_size": 4803,
+    "unique_string_hits": 4,
+    "strings": [
+      "  Self collision.",
+      " TerrainTex[",
+      "; CollisionArea[",
+      "WARNING: Spurious terrain physics impact event!"
+    ]
+  },
+  {
+    "func_va": "0x14052a000",
+    "func_size": 3260,
+    "unique_string_hits": 4,
+    "strings": [
+      "EEffectCreepFlag",
+      "EMoverPatternType",
+      "e_effectCreepFlag",
+      "e_moverPatternType"
+    ]
+  },
+  {
+    "func_va": "0x141437d60",
+    "func_size": 2938,
+    "unique_string_hits": 4,
+    "strings": [
+      "b_UseLightingRegions",
+      "p_cLightingRegionsUsed",
+      "p_sLightingRegions",
+      "p_vWorldToLightingRegionTransform"
+    ]
+  },
+  {
+    "func_va": "0x1403f7a60",
+    "func_size": 2367,
+    "unique_string_hits": 4,
+    "strings": [
+      "CHerdNodeLink",
+      "EHerdClosestTo",
+      "SHerdLevel",
+      "SHerdNode"
+    ]
+  },
+  {
+    "func_va": "0x142521750",
+    "func_size": 1239,
+    "unique_string_hits": 4,
+    "strings": [
+      ".game_location.bnet_region       : ",
+      ".game_location.region            : ",
+      ".player_location.bnet_region       : ",
+      ".player_location.region            : "
+    ]
+  },
+  {
+    "func_va": "0x14143bf50",
+    "func_size": 472,
+    "unique_string_hits": 4,
+    "strings": [
+      "Displacement",
+      "DisplacementStrength",
+      "b_iDisplacementPass",
+      "p_sDisplacementSrc"
+    ]
+  },
+  {
+    "func_va": "0x141437400",
+    "func_size": 460,
+    "unique_string_hits": 4,
+    "strings": [
+      "MinimapTerrain",
+      "b_iScaleAlphaToTerrain",
+      "p_sCreepTexture",
+      "p_sTerrainTexture"
+    ]
+  },
+  {
+    "func_va": "0x1402f94d0",
+    "func_size": 132806,
+    "unique_string_hits": 3,
+    "strings": [
+      "CMoverLink",
+      "MoverLink",
+      "Region"
+    ]
+  },
+  {
+    "func_va": "0x14023c280",
+    "func_size": 105007,
+    "unique_string_hits": 3,
+    "strings": [
+      "CMoverLink",
+      "ConstructionMover",
+      "EAbilBuildableCmd"
+    ]
+  },
+  {
+    "func_va": "0x141421c20",
+    "func_size": 5221,
+    "unique_string_hits": 3,
+    "strings": [
+      "b_iSSAOBlockerLookup",
+      "p_sBlockerFunc",
+      "p_sDetailBlockerFunc"
+    ]
+  },
+  {
+    "func_va": "0x14213b140",
+    "func_size": 1314,
+    "unique_string_hits": 3,
+    "strings": [
+      "ASSERT(m_creep)",
+      "Battlenet::CreepTendril::Instance::Instance",
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Source\\Tumor\\CreepTendril.cpp"
+    ]
+  },
+  {
+    "func_va": "0x14143f0c0",
+    "func_size": 1176,
+    "unique_string_hits": 3,
+    "strings": [
+      "TerrainBlend",
+      "b_iTerrainBlendMode",
+      "b_iTerrainDebugMode"
+    ]
+  },
+  {
+    "func_va": "0x141ce85a0",
+    "func_size": 902,
+    "unique_string_hits": 3,
+    "strings": [
+      "ActorDebug/TerrainSquibInvalidBand",
+      "ActorDebug/TerrainSquibInvalidTriggerValues",
+      "ActorDebug/TerrainSquibNullBand"
+    ]
+  },
+  {
+    "func_va": "0x14036dc90",
+    "func_size": 887,
+    "unique_string_hits": 3,
+    "strings": [
+      "CCliffMeshLink",
+      "CliffMaterial",
+      "CliffMesh"
+    ]
+  },
+  {
+    "func_va": "0x14069fde0",
+    "func_size": 854,
+    "unique_string_hits": 3,
+    "strings": [
+      "ForceOldPathingCalc",
+      "Will use new pathing code.",
+      "Will use old pathing code."
+    ]
+  },
+  {
+    "func_va": "0x141067110",
+    "func_size": 793,
+    "unique_string_hits": 3,
+    "strings": [
+      "RegionEditBox",
+      "RegionLabel",
+      "RegionPulldown"
+    ]
+  },
+  {
+    "func_va": "0x1410db030",
+    "func_size": 417,
+    "unique_string_hits": 3,
+    "strings": [
+      "@UI/TournamentPortalEnterFailedDialog/Message",
+      "@UI/TournamentPortalEnterFailedDialog/Title",
+      "TournamentDialogs/TournamentPortalEnterFailedDialogTemplate"
+    ]
+  },
+  {
+    "func_va": "0x1405395b0",
+    "func_size": 348,
+    "unique_string_hits": 3,
+    "strings": [
+      "EClassIdCTerrain",
+      "ETerrainHeightFlag",
+      "e_terrainHeightFlag"
+    ]
+  },
+  {
+    "func_va": "0x14052dee0",
+    "func_size": 236,
+    "unique_string_hits": 3,
+    "strings": [
+      "EClassIdCHerd",
+      "EHerdClosestTo",
+      "e_herdClosestTo"
+    ]
+  },
+  {
+    "func_va": "0x140460f50",
+    "func_size": 37075,
+    "unique_string_hits": 2,
+    "strings": [
+      "CHerdNodeLink",
+      "HerdNode"
+    ]
+  },
+  {
+    "func_va": "0x1404e6340",
+    "func_size": 15743,
+    "unique_string_hits": 2,
+    "strings": [
+      "AcquireCliffLevelRange",
+      "PathingAmmoUnit"
+    ]
+  },
+  {
+    "func_va": "0x14044ed90",
+    "func_size": 10320,
+    "unique_string_hits": 2,
+    "strings": [
+      "ReplacementArray",
+      "SGameReplacement"
+    ]
+  },
+  {
+    "func_va": "0x140501d70",
+    "func_size": 9980,
+    "unique_string_hits": 2,
+    "strings": [
+      "EAbilBuildableCmd",
+      "e_abilBuildableCmd"
+    ]
+  },
+  {
+    "func_va": "0x140458a90",
+    "func_size": 5809,
+    "unique_string_hits": 2,
+    "strings": [
+      "ReplacementArray",
+      "SGameReplacement"
+    ]
+  },
+  {
+    "func_va": "0x140dba960",
+    "func_size": 3107,
+    "unique_string_hits": 2,
+    "strings": [
+      "GraphicsPanel/TerrainQualityLabel",
+      "GraphicsPanel/TerrainQualityPulldown"
+    ]
+  },
+  {
+    "func_va": "0x1401e41a0",
+    "func_size": 2700,
+    "unique_string_hits": 2,
+    "strings": [
+      "ENydusRegion",
+      "e_nydusRegion"
+    ]
+  },
+  {
+    "func_va": "0x1426072c0",
+    "func_size": 2588,
+    "unique_string_hits": 2,
+    "strings": [
+      "replacement_from",
+      "replacement_to"
+    ]
+  },
+  {
+    "func_va": "0x14165f100",
+    "func_size": 2056,
+    "unique_string_hits": 2,
+    "strings": [
+      "Replacement",
+      "RequiredReplacements"
+    ]
+  },
+  {
+    "func_va": "0x141417c00",
+    "func_size": 2052,
+    "unique_string_hits": 2,
+    "strings": [
+      "Creep noise",
+      "terrain blender shader"
+    ]
+  },
+  {
+    "func_va": "0x1424b6760",
+    "func_size": 1671,
+    "unique_string_hits": 2,
+    "strings": [
+      "Information",
+      "Non-Authoritative Information"
+    ]
+  },
+  {
+    "func_va": "0x142045fd0",
+    "func_size": 1350,
+    "unique_string_hits": 2,
+    "strings": [
+      "BSN::DynArray<struct Battlenet::Tournament::PortalSummary,1024>::EnsureSpace",
+      "BSN::DynArray<struct Battlenet::Tournament::PortalSummary,1024>::ReAlloc"
+    ]
+  },
+  {
+    "func_va": "0x14282b5c0",
+    "func_size": 1341,
+    "unique_string_hits": 2,
+    "strings": [
+      "connected_region",
+      "game_account_region"
+    ]
+  },
+  {
+    "func_va": "0x141427e90",
+    "func_size": 1298,
+    "unique_string_hits": 2,
+    "strings": [
+      "p_vSpecularMultiplier_DepthBlendThreshold_HeightMapScale_AlphaFactor",
+      "p_vTerrainTiling"
+    ]
+  },
+  {
+    "func_va": "0x1424095f0",
+    "func_size": 1296,
+    "unique_string_hits": 2,
+    "strings": [
+      "ErrorTooManyPathWaypoints",
+      "PathAddWayPoint"
+    ]
+  },
+  {
+    "func_va": "0x141e18769",
+    "func_size": 1289,
+    "unique_string_hits": 2,
+    "strings": [
+      "ActorDebug/ModelMaterialBadRemoveRef",
+      "ActorDebug/ModelMaterialBadRemoveRef2"
+    ]
+  },
+  {
+    "func_va": "0x141d099a0",
+    "func_size": 1277,
+    "unique_string_hits": 2,
+    "strings": [
+      "ActorDebug/SpawnFootprintInvalidActor",
+      "ActorDebug/SpawnFootprintInvalidModel"
+    ]
+  },
+  {
+    "func_va": "0x1423aed20",
+    "func_size": 1268,
+    "unique_string_hits": 2,
+    "strings": [
+      "RegionAttachToUnit",
+      "region"
+    ]
+  },
+  {
+    "func_va": "0x141b2d495",
+    "func_size": 1245,
+    "unique_string_hits": 2,
+    "strings": [
+      "#endregion",
+      "#region"
+    ]
+  },
+  {
+    "func_va": "0x14053f6e0",
+    "func_size": 1244,
+    "unique_string_hits": 2,
+    "strings": [
+      "EPathingType",
+      "e_pathingType"
+    ]
+  },
+  {
+    "func_va": "0x14260af10",
+    "func_size": 1157,
+    "unique_string_hits": 2,
+    "strings": [
+      "replacement_from",
+      "replacement_to"
+    ]
+  },
+  {
+    "func_va": "0x1423ae540",
+    "func_size": 1020,
+    "unique_string_hits": 2,
+    "strings": [
+      "RegionAddCircle",
+      "region"
+    ]
+  },
+  {
+    "func_va": "0x1423b0b60",
+    "func_size": 998,
+    "unique_string_hits": 2,
+    "strings": [
+      "RegionPlayableMapSet",
+      "region"
+    ]
+  },
+  {
+    "func_va": "0x1422d7ed4",
+    "func_size": 994,
+    "unique_string_hits": 2,
+    "strings": [
+      "followTerrain",
+      "lockPositionToTerrain"
+    ]
+  },
+  {
+    "func_va": "0x14244c25f",
+    "func_size": 978,
+    "unique_string_hits": 2,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Source\\GameStateProtocol\\s2clientprotocol\\spatial.pb.cc",
+      "s2clientprotocol/spatial.proto"
+    ]
+  },
+  {
+    "func_va": "0x1414393b0",
+    "func_size": 904,
+    "unique_string_hits": 2,
+    "strings": [
+      "p_mCreepGroundTextureMatrix",
+      "p_mTerrainTextureMatrix"
+    ]
+  },
+  {
+    "func_va": "0x1423afb10",
+    "func_size": 872,
+    "unique_string_hits": 2,
+    "strings": [
+      "RegionGetBoundsMax",
+      "region"
+    ]
+  },
+  {
+    "func_va": "0x1423afe80",
+    "func_size": 872,
+    "unique_string_hits": 2,
+    "strings": [
+      "RegionGetBoundsMin",
+      "region"
+    ]
+  },
+  {
+    "func_va": "0x1423b1830",
+    "func_size": 856,
+    "unique_string_hits": 2,
+    "strings": [
+      "RegionSetCenter",
+      "region"
+    ]
+  },
+  {
+    "func_va": "0x1423b1b90",
+    "func_size": 856,
+    "unique_string_hits": 2,
+    "strings": [
+      "RegionSetOffset",
+      "region"
+    ]
+  },
+  {
+    "func_va": "0x1423b06b0",
+    "func_size": 792,
+    "unique_string_hits": 2,
+    "strings": [
+      "RegionGetOffset",
+      "region"
+    ]
+  },
+  {
+    "func_va": "0x140fbb190",
+    "func_size": 775,
+    "unique_string_hits": 2,
+    "strings": [
+      "PlacementContainer/RemainingMatchesLabel",
+      "SeasonPlacementContainer/SeasonPlacementLabel"
+    ]
+  },
+  {
+    "func_va": "0x1423af4b0",
+    "func_size": 760,
+    "unique_string_hits": 2,
+    "strings": [
+      "RegionContainsPoint",
+      "region"
+    ]
+  },
+  {
+    "func_va": "0x14143c810",
+    "func_size": 726,
+    "unique_string_hits": 2,
+    "strings": [
+      "p_fHeightMapStrength",
+      "p_sHeightMap"
+    ]
+  },
+  {
+    "func_va": "0x140f81350",
+    "func_size": 705,
+    "unique_string_hits": 2,
+    "strings": [
+      "RegionPanel/PickGameSiteForLobbiesCheckBox",
+      "RegionPanel/PreferredGameSitePulldown"
+    ]
+  },
+  {
+    "func_va": "0x1423b1297",
+    "func_size": 694,
+    "unique_string_hits": 2,
+    "strings": [
+      "ErrorRegionRandomPointFailed",
+      "UnknownRegion"
+    ]
+  },
+  {
+    "func_va": "0x1410d7a42",
+    "func_size": 688,
+    "unique_string_hits": 2,
+    "strings": [
+      "@UI/TournamentPortalAdvertisementFrame/Description",
+      "@UI/TournamentPortalAdvertisementFrame/DescriptionBeginTime"
+    ]
+  },
+  {
+    "func_va": "0x140aae950",
+    "func_size": 653,
+    "unique_string_hits": 2,
+    "strings": [
+      "Placement texture",
+      "UI/PlacementTextureAll"
+    ]
+  },
+  {
+    "func_va": "0x141231470",
+    "func_size": 653,
+    "unique_string_hits": 2,
+    "strings": [
+      "Terrain base texture",
+      "Terrain normal map texture"
+    ]
+  },
+  {
+    "func_va": "0x142404c40",
+    "func_size": 645,
+    "unique_string_hits": 2,
+    "strings": [
+      "UISetMiniMapBounds",
+      "region"
+    ]
+  },
+  {
+    "func_va": "0x141b72670",
+    "func_size": 615,
+    "unique_string_hits": 2,
+    "strings": [
+      "endregion",
+      "region"
+    ]
+  },
+  {
+    "func_va": "0x1411afc90",
+    "func_size": 565,
+    "unique_string_hits": 2,
+    "strings": [
+      "creep height map",
+      "creep normal map"
+    ]
+  },
+  {
+    "func_va": "0x1423aeb00",
+    "func_size": 535,
+    "unique_string_hits": 2,
+    "strings": [
+      "RegionAddRegion",
+      "region"
+    ]
+  },
+  {
+    "func_va": "0x140fcbc9f",
+    "func_size": 533,
+    "unique_string_hits": 2,
+    "strings": [
+      "%regionName%",
+      "@UI/MenuPanelCurrentRegion"
+    ]
+  },
+  {
+    "func_va": "0x1423ed1c0",
+    "func_size": 527,
+    "unique_string_hits": 2,
+    "strings": [
+      "PathingModify",
+      "region"
+    ]
+  },
+  {
+    "func_va": "0x1407736a0",
+    "func_size": 477,
+    "unique_string_hits": 2,
+    "strings": [
+      "REGION",
+      "UnknownRegion"
+    ]
+  },
+  {
+    "func_va": "0x1405179d0",
+    "func_size": 460,
+    "unique_string_hits": 2,
+    "strings": [
+      "ECameraHeightMap",
+      "e_cameraHeightMap"
+    ]
+  },
+  {
+    "func_va": "0x1423ae940",
+    "func_size": 447,
+    "unique_string_hits": 2,
+    "strings": [
+      "RegionAddRect",
+      "region"
+    ]
+  },
+  {
+    "func_va": "0x1423b056f",
+    "func_size": 317,
+    "unique_string_hits": 2,
+    "strings": [
+      "RegionGetCenter",
+      "region"
+    ]
+  },
+  {
+    "func_va": "0x1410d8ce1",
+    "func_size": 316,
+    "unique_string_hits": 2,
+    "strings": [
+      "@UI/TournamentPortalClosingDialog/Message",
+      "@UI/TournamentPortalClosingDialog/Title"
+    ]
+  },
+  {
+    "func_va": "0x1423b154d",
+    "func_size": 307,
+    "unique_string_hits": 2,
+    "strings": [
+      "RegionRandomPoint",
+      "region"
+    ]
+  },
+  {
+    "func_va": "0x140c79550",
+    "func_size": 297,
+    "unique_string_hits": 2,
+    "strings": [
+      "@UI/TournamentPortalClosingFrame/QuitGameDialogMessage",
+      "@UI/TournamentPortalClosingFrame/QuitGameDialogTitle"
+    ]
+  },
+  {
+    "func_va": "0x1411a91d0",
+    "func_size": 286,
+    "unique_string_hits": 2,
+    "strings": [
+      "creep height map",
+      "creep normal map"
+    ]
+  },
+  {
+    "func_va": "0x1422113f1",
+    "func_size": 258,
+    "unique_string_hits": 2,
+    "strings": [
+      "BSN::Array<struct Battlenet::Tournament::PortalSummary,100>::Grow",
+      "BSN::Array<struct Battlenet::Tournament::PortalSummary,100>::operator []"
+    ]
+  },
+  {
+    "func_va": "0x1412742d0",
+    "func_size": 257,
+    "unique_string_hits": 2,
+    "strings": [
+      "Terrain Big RT",
+      "Terrain Small RT"
+    ]
+  },
+  {
+    "func_va": "0x14053a1a0",
+    "func_size": 236,
+    "unique_string_hits": 2,
+    "strings": [
+      "ETerrainTileFlag",
+      "e_terrainTileFlag"
+    ]
+  },
+  {
+    "func_va": "0x1410d9590",
+    "func_size": 231,
+    "unique_string_hits": 2,
+    "strings": [
+      "HideTournamentPortalEnteredCheckBox",
+      "HideTournamentPortalEnteredLabel"
+    ]
+  },
+  {
+    "func_va": "0x14219b310",
+    "func_size": 213,
+    "unique_string_hits": 2,
+    "strings": [
+      "BSN::Array<struct Battlenet::Event::Creep::LocaleTableEntry,16>::Grow",
+      "BSN::Array<struct Battlenet::Event::Creep::LocaleTableEntry,16>::SetCount"
+    ]
+  },
+  {
+    "func_va": "0x1421c6f50",
+    "func_size": 194,
+    "unique_string_hits": 2,
+    "strings": [
+      "BSN::Array<enum Battlenet::Tournament::PortalState::Enum,31>::Grow",
+      "BSN::Array<enum Battlenet::Tournament::PortalState::Enum,31>::SetCount"
+    ]
+  },
+  {
+    "func_va": "0x14240c24e",
+    "func_size": 190,
+    "unique_string_hits": 2,
+    "strings": [
+      "PathRemoveNoFlyZonesInRegion",
+      "region"
+    ]
+  },
+  {
+    "func_va": "0x1423ee328",
+    "func_size": 175,
+    "unique_string_hits": 2,
+    "strings": [
+      "TerrainShowRegion",
+      "region"
+    ]
+  },
+  {
+    "func_va": "0x142042e50",
+    "func_size": 148,
+    "unique_string_hits": 2,
+    "strings": [
+      "BSN::Array<enum Battlenet::Tournament::PortalState::Enum,31>::Append",
+      "BSN::Array<enum Battlenet::Tournament::PortalState::Enum,31>::Grow"
+    ]
+  },
+  {
+    "func_va": "0x140028980",
+    "func_size": 44571,
+    "unique_string_hits": 1,
+    "strings": [
+      "TournamentPortalClosingFrame"
+    ]
+  },
+  {
+    "func_va": "0x141b59190",
+    "func_size": 22484,
+    "unique_string_hits": 1,
+    "strings": [
+      "region"
+    ]
+  },
+  {
+    "func_va": "0x140474470",
+    "func_size": 10717,
+    "unique_string_hits": 1,
+    "strings": [
+      "StringReplacement"
+    ]
+  },
+  {
+    "func_va": "0x1404e2400",
+    "func_size": 10529,
+    "unique_string_hits": 1,
+    "strings": [
+      "CliffShoreline"
+    ]
+  },
+  {
+    "func_va": "0x141424820",
+    "func_size": 8624,
+    "unique_string_hits": 1,
+    "strings": [
+      "Cliff"
+    ]
+  },
+  {
+    "func_va": "0x140441d20",
+    "func_size": 6773,
+    "unique_string_hits": 1,
+    "strings": [
+      "PlacementGridColorBlindColor"
+    ]
+  },
+  {
+    "func_va": "0x141324752",
+    "func_size": 6681,
+    "unique_string_hits": 1,
+    "strings": [
+      "Particle collision source or destination too large: model [%s] src [%f, %f, %f] dst [%f, %f, %f] curVel [%f, %f, %f] prevVel [%f, %f, %f] accel [%f, %f, %f] delta [%f] gravity [%f, %f, %f] recipMass [%f]"
+    ]
+  },
+  {
+    "func_va": "0x14043f540",
+    "func_size": 5715,
+    "unique_string_hits": 1,
+    "strings": [
+      "SuppressedRegion"
+    ]
+  },
+  {
+    "func_va": "0x141a54bb0",
+    "func_size": 5341,
+    "unique_string_hits": 1,
+    "strings": [
+      "gameServiceRegionId"
+    ]
+  },
+  {
+    "func_va": "0x142626b70",
+    "func_size": 5318,
+    "unique_string_hits": 1,
+    "strings": [
+      "Creep"
+    ]
+  },
+  {
+    "func_va": "0x1414e99eb",
+    "func_size": 4505,
+    "unique_string_hits": 1,
+    "strings": [
+      "const SCursorData*"
+    ]
+  },
+  {
+    "func_va": "0x1426eb3e0",
+    "func_size": 4329,
+    "unique_string_hits": 1,
+    "strings": [
+      "BSN::Array<struct Battlenet::Event::Creep::LocaleTableEntry,16>::operator []"
+    ]
+  },
+  {
+    "func_va": "0x140619f9e",
+    "func_size": 4099,
+    "unique_string_hits": 1,
+    "strings": [
+      " Mover["
+    ]
+  },
+  {
+    "func_va": "0x141407580",
+    "func_size": 4087,
+    "unique_string_hits": 1,
+    "strings": [
+      "Displacement copy"
+    ]
+  },
+  {
+    "func_va": "0x14231e340",
+    "func_size": 4074,
+    "unique_string_hits": 1,
+    "strings": [
+      "Cutscenes/Value/ModelMaterialType/Replacement"
+    ]
+  },
+  {
+    "func_va": "0x1409c5b1b",
+    "func_size": 3849,
+    "unique_string_hits": 1,
+    "strings": [
+      "TransformationComplete"
+    ]
+  },
+  {
+    "func_va": "0x1405c753e",
+    "func_size": 3664,
+    "unique_string_hits": 1,
+    "strings": [
+      "RegionId"
+    ]
+  },
+  {
+    "func_va": "0x14069883d",
+    "func_size": 3391,
+    "unique_string_hits": 1,
+    "strings": [
+      "Creep"
+    ]
+  },
+  {
+    "func_va": "0x1421ff555",
+    "func_size": 3150,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x142263940",
+    "func_size": 3136,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x1410af750",
+    "func_size": 3025,
+    "unique_string_hits": 1,
+    "strings": [
+      "QualityPanel/HerdsCheckBox"
+    ]
+  },
+  {
+    "func_va": "0x1416c9eb0",
+    "func_size": 2999,
+    "unique_string_hits": 1,
+    "strings": [
+      "dmMeshBuilder: too many triangles %d"
+    ]
+  },
+  {
+    "func_va": "0x14225a393",
+    "func_size": 2986,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x142226460",
+    "func_size": 2680,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x1410b0bc0",
+    "func_size": 2666,
+    "unique_string_hits": 1,
+    "strings": [
+      "QualityPanel/HerdsCheckBox"
+    ]
+  },
+  {
+    "func_va": "0x140f57ba5",
+    "func_size": 2625,
+    "unique_string_hits": 1,
+    "strings": [
+      "Invalid title information, no title tokenizer"
+    ]
+  },
+  {
+    "func_va": "0x1425c3670",
+    "func_size": 2442,
+    "unique_string_hits": 1,
+    "strings": [
+      "failed to update the C-size and E-size information"
+    ]
+  },
+  {
+    "func_va": "0x14061afe4",
+    "func_size": 2432,
+    "unique_string_hits": 1,
+    "strings": [
+      "Missile/ZeroGravityOnBallisticMover"
+    ]
+  },
+  {
+    "func_va": "0x141b40791",
+    "func_size": 2300,
+    "unique_string_hits": 1,
+    "strings": [
+      "region"
+    ]
+  },
+  {
+    "func_va": "0x14121217b",
+    "func_size": 2239,
+    "unique_string_hits": 1,
+    "strings": [
+      "Displacement copy"
+    ]
+  },
+  {
+    "func_va": "0x14257da70",
+    "func_size": 2235,
+    "unique_string_hits": 1,
+    "strings": [
+      "failed to initialize proxy information service: %s"
+    ]
+  },
+  {
+    "func_va": "0x1422027d0",
+    "func_size": 2136,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x14058ff00",
+    "func_size": 2029,
+    "unique_string_hits": 1,
+    "strings": [
+      "t3SyncHeightMap"
+    ]
+  },
+  {
+    "func_va": "0x14001e090",
+    "func_size": 2013,
+    "unique_string_hits": 1,
+    "strings": [
+      "RegionId"
+    ]
+  },
+  {
+    "func_va": "0x141b99d40",
+    "func_size": 1952,
+    "unique_string_hits": 1,
+    "strings": [
+      "region"
+    ]
+  },
+  {
+    "func_va": "0x142726fa0",
+    "func_size": 1911,
+    "unique_string_hits": 1,
+    "strings": [
+      "region_hint"
+    ]
+  },
+  {
+    "func_va": "0x14244c8f0",
+    "func_size": 1866,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Source\\GameStateProtocol\\s2clientprotocol\\spatial.pb.cc"
+    ]
+  },
+  {
+    "func_va": "0x142252627",
+    "func_size": 1835,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x142227930",
+    "func_size": 1797,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x14048b300",
+    "func_size": 1772,
+    "unique_string_hits": 1,
+    "strings": [
+      "ETerrainTileFlag"
+    ]
+  },
+  {
+    "func_va": "0x1421f66f0",
+    "func_size": 1761,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x141b95bb0",
+    "func_size": 1716,
+    "unique_string_hits": 1,
+    "strings": [
+      "region"
+    ]
+  },
+  {
+    "func_va": "0x142726620",
+    "func_size": 1641,
+    "unique_string_hits": 1,
+    "strings": [
+      "account_region"
+    ]
+  },
+  {
+    "func_va": "0x14172ea00",
+    "func_size": 1633,
+    "unique_string_hits": 1,
+    "strings": [
+      "failed to get the size information of DM('%s'): %s"
+    ]
+  },
+  {
+    "func_va": "0x1410287ff",
+    "func_size": 1629,
+    "unique_string_hits": 1,
+    "strings": [
+      "ReplacementIndex"
+    ]
+  },
+  {
+    "func_va": "0x14089ce0e",
+    "func_size": 1607,
+    "unique_string_hits": 1,
+    "strings": [
+      "GameDebug/PlacementRangeTooLarge"
+    ]
+  },
+  {
+    "func_va": "0x141d1fe43",
+    "func_size": 1456,
+    "unique_string_hits": 1,
+    "strings": [
+      "ActorDebug/PhysicsShapeTriangle"
+    ]
+  },
+  {
+    "func_va": "0x14089c652",
+    "func_size": 1430,
+    "unique_string_hits": 1,
+    "strings": [
+      "GameDebug/PlacementRangeTooLarge"
+    ]
+  },
+  {
+    "func_va": "0x14226b2fd",
+    "func_size": 1415,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x14127b7a1",
+    "func_size": 1410,
+    "unique_string_hits": 1,
+    "strings": [
+      "Cliff-"
+    ]
+  },
+  {
+    "func_va": "0x14225bae0",
+    "func_size": 1401,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x1400ff7b0",
+    "func_size": 1396,
+    "unique_string_hits": 1,
+    "strings": [
+      "Creep"
+    ]
+  },
+  {
+    "func_va": "0x140d8d3af",
+    "func_size": 1326,
+    "unique_string_hits": 1,
+    "strings": [
+      "%region%"
+    ]
+  },
+  {
+    "func_va": "0x140b772d0",
+    "func_size": 1315,
+    "unique_string_hits": 1,
+    "strings": [
+      "Map_Creep"
+    ]
+  },
+  {
+    "func_va": "0x14073293a",
+    "func_size": 1305,
+    "unique_string_hits": 1,
+    "strings": [
+      ", mover="
+    ]
+  },
+  {
+    "func_va": "0x141189de0",
+    "func_size": 1284,
+    "unique_string_hits": 1,
+    "strings": [
+      "Terrain default normal texture"
+    ]
+  },
+  {
+    "func_va": "0x141753a40",
+    "func_size": 1264,
+    "unique_string_hits": 1,
+    "strings": [
+      "Display information about the var in question"
+    ]
+  },
+  {
+    "func_va": "0x141278760",
+    "func_size": 1249,
+    "unique_string_hits": 1,
+    "strings": [
+      "terrain blender"
+    ]
+  },
+  {
+    "func_va": "0x141b42730",
+    "func_size": 1244,
+    "unique_string_hits": 1,
+    "strings": [
+      "This option enables folding preprocessor directives when using the C++ lexer. Includes C#'s explicit #region and #endregion folding directives."
+    ]
+  },
+  {
+    "func_va": "0x141244b5c",
+    "func_size": 1239,
+    "unique_string_hits": 1,
+    "strings": [
+      "Terrain Block"
+    ]
+  },
+  {
+    "func_va": "0x14188b740",
+    "func_size": 1216,
+    "unique_string_hits": 1,
+    "strings": [
+      "GFxIME Error:Retrieving subkey information failed "
+    ]
+  },
+  {
+    "func_va": "0x1408b9870",
+    "func_size": 1188,
+    "unique_string_hits": 1,
+    "strings": [
+      "PointPathingCost"
+    ]
+  },
+  {
+    "func_va": "0x14225c540",
+    "func_size": 1184,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x14098347c",
+    "func_size": 1180,
+    "unique_string_hits": 1,
+    "strings": [
+      "<Region>"
+    ]
+  },
+  {
+    "func_va": "0x1411b0fac",
+    "func_size": 1169,
+    "unique_string_hits": 1,
+    "strings": [
+      "Creep noise"
+    ]
+  },
+  {
+    "func_va": "0x142258000",
+    "func_size": 1140,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x142258480",
+    "func_size": 1140,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x142277380",
+    "func_size": 1140,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x14227b1e0",
+    "func_size": 1140,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x140d1d475",
+    "func_size": 1124,
+    "unique_string_hits": 1,
+    "strings": [
+      "@UI/LaunchLinkRegionMismatch"
+    ]
+  },
+  {
+    "func_va": "0x14172b510",
+    "func_size": 1072,
+    "unique_string_hits": 1,
+    "strings": [
+      "missing installation information"
+    ]
+  },
+  {
+    "func_va": "0x14225f690",
+    "func_size": 1064,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x142276b33",
+    "func_size": 1044,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x140b42070",
+    "func_size": 1036,
+    "unique_string_hits": 1,
+    "strings": [
+      "ScaleAlphaToTerrain"
+    ]
+  },
+  {
+    "func_va": "0x142543830",
+    "func_size": 1030,
+    "unique_string_hits": 1,
+    "strings": [
+      "Unable to find handle information for curl easy handle"
+    ]
+  },
+  {
+    "func_va": "0x142245a43",
+    "func_size": 1026,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x14220cdd0",
+    "func_size": 1024,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x1408b9d20",
+    "func_size": 1020,
+    "unique_string_hits": 1,
+    "strings": [
+      "PointPathingIsConnected"
+    ]
+  },
+  {
+    "func_va": "0x1411978e0",
+    "func_size": 1009,
+    "unique_string_hits": 1,
+    "strings": [
+      "CTerrain3HeightMap::WeldGeoms"
+    ]
+  },
+  {
+    "func_va": "0x1423eacc0",
+    "func_size": 1008,
+    "unique_string_hits": 1,
+    "strings": [
+      "CreepModify"
+    ]
+  },
+  {
+    "func_va": "0x1423eb190",
+    "func_size": 1008,
+    "unique_string_hits": 1,
+    "strings": [
+      "CrossCliff"
+    ]
+  },
+  {
+    "func_va": "0x1408b9480",
+    "func_size": 1004,
+    "unique_string_hits": 1,
+    "strings": [
+      "PointPathingCliffLevel"
+    ]
+  },
+  {
+    "func_va": "0x14222e070",
+    "func_size": 1004,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x14103c9c0",
+    "func_size": 1000,
+    "unique_string_hits": 1,
+    "strings": [
+      "DivisionFrame/LeaguePlacementCountLabel"
+    ]
+  },
+  {
+    "func_va": "0x142656040",
+    "func_size": 993,
+    "unique_string_hits": 1,
+    "strings": [
+      "LastPortal"
+    ]
+  },
+  {
+    "func_va": "0x142262c80",
+    "func_size": 981,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x1421f9d40",
+    "func_size": 974,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x142264e00",
+    "func_size": 959,
+    "unique_string_hits": 1,
+    "strings": [
+      "BSN::Array<enum Battlenet::Tournament::PortalState::Enum,31>::operator []"
+    ]
+  },
+  {
+    "func_va": "0x142218160",
+    "func_size": 949,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x14226bc80",
+    "func_size": 932,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x140b48a61",
+    "func_size": 929,
+    "unique_string_hits": 1,
+    "strings": [
+      "Minimap Terrain"
+    ]
+  },
+  {
+    "func_va": "0x140633dc2",
+    "func_size": 923,
+    "unique_string_hits": 1,
+    "strings": [
+      "Player/InvalidLinkReplacement"
+    ]
+  },
+  {
+    "func_va": "0x14220c650",
+    "func_size": 918,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x14084680e",
+    "func_size": 913,
+    "unique_string_hits": 1,
+    "strings": [
+      "OrderSetTargetPlacement"
+    ]
+  },
+  {
+    "func_va": "0x14086c8c0",
+    "func_size": 908,
+    "unique_string_hits": 1,
+    "strings": [
+      "UnitTypePlacementTestsFromUnit"
+    ]
+  },
+  {
+    "func_va": "0x140842e30",
+    "func_size": 907,
+    "unique_string_hits": 1,
+    "strings": [
+      "region"
+    ]
+  },
+  {
+    "func_va": "0x140dbbde8",
+    "func_size": 907,
+    "unique_string_hits": 1,
+    "strings": [
+      "@UI/GraphicsOptionsTooltips/TerrainQuality"
+    ]
+  },
+  {
+    "func_va": "0x142276ff0",
+    "func_size": 904,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x140ad7d29",
+    "func_size": 902,
+    "unique_string_hits": 1,
+    "strings": [
+      "GameDebug/CreepTranslucentThresholdError"
+    ]
+  },
+  {
+    "func_va": "0x14086c540",
+    "func_size": 896,
+    "unique_string_hits": 1,
+    "strings": [
+      "UnitTypePlacementTestsFromPoint"
+    ]
+  },
+  {
+    "func_va": "0x14086c1c0",
+    "func_size": 888,
+    "unique_string_hits": 1,
+    "strings": [
+      "UnitTypePlacementFromUnit"
+    ]
+  },
+  {
+    "func_va": "0x140ad7550",
+    "func_size": 880,
+    "unique_string_hits": 1,
+    "strings": [
+      "CreepUI texture"
+    ]
+  },
+  {
+    "func_va": "0x1421f7100",
+    "func_size": 876,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x14225d520",
+    "func_size": 875,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x142275b30",
+    "func_size": 874,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x142224b10",
+    "func_size": 868,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x14227dab0",
+    "func_size": 859,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x142206949",
+    "func_size": 843,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x14075b62d",
+    "func_size": 839,
+    "unique_string_hits": 1,
+    "strings": [
+      "GameDebug/MissingBuildable"
+    ]
+  },
+  {
+    "func_va": "0x1408ba120",
+    "func_size": 832,
+    "unique_string_hits": 1,
+    "strings": [
+      "PointPathingPassable"
+    ]
+  },
+  {
+    "func_va": "0x14220c310",
+    "func_size": 822,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x142270dd0",
+    "func_size": 812,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x14125ec20",
+    "func_size": 811,
+    "unique_string_hits": 1,
+    "strings": [
+      "CTerrain3HeightTable::UpdateBlock"
+    ]
+  },
+  {
+    "func_va": "0x14052f2f0",
+    "func_size": 796,
+    "unique_string_hits": 1,
+    "strings": [
+      "ETonemapRegionTypes"
+    ]
+  },
+  {
+    "func_va": "0x141e192d3",
+    "func_size": 794,
+    "unique_string_hits": 1,
+    "strings": [
+      "Replacement"
+    ]
+  },
+  {
+    "func_va": "0x141121170",
+    "func_size": 792,
+    "unique_string_hits": 1,
+    "strings": [
+      "%region%"
+    ]
+  },
+  {
+    "func_va": "0x142201ba0",
+    "func_size": 782,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x140732e53",
+    "func_size": 771,
+    "unique_string_hits": 1,
+    "strings": [
+      "GameDebug/LaunchErrorInvalidMover"
+    ]
+  },
+  {
+    "func_va": "0x14221b930",
+    "func_size": 768,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x140bd0497",
+    "func_size": 764,
+    "unique_string_hits": 1,
+    "strings": [
+      "scene object region"
+    ]
+  },
+  {
+    "func_va": "0x140f83bb0",
+    "func_size": 761,
+    "unique_string_hits": 1,
+    "strings": [
+      "Placement"
+    ]
+  },
+  {
+    "func_va": "0x14036e270",
+    "func_size": 735,
+    "unique_string_hits": 1,
+    "strings": [
+      "CliffHeights"
+    ]
+  },
+  {
+    "func_va": "0x14086bee0",
+    "func_size": 724,
+    "unique_string_hits": 1,
+    "strings": [
+      "UnitTypePlacementFromPoint"
+    ]
+  },
+  {
+    "func_va": "0x142251bf0",
+    "func_size": 722,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x1423d1c20",
+    "func_size": 721,
+    "unique_string_hits": 1,
+    "strings": [
+      "CatalogLinkReplacement"
+    ]
+  },
+  {
+    "func_va": "0x142246df1",
+    "func_size": 719,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x14220ca15",
+    "func_size": 716,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x1426e40a5",
+    "func_size": 714,
+    "unique_string_hits": 1,
+    "strings": [
+      "BSN::DynArray<struct Battlenet::Event::Creep::PublishFileParams,546>::operator []"
+    ]
+  },
+  {
+    "func_va": "0x141199c10",
+    "func_size": 711,
+    "unique_string_hits": 1,
+    "strings": [
+      "t3HeightMap"
+    ]
+  },
+  {
+    "func_va": "0x1422823d0",
+    "func_size": 706,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x141427bd0",
+    "func_size": 692,
+    "unique_string_hits": 1,
+    "strings": [
+      "Heightmap"
+    ]
+  },
+  {
+    "func_va": "0x14265be80",
+    "func_size": 687,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Src\\Client\\Creep\\Risk.cpp"
+    ]
+  },
+  {
+    "func_va": "0x140e88520",
+    "func_size": 683,
+    "unique_string_hits": 1,
+    "strings": [
+      "%region%"
+    ]
+  },
+  {
+    "func_va": "0x141a4ebd0",
+    "func_size": 675,
+    "unique_string_hits": 1,
+    "strings": [
+      "targetRegion="
+    ]
+  },
+  {
+    "func_va": "0x14103eee8",
+    "func_size": 671,
+    "unique_string_hits": 1,
+    "strings": [
+      "@UI/ScoreScreenLadder/MMRLabelLeaguePlacement"
+    ]
+  },
+  {
+    "func_va": "0x14226f5f0",
+    "func_size": 667,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x142282050",
+    "func_size": 662,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x1420dab20",
+    "func_size": 660,
+    "unique_string_hits": 1,
+    "strings": [
+      "BSN::DynArray<struct Battlenet::BattlePay::RegionalSettings,1024>::operator []"
+    ]
+  },
+  {
+    "func_va": "0x14224c7e0",
+    "func_size": 658,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x14226b9f0",
+    "func_size": 653,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x142256c70",
+    "func_size": 652,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x1423ee3e0",
+    "func_size": 652,
+    "unique_string_hits": 1,
+    "strings": [
+      "TerrainTexture"
+    ]
+  },
+  {
+    "func_va": "0x141245f43",
+    "func_size": 649,
+    "unique_string_hits": 1,
+    "strings": [
+      "Terrain mask 1"
+    ]
+  },
+  {
+    "func_va": "0x142272340",
+    "func_size": 648,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x14175bb10",
+    "func_size": 625,
+    "unique_string_hits": 1,
+    "strings": [
+      "GetLogicalProcessorInformation"
+    ]
+  },
+  {
+    "func_va": "0x14222b650",
+    "func_size": 622,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x140bd08fe",
+    "func_size": 620,
+    "unique_string_hits": 1,
+    "strings": [
+      "scene object region"
+    ]
+  },
+  {
+    "func_va": "0x140e5fd10",
+    "func_size": 615,
+    "unique_string_hits": 1,
+    "strings": [
+      "%region%"
+    ]
+  },
+  {
+    "func_va": "0x142257d90",
+    "func_size": 613,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x1423ea7f0",
+    "func_size": 612,
+    "unique_string_hits": 1,
+    "strings": [
+      "CreepAdjacent"
+    ]
+  },
+  {
+    "func_va": "0x1420768d0",
+    "func_size": 610,
+    "unique_string_hits": 1,
+    "strings": [
+      "region"
+    ]
+  },
+  {
+    "func_va": "0x140953180",
+    "func_size": 608,
+    "unique_string_hits": 1,
+    "strings": [
+      "GameDebug/HerdCircularReference"
+    ]
+  },
+  {
+    "func_va": "0x141cf25c9",
+    "func_size": 608,
+    "unique_string_hits": 1,
+    "strings": [
+      "ActorDebug/RegionNoPoints"
+    ]
+  },
+  {
+    "func_va": "0x1422135b0",
+    "func_size": 605,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x1423eaa60",
+    "func_size": 604,
+    "unique_string_hits": 1,
+    "strings": [
+      "CreepIsPresent"
+    ]
+  },
+  {
+    "func_va": "0x1410db8f0",
+    "func_size": 597,
+    "unique_string_hits": 1,
+    "strings": [
+      "@UI/TournamentPortalFrame/NextTournamentName"
+    ]
+  },
+  {
+    "func_va": "0x140cf5ee9",
+    "func_size": 590,
+    "unique_string_hits": 1,
+    "strings": [
+      "IsChinaRegion"
+    ]
+  },
+  {
+    "func_va": "0x1423ea5a0",
+    "func_size": 584,
+    "unique_string_hits": 1,
+    "strings": [
+      "CliffLevel"
+    ]
+  },
+  {
+    "func_va": "0x142205288",
+    "func_size": 582,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x1422634c0",
+    "func_size": 573,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x1422758f0",
+    "func_size": 573,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x141e38340",
+    "func_size": 571,
+    "unique_string_hits": 1,
+    "strings": [
+      "ActorDebug/CanOnlyHaveOneCActorTerrain"
+    ]
+  },
+  {
+    "func_va": "0x142213290",
+    "func_size": 568,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x14222ee50",
+    "func_size": 565,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x141d288a7",
+    "func_size": 555,
+    "unique_string_hits": 1,
+    "strings": [
+      "ActorDebug/InvalidCreepHeightClassValue"
+    ]
+  },
+  {
+    "func_va": "0x142257580",
+    "func_size": 551,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x140dd4d30",
+    "func_size": 544,
+    "unique_string_hits": 1,
+    "strings": [
+      "TournamentDialogs/TournamentPortalClosedDialogTemplate"
+    ]
+  },
+  {
+    "func_va": "0x14140da40",
+    "func_size": 542,
+    "unique_string_hits": 1,
+    "strings": [
+      "Minimap Terrain"
+    ]
+  },
+  {
+    "func_va": "0x142266600",
+    "func_size": 534,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x142204038",
+    "func_size": 527,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  },
+  {
+    "func_va": "0x14242bec0",
+    "func_size": 524,
+    "unique_string_hits": 1,
+    "strings": [
+      "region"
+    ]
+  },
+  {
+    "func_va": "0x141d46b70",
+    "func_size": 524,
+    "unique_string_hits": 1,
+    "strings": [
+      "Replacements"
+    ]
+  },
+  {
+    "func_va": "0x1421f8f52",
+    "func_size": 523,
+    "unique_string_hits": 1,
+    "strings": [
+      "D:\\work\\branches\\SC2.5.0.c\\Code\\Game\\Server\\Generated\\Protocol\\Creep\\Protocol\\BSN_ProtocolHard.cpp"
+    ]
+  }
+]

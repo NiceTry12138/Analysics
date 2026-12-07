@@ -1,0 +1,14 @@
+{
+  "target": "/Volumes/\u65b0\u52a0\u5377/StarCraft II/Versions/Base96242/SC2_x64.exe",
+  "image_base": "0x140000000",
+  "pdata_function_count": 219682,
+  "rtti_col_count": 3006,
+  "rtti_vtable_count": 3006,
+  "rtti_interesting_count": 1176,
+  "string_domain_counts": {
+    "pathfinding_terrain": 1498,
+    "networking_sync": 483,
+    "unit_behavior": 415
+  },
+  "strings_with_lea_xref": 1413
+}

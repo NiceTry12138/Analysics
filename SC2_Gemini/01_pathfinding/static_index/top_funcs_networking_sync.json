@@ -1,0 +1,1681 @@
+[
+  {
+    "func_va": "0x141371540",
+    "func_size": 5914,
+    "unique_string_hits": 13,
+    "strings": [
+      ">.GameLoop<",
+      "Desync Events:",
+      "Desync between peers in network session.",
+      "Desync.Current.GameChecksums",
+      "Desync.Current.SessionChecksums",
+      "Desync.GameStart.ModChecksums<",
+      "Desync.GameStart.SessionLobby.Turn<",
+      "Desync.History.GameChecksums.Turn<",
+      "Desync.History.SessionChecksums.Turn<",
+      "GameLoop",
+      "[:Desync.Partition<",
+      "[Desync.GameLoop] ",
+      "[Desync.Partition<"
+    ]
+  },
+  {
+    "func_va": "0x140b91f30",
+    "func_size": 2200,
+    "unique_string_hits": 10,
+    "strings": [
+      "Can't issue actions in a replay",
+      "Can't save a replay of a replay",
+      "MapCommand not support in replay",
+      "Must end current replay before you join a game",
+      "Not allowed during replays",
+      "Not currently recording a replay. May be caused by using RequestQuickLoad.",
+      "Not in a replay",
+      "Not supported in replays",
+      "RestartGame not supported for replays",
+      "SaveReplay not supported for replays"
+    ]
+  },
+  {
+    "func_va": "0x14003cb10",
+    "func_size": 77018,
+    "unique_string_hits": 9,
+    "strings": [
+      "LobbyReplayInfoFrame",
+      "LobbyReplayInfoTileListItem",
+      "LobbyResumeReplayFrame",
+      "LobbyResumeReplayTileListItem",
+      "RenameReplayDialog",
+      "ReplayFilePanel",
+      "ReplayFilePanelListBoxItem",
+      "SaveReplayDialog",
+      "ScreenReplay"
+    ]
+  },
+  {
+    "func_va": "0x140983918",
+    "func_size": 8112,
+    "unique_string_hits": 6,
+    "strings": [
+      "CAMChecksum",
+      "CRMChecksum",
+      "DefinitionChecksum",
+      "IsReplaying",
+      "IsResumingReplay",
+      "WorkingSetChecksum"
+    ]
+  },
+  {
+    "func_va": "0x140b594a0",
+    "func_size": 1441,
+    "unique_string_hits": 6,
+    "strings": [
+      "@UI/ReplayDecSpeed",
+      "@UI/ReplayHide",
+      "@UI/ReplayIncSpeed",
+      "@UI/ReplayPause",
+      "@UI/ReplayPlay",
+      "@UI/ReplayRestart"
+    ]
+  },
+  {
+    "func_va": "0x14106dd50",
+    "func_size": 966,
+    "unique_string_hits": 6,
+    "strings": [
+      "All players must have the same Multi.<PRODUCT>Replay file in their install folder.",
+      "Can only watch replays created in the Release Candidate application.",
+      "Can only watch replays from build ",
+      "Can't watch replays of Battle.net games.",
+      "Failed to open replay.",
+      "Failed to read replay data."
+    ]
+  },
+  {
+    "func_va": "0x14136bfac",
+    "func_size": 2346,
+    "unique_string_hits": 5,
+    "strings": [
+      ">.GameLoop<",
+      "A desync occurred:",
+      "Desync.History.GameChecksums.Turn<",
+      "Desync.History.SessionChecksums.Turn<",
+      "Replay Desync"
+    ]
+  },
+  {
+    "func_va": "0x1405609d0",
+    "func_size": 8796,
+    "unique_string_hits": 4,
+    "strings": [
+      "<LoadGameLoop>",
+      "Checksums",
+      "GameLoop",
+      "ScriptChecksum"
+    ]
+  },
+  {
+    "func_va": "0x141368231",
+    "func_size": 3967,
+    "unique_string_hits": 4,
+    "strings": [
+      "BSN::Array<struct NNet::Game::SHijackReplayGameUserInfo,16>::Append",
+      "BSN::Array<struct NNet::Game::SHijackReplayGameUserInfo,16>::Grow",
+      "BSN::Array<struct NNet::Game::SHijackReplayGameUserInfo,16>::operator []",
+      "BSN::Array<struct NNet::Game::SHijackReplaySessionUserInfo,16>::operator []"
+    ]
+  },
+  {
+    "func_va": "0x14136b9af",
+    "func_size": 1261,
+    "unique_string_hits": 4,
+    "strings": [
+      "A desync occurred:",
+      "Desync",
+      "[:Desync.Partition<",
+      "[Desync.Partition<"
+    ]
+  },
+  {
+    "func_va": "0x142160020",
+    "func_size": 479,
+    "unique_string_hits": 4,
+    "strings": [
+      "%s - fail to decompress checksum %u",
+      "%s - fail to read checksum %u %u",
+      "%s - fail to validate checksum %u %u",
+      "System_Mopaq::SectorReadHandler::InitializeChecksumTable"
+    ]
+  },
+  {
+    "func_va": "0x1410803d9",
+    "func_size": 147,
+    "unique_string_hits": 4,
+    "strings": [
+      "@UI/ScreenReplay/CreateLobby/IncompatibleCampaignReplayTooltip",
+      "@UI/ScreenReplay/CreateLobby/IncompatibleChallengeReplayTooltip",
+      "@UI/ScreenReplay/CreateLobby/IncompatibleInvalidReplayTooltip",
+      "@UI/ScreenReplay/CreateLobby/IncompatibleVersionTooltip"
+    ]
+  },
+  {
+    "func_va": "0x140028980",
+    "func_size": 44571,
+    "unique_string_hits": 3,
+    "strings": [
+      "ConvertToReplayButton",
+      "ReplayPanel",
+      "ResumeReplayDialog"
+    ]
+  },
+  {
+    "func_va": "0x140ced383",
+    "func_size": 1779,
+    "unique_string_hits": 3,
+    "strings": [
+      "BSN::Array<struct Battlenet::S2Game::Replay::Slot,16>::Grow",
+      "BSN::Array<struct Battlenet::S2Game::Replay::Slot,16>::SetCount",
+      "BSN::Array<struct Battlenet::S2Game::Replay::Slot,16>::operator []"
+    ]
+  },
+  {
+    "func_va": "0x1409dc186",
+    "func_size": 1751,
+    "unique_string_hits": 3,
+    "strings": [
+      "Invalid replay, no cache handles or mod_path found.",
+      "Not a two-player replay.",
+      "This replay requires map_data to be set."
+    ]
+  },
+  {
+    "func_va": "0x14069fde0",
+    "func_size": 854,
+    "unique_string_hits": 3,
+    "strings": [
+      "Checksum disabled.",
+      "Checksum enabled.",
+      "checksum"
+    ]
+  },
+  {
+    "func_va": "0x14136f92e",
+    "func_size": 761,
+    "unique_string_hits": 3,
+    "strings": [
+      "ReceiveTurn-CATCHUP-DESYNC",
+      "ReceiveTurn-CSessionOverEvent-DESYNC",
+      "ReceiveTurn-DESYNC"
+    ]
+  },
+  {
+    "func_va": "0x140b5a3bc",
+    "func_size": 293,
+    "unique_string_hits": 3,
+    "strings": [
+      "@UI/ReplayComplete",
+      "@UI/ReplayFastForwarding",
+      "@UI/ReplayLoading"
+    ]
+  },
+  {
+    "func_va": "0x14033f6a0",
+    "func_size": 89236,
+    "unique_string_hits": 2,
+    "strings": [
+      "AcquirePlayer",
+      "CFixed"
+    ]
+  },
+  {
+    "func_va": "0x1403de160",
+    "func_size": 70467,
+    "unique_string_hits": 2,
+    "strings": [
+      "CFixed",
+      "SuppressSkinsInReplay"
+    ]
+  },
+  {
+    "func_va": "0x1400c9ec0",
+    "func_size": 26819,
+    "unique_string_hits": 2,
+    "strings": [
+      "IsDuringReplay",
+      "SActorTermIsDuringReplay"
+    ]
+  },
+  {
+    "func_va": "0x1401966c0",
+    "func_size": 7356,
+    "unique_string_hits": 2,
+    "strings": [
+      "DESYNC",
+      "REPLAY-DESYNC"
+    ]
+  },
+  {
+    "func_va": "0x140a94db0",
+    "func_size": 2641,
+    "unique_string_hits": 2,
+    "strings": [
+      "ConvertToReplayButton",
+      "ConvertToReplayButton/Button"
+    ]
+  },
+  {
+    "func_va": "0x14092c640",
+    "func_size": 2565,
+    "unique_string_hits": 2,
+    "strings": [
+      "UIContainer/FullscreenUpperContainer/ObserverPanelMovingContainer/ReplayPanel",
+      "UIContainer/FullscreenUpperContainer/ReplayLabel"
+    ]
+  },
+  {
+    "func_va": "0x141362b30",
+    "func_size": 2338,
+    "unique_string_hits": 2,
+    "strings": [
+      "replay sync playback.log",
+      "replay sync record.log"
+    ]
+  },
+  {
+    "func_va": "0x1413cd7c0",
+    "func_size": 2068,
+    "unique_string_hits": 2,
+    "strings": [
+      ".SC2Replay",
+      "Multi.SC2Replay"
+    ]
+  },
+  {
+    "func_va": "0x1413cd030",
+    "func_size": 1921,
+    "unique_string_hits": 2,
+    "strings": [
+      ".StormReplay",
+      "Multi.StormReplay"
+    ]
+  },
+  {
+    "func_va": "0x141050208",
+    "func_size": 1891,
+    "unique_string_hits": 2,
+    "strings": [
+      "IsReplayLobby",
+      "IsResumeReplay"
+    ]
+  },
+  {
+    "func_va": "0x14106d34d",
+    "func_size": 1834,
+    "unique_string_hits": 2,
+    "strings": [
+      "Map is different than map used to create replay.",
+      "Mods are different than mods used to create replay."
+    ]
+  },
+  {
+    "func_va": "0x140199e10",
+    "func_size": 1656,
+    "unique_string_hits": 2,
+    "strings": [
+      "DESYNC",
+      "REPLAY-DESYNC"
+    ]
+  },
+  {
+    "func_va": "0x14104d0f0",
+    "func_size": 1600,
+    "unique_string_hits": 2,
+    "strings": [
+      "IsReplayLobby",
+      "IsResumeReplay"
+    ]
+  },
+  {
+    "func_va": "0x1424aae00",
+    "func_size": 964,
+    "unique_string_hits": 2,
+    "strings": [
+      "Failed to open replay file: %s",
+      "Version mismatch: %s ReplayVersion: %u ClientVersion: %u"
+    ]
+  },
+  {
+    "func_va": "0x140c46591",
+    "func_size": 799,
+    "unique_string_hits": 2,
+    "strings": [
+      "BSN::Array<struct NNet::Game::SHijackReplaySessionUserInfo,16>::Append",
+      "BSN::Array<struct NNet::Game::SHijackReplaySessionUserInfo,16>::Grow"
+    ]
+  },
+  {
+    "func_va": "0x140db7890",
+    "func_size": 720,
+    "unique_string_hits": 2,
+    "strings": [
+      "@UI/AllReplays",
+      "@UI/AutoReplays"
+    ]
+  },
+  {
+    "func_va": "0x140a9c510",
+    "func_size": 664,
+    "unique_string_hits": 2,
+    "strings": [
+      "@UI/GameMenuQuitReplay_Control",
+      "@UI/GameMenuQuitReplay_Hotkey"
+    ]
+  },
+  {
+    "func_va": "0x140ced0e2",
+    "func_size": 652,
+    "unique_string_hits": 2,
+    "strings": [
+      "BSN::DynArray<struct Battlenet::S2Game::Replay::Event,1024>::EnsureSpace",
+      "BSN::DynArray<struct Battlenet::S2Game::Replay::Event,1024>::ReAlloc"
+    ]
+  },
+  {
+    "func_va": "0x142075160",
+    "func_size": 647,
+    "unique_string_hits": 2,
+    "strings": [
+      "ReplayLaunchStats",
+      "replayVersion"
+    ]
+  },
+  {
+    "func_va": "0x14136cb8e",
+    "func_size": 608,
+    "unique_string_hits": 2,
+    "strings": [
+      "BSN::Array<struct NNet::Game::SHijackReplaySessionUserInfo,16>::Append",
+      "BSN::Array<struct NNet::Game::SHijackReplaySessionUserInfo,16>::Grow"
+    ]
+  },
+  {
+    "func_va": "0x140b98eea",
+    "func_size": 539,
+    "unique_string_hits": 2,
+    "strings": [
+      "Cannot save replay data",
+      "TempWarmstartReplay.SC2Replay"
+    ]
+  },
+  {
+    "func_va": "0x140fe3b90",
+    "func_size": 534,
+    "unique_string_hits": 2,
+    "strings": [
+      "ReplayPanel/ReplayInterfacePulldown",
+      "ReplayPanel/ReplayTimeCheckBox"
+    ]
+  },
+  {
+    "func_va": "0x141082fa0",
+    "func_size": 426,
+    "unique_string_hits": 2,
+    "strings": [
+      "RenameReplayButton",
+      "WatchReplayButton"
+    ]
+  },
+  {
+    "func_va": "0x14107fee0",
+    "func_size": 284,
+    "unique_string_hits": 2,
+    "strings": [
+      "@@UI/ScreenReplay/ContextMenu/Recover",
+      "@@UI/ScreenReplay/ContextMenu/Recover/Tooltip"
+    ]
+  },
+  {
+    "func_va": "0x140b91c84",
+    "func_size": 274,
+    "unique_string_hits": 2,
+    "strings": [
+      "Replay build version is not available.",
+      "Required files of replay build version are not available."
+    ]
+  },
+  {
+    "func_va": "0x14091fcb0",
+    "func_size": 229,
+    "unique_string_hits": 2,
+    "strings": [
+      "@UI/Text/GameOver_Desync",
+      "@UI/Text/GameOver_ReplayDesync"
+    ]
+  },
+  {
+    "func_va": "0x141395380",
+    "func_size": 194,
+    "unique_string_hits": 2,
+    "strings": [
+      "BSN::Array<struct NNet::Game::SHijackReplaySessionUserInfo,16>::Grow",
+      "BSN::Array<struct NNet::Game::SHijackReplaySessionUserInfo,16>::SetCount"
+    ]
+  },
+  {
+    "func_va": "0x140a9bc8c",
+    "func_size": 149,
+    "unique_string_hits": 2,
+    "strings": [
+      "@UI/GameMenuConvertToReplayQuit_Control",
+      "@UI/GameMenuConvertToReplay_Control"
+    ]
+  },
+  {
+    "func_va": "0x1402a0590",
+    "func_size": 177536,
+    "unique_string_hits": 1,
+    "strings": [
+      "CFixed"
+    ]
+  },
+  {
+    "func_va": "0x1402f94d0",
+    "func_size": 132806,
+    "unique_string_hits": 1,
+    "strings": [
+      "CFixed"
+    ]
+  },
+  {
+    "func_va": "0x14023c280",
+    "func_size": 105007,
+    "unique_string_hits": 1,
+    "strings": [
+      "CFixed"
+    ]
+  },
+  {
+    "func_va": "0x1400e5f50",
+    "func_size": 102768,
+    "unique_string_hits": 1,
+    "strings": [
+      "TriggerAddEventPlanetPanelReplayPressed"
+    ]
+  },
+  {
+    "func_va": "0x1403ad3d0",
+    "func_size": 94164,
+    "unique_string_hits": 1,
+    "strings": [
+      "CFixed"
+    ]
+  },
+  {
+    "func_va": "0x140495700",
+    "func_size": 69137,
+    "unique_string_hits": 1,
+    "strings": [
+      "CFixed"
+    ]
+  },
+  {
+    "func_va": "0x1404cab00",
+    "func_size": 61230,
+    "unique_string_hits": 1,
+    "strings": [
+      "CFixed"
+    ]
+  },
+  {
+    "func_va": "0x140213d10",
+    "func_size": 51679,
+    "unique_string_hits": 1,
+    "strings": [
+      "CFixed"
+    ]
+  },
+  {
+    "func_va": "0x140435ec0",
+    "func_size": 18669,
+    "unique_string_hits": 1,
+    "strings": [
+      "CFixed"
+    ]
+  },
+  {
+    "func_va": "0x1404e6340",
+    "func_size": 15743,
+    "unique_string_hits": 1,
+    "strings": [
+      "CFixed"
+    ]
+  },
+  {
+    "func_va": "0x1404b7580",
+    "func_size": 14550,
+    "unique_string_hits": 1,
+    "strings": [
+      "CFixed"
+    ]
+  },
+  {
+    "func_va": "0x14038e880",
+    "func_size": 13938,
+    "unique_string_hits": 1,
+    "strings": [
+      "CFixed"
+    ]
+  },
+  {
+    "func_va": "0x140474470",
+    "func_size": 10717,
+    "unique_string_hits": 1,
+    "strings": [
+      "CFixed"
+    ]
+  },
+  {
+    "func_va": "0x1404ee200",
+    "func_size": 10695,
+    "unique_string_hits": 1,
+    "strings": [
+      "CFixed"
+    ]
+  },
+  {
+    "func_va": "0x14044ed90",
+    "func_size": 10320,
+    "unique_string_hits": 1,
+    "strings": [
+      "IgnorePlayerRace"
+    ]
+  },
+  {
+    "func_va": "0x140479750",
+    "func_size": 8832,
+    "unique_string_hits": 1,
+    "strings": [
+      "CFixed"
+    ]
+  },
+  {
+    "func_va": "0x14047e080",
+    "func_size": 8485,
+    "unique_string_hits": 1,
+    "strings": [
+      "CFixed"
+    ]
+  },
+  {
+    "func_va": "0x1404f2810",
+    "func_size": 8223,
+    "unique_string_hits": 1,
+    "strings": [
+      "CFixed"
+    ]
+  },
+  {
+    "func_va": "0x1404f6330",
+    "func_size": 7220,
+    "unique_string_hits": 1,
+    "strings": [
+      "CFixed"
+    ]
+  },
+  {
+    "func_va": "0x140441d20",
+    "func_size": 6773,
+    "unique_string_hits": 1,
+    "strings": [
+      "CFixed"
+    ]
+  },
+  {
+    "func_va": "0x1403cd520",
+    "func_size": 5416,
+    "unique_string_hits": 1,
+    "strings": [
+      "CFixed"
+    ]
+  },
+  {
+    "func_va": "0x14040c530",
+    "func_size": 4995,
+    "unique_string_hits": 1,
+    "strings": [
+      "CFixed"
+    ]
+  },
+  {
+    "func_va": "0x14031ccb0",
+    "func_size": 4957,
+    "unique_string_hits": 1,
+    "strings": [
+      "CFixed"
+    ]
+  },
+  {
+    "func_va": "0x14041ca80",
+    "func_size": 4027,
+    "unique_string_hits": 1,
+    "strings": [
+      "CFixed"
+    ]
+  },
+  {
+    "func_va": "0x140410db0",
+    "func_size": 3865,
+    "unique_string_hits": 1,
+    "strings": [
+      "CFixed"
+    ]
+  },
+  {
+    "func_va": "0x1404878c0",
+    "func_size": 3462,
+    "unique_string_hits": 1,
+    "strings": [
+      "CFixed"
+    ]
+  },
+  {
+    "func_va": "0x1427517b0",
+    "func_size": 2963,
+    "unique_string_hits": 1,
+    "strings": [
+      "BSN::Optional<struct Battlenet::S2Game::Replay::LobbyInfo>::Get"
+    ]
+  },
+  {
+    "func_va": "0x1404552f0",
+    "func_size": 2897,
+    "unique_string_hits": 1,
+    "strings": [
+      "CFixed"
+    ]
+  },
+  {
+    "func_va": "0x1413caf90",
+    "func_size": 2328,
+    "unique_string_hits": 1,
+    "strings": [
+      "UI/BattleNetCachePrePopulateProgressProcessingReplays"
+    ]
+  },
+  {
+    "func_va": "0x14017401b",
+    "func_size": 2207,
+    "unique_string_hits": 1,
+    "strings": [
+      "build-replay-hash"
+    ]
+  },
+  {
+    "func_va": "0x14043bb60",
+    "func_size": 1831,
+    "unique_string_hits": 1,
+    "strings": [
+      "CFixed"
+    ]
+  },
+  {
+    "func_va": "0x140456d20",
+    "func_size": 1745,
+    "unique_string_hits": 1,
+    "strings": [
+      "CFixed"
+    ]
+  },
+  {
+    "func_va": "0x1427510f0",
+    "func_size": 1718,
+    "unique_string_hits": 1,
+    "strings": [
+      "BSN::Optional<struct Battlenet::S2Game::Replay::LobbyInfo>::Get"
+    ]
+  },
+  {
+    "func_va": "0x140b988d1",
+    "func_size": 1454,
+    "unique_string_hits": 1,
+    "strings": [
+      "TempStartReplay.SC2Replay"
+    ]
+  },
+  {
+    "func_va": "0x140d14a10",
+    "func_size": 1439,
+    "unique_string_hits": 1,
+    "strings": [
+      "StandardFilePanel/VersionQueryReplayConfirmationDialogTemplate"
+    ]
+  },
+  {
+    "func_va": "0x1403cf730",
+    "func_size": 1308,
+    "unique_string_hits": 1,
+    "strings": [
+      "CFixed"
+    ]
+  },
+  {
+    "func_va": "0x14106ec30",
+    "func_size": 1276,
+    "unique_string_hits": 1,
+    "strings": [
+      "MultiBackground/JoinPanel/ReplayButton"
+    ]
+  },
+  {
+    "func_va": "0x1413cbdb0",
+    "func_size": 1188,
+    "unique_string_hits": 1,
+    "strings": [
+      "Pre-populate Cache Replays Thread"
+    ]
+  },
+  {
+    "func_va": "0x140981a7a",
+    "func_size": 1181,
+    "unique_string_hits": 1,
+    "strings": [
+      "BSN::Array<struct NNet::Game::SHijackReplayGameUserInfo,16>::operator []"
+    ]
+  },
+  {
+    "func_va": "0x140d1d475",
+    "func_size": 1124,
+    "unique_string_hits": 1,
+    "strings": [
+      "replay"
+    ]
+  },
+  {
+    "func_va": "0x140470710",
+    "func_size": 1050,
+    "unique_string_hits": 1,
+    "strings": [
+      "CFixed"
+    ]
+  },
+  {
+    "func_va": "0x140b95fe9",
+    "func_size": 987,
+    "unique_string_hits": 1,
+    "strings": [
+      "Could not open initData for the replay: "
+    ]
+  },
+  {
+    "func_va": "0x1413733c8",
+    "func_size": 921,
+    "unique_string_hits": 1,
+    "strings": [
+      "gameLoop="
+    ]
+  },
+  {
+    "func_va": "0x14297aba0",
+    "func_size": 860,
+    "unique_string_hits": 1,
+    "strings": [
+      "schannel: failed to setup replay detection"
+    ]
+  },
+  {
+    "func_va": "0x140989670",
+    "func_size": 814,
+    "unique_string_hits": 1,
+    "strings": [
+      "isReplay"
+    ]
+  },
+  {
+    "func_va": "0x140b9805a",
+    "func_size": 763,
+    "unique_string_hits": 1,
+    "strings": [
+      "TempReplayInfo.SC2Replay"
+    ]
+  },
+  {
+    "func_va": "0x141372c60",
+    "func_size": 763,
+    "unique_string_hits": 1,
+    "strings": [
+      "Desync between peers in network session."
+    ]
+  },
+  {
+    "func_va": "0x140fef050",
+    "func_size": 692,
+    "unique_string_hits": 1,
+    "strings": [
+      "@UI/PartyReadyPanel/ReplayMessage"
+    ]
+  },
+  {
+    "func_va": "0x1406a7fe7",
+    "func_size": 683,
+    "unique_string_hits": 1,
+    "strings": [
+      "BSN::Array<struct NNet::Game::SHijackReplayGameUserInfo,16>::operator []"
+    ]
+  },
+  {
+    "func_va": "0x14136f4ea",
+    "func_size": 679,
+    "unique_string_hits": 1,
+    "strings": [
+      "Multiplayer Desync"
+    ]
+  },
+  {
+    "func_va": "0x141014eb2",
+    "func_size": 671,
+    "unique_string_hits": 1,
+    "strings": [
+      "@UI/FilePanelRenameReplayDialogTitle"
+    ]
+  },
+  {
+    "func_va": "0x141073730",
+    "func_size": 655,
+    "unique_string_hits": 1,
+    "strings": [
+      "NavigationContainer/ReplayButton"
+    ]
+  },
+  {
+    "func_va": "0x140560450",
+    "func_size": 615,
+    "unique_string_hits": 1,
+    "strings": [
+      "GameUpdateChecksums(e_updateChecksumsGameInitializeSource)"
+    ]
+  },
+  {
+    "func_va": "0x140dafa60",
+    "func_size": 597,
+    "unique_string_hits": 1,
+    "strings": [
+      "@UI/AllReplays"
+    ]
+  },
+  {
+    "func_va": "0x140121e90",
+    "func_size": 593,
+    "unique_string_hits": 1,
+    "strings": [
+      "Replays\\"
+    ]
+  },
+  {
+    "func_va": "0x140b98382",
+    "func_size": 546,
+    "unique_string_hits": 1,
+    "strings": [
+      "TempReplay.SC2Replay"
+    ]
+  },
+  {
+    "func_va": "0x14139e507",
+    "func_size": 543,
+    "unique_string_hits": 1,
+    "strings": [
+      "GameLoop:"
+    ]
+  },
+  {
+    "func_va": "0x141020100",
+    "func_size": 517,
+    "unique_string_hits": 1,
+    "strings": [
+      "ReplayPanel"
+    ]
+  },
+  {
+    "func_va": "0x1409dbfc0",
+    "func_size": 454,
+    "unique_string_hits": 1,
+    "strings": [
+      "Replay is from an incompatible game version"
+    ]
+  },
+  {
+    "func_va": "0x140121cc0",
+    "func_size": 450,
+    "unique_string_hits": 1,
+    "strings": [
+      "Replays\\"
+    ]
+  },
+  {
+    "func_va": "0x141061520",
+    "func_size": 441,
+    "unique_string_hits": 1,
+    "strings": [
+      "UI/Text/GameOver_Desync"
+    ]
+  },
+  {
+    "func_va": "0x14107bcc0",
+    "func_size": 441,
+    "unique_string_hits": 1,
+    "strings": [
+      "UI/Text/GameOver_Desync"
+    ]
+  },
+  {
+    "func_va": "0x140bf3bd0",
+    "func_size": 437,
+    "unique_string_hits": 1,
+    "strings": [
+      "@UI/BattleReportPanelReplayDifficulty"
+    ]
+  },
+  {
+    "func_va": "0x1413cc2e3",
+    "func_size": 408,
+    "unique_string_hits": 1,
+    "strings": [
+      "Replays/"
+    ]
+  },
+  {
+    "func_va": "0x1410804ba",
+    "func_size": 402,
+    "unique_string_hits": 1,
+    "strings": [
+      "@@UI/ScreenReplay/ContextMenu/Recover"
+    ]
+  },
+  {
+    "func_va": "0x1420c0283",
+    "func_size": 394,
+    "unique_string_hits": 1,
+    "strings": [
+      "BSN::Array<struct Battlenet::S2Game::Replay::Slot,16>::operator []"
+    ]
+  },
+  {
+    "func_va": "0x140fa52fe",
+    "func_size": 355,
+    "unique_string_hits": 1,
+    "strings": [
+      "BSN::DynArray<struct Battlenet::S2Game::Replay::Event,1024>::operator []"
+    ]
+  },
+  {
+    "func_va": "0x141083ac0",
+    "func_size": 347,
+    "unique_string_hits": 1,
+    "strings": [
+      "@UI/ScreenScore/ReplayDisabledTooltip"
+    ]
+  },
+  {
+    "func_va": "0x1400397b0",
+    "func_size": 345,
+    "unique_string_hits": 1,
+    "strings": [
+      "ShowWhenReplaying"
+    ]
+  },
+  {
+    "func_va": "0x1403313c0",
+    "func_size": 339,
+    "unique_string_hits": 1,
+    "strings": [
+      "CFixed"
+    ]
+  },
+  {
+    "func_va": "0x141373802",
+    "func_size": 337,
+    "unique_string_hits": 1,
+    "strings": [
+      "Desync between recorded replay and playback simulation."
+    ]
+  },
+  {
+    "func_va": "0x142415d50",
+    "func_size": 330,
+    "unique_string_hits": 1,
+    "strings": [
+      "TriggerAddEventPlanetPanelReplayPressed"
+    ]
+  },
+  {
+    "func_va": "0x14107f810",
+    "func_size": 308,
+    "unique_string_hits": 1,
+    "strings": [
+      "ReplayPanel"
+    ]
+  },
+  {
+    "func_va": "0x140c0b3f0",
+    "func_size": 304,
+    "unique_string_hits": 1,
+    "strings": [
+      "ConvertToReplayButton"
+    ]
+  },
+  {
+    "func_va": "0x140f32d1a",
+    "func_size": 283,
+    "unique_string_hits": 1,
+    "strings": [
+      "@UI/CustomGameInvitePanel/MessageReplay"
+    ]
+  },
+  {
+    "func_va": "0x1409911a0",
+    "func_size": 278,
+    "unique_string_hits": 1,
+    "strings": [
+      "isReplay"
+    ]
+  },
+  {
+    "func_va": "0x140da8370",
+    "func_size": 277,
+    "unique_string_hits": 1,
+    "strings": [
+      "@UI/ReplaySupportedVersion"
+    ]
+  },
+  {
+    "func_va": "0x1409dc85d",
+    "func_size": 251,
+    "unique_string_hits": 1,
+    "strings": [
+      "Loading replay failed"
+    ]
+  },
+  {
+    "func_va": "0x14006fe40",
+    "func_size": 231,
+    "unique_string_hits": 1,
+    "strings": [
+      "lastReplayFilePath"
+    ]
+  },
+  {
+    "func_va": "0x140089a00",
+    "func_size": 207,
+    "unique_string_hits": 1,
+    "strings": [
+      "replaySavePath"
+    ]
+  },
+  {
+    "func_va": "0x14000f8e0",
+    "func_size": 205,
+    "unique_string_hits": 1,
+    "strings": [
+      "replayinterface"
+    ]
+  },
+  {
+    "func_va": "0x140b91bc0",
+    "func_size": 196,
+    "unique_string_hits": 1,
+    "strings": [
+      "Failed to parse replay header."
+    ]
+  },
+  {
+    "func_va": "0x140f32e9d",
+    "func_size": 187,
+    "unique_string_hits": 1,
+    "strings": [
+      "@UI/CustomGameInvitePanel/MessageReplayParty"
+    ]
+  },
+  {
+    "func_va": "0x140b95e90",
+    "func_size": 180,
+    "unique_string_hits": 1,
+    "strings": [
+      "Could not open details for the replay: "
+    ]
+  },
+  {
+    "func_va": "0x14219d7a2",
+    "func_size": 176,
+    "unique_string_hits": 1,
+    "strings": [
+      "BSN::Array<struct Battlenet::S2Game::Replay::Slot,16>::Grow"
+    ]
+  },
+  {
+    "func_va": "0x140dac8e0",
+    "func_size": 169,
+    "unique_string_hits": 1,
+    "strings": [
+      "CSaveReplayPulldownData"
+    ]
+  },
+  {
+    "func_va": "0x140dac670",
+    "func_size": 169,
+    "unique_string_hits": 1,
+    "strings": [
+      "CReplayFilePanelListBoxData"
+    ]
+  },
+  {
+    "func_va": "0x140022cf0",
+    "func_size": 167,
+    "unique_string_hits": 1,
+    "strings": [
+      "VisualizePerGameLoop"
+    ]
+  },
+  {
+    "func_va": "0x140089ad0",
+    "func_size": 167,
+    "unique_string_hits": 1,
+    "strings": [
+      "savereplayonfatal"
+    ]
+  },
+  {
+    "func_va": "0x140089b80",
+    "func_size": 167,
+    "unique_string_hits": 1,
+    "strings": [
+      "savereplayonsuccess"
+    ]
+  },
+  {
+    "func_va": "0x14000c680",
+    "func_size": 166,
+    "unique_string_hits": 1,
+    "strings": [
+      "displayreplaytime"
+    ]
+  },
+  {
+    "func_va": "0x140b95f44",
+    "func_size": 165,
+    "unique_string_hits": 1,
+    "strings": [
+      "Could not open header for the replay: "
+    ]
+  },
+  {
+    "func_va": "0x140021e60",
+    "func_size": 162,
+    "unique_string_hits": 1,
+    "strings": [
+      "observedReplayPlayer"
+    ]
+  },
+  {
+    "func_va": "0x14006ff30",
+    "func_size": 161,
+    "unique_string_hits": 1,
+    "strings": [
+      "lastReplaySaveMode"
+    ]
+  },
+  {
+    "func_va": "0x1421eb8c0",
+    "func_size": 158,
+    "unique_string_hits": 1,
+    "strings": [
+      "BSN::DynArray<struct Battlenet::S2Game::Replay::Event,1024>::ReAlloc"
+    ]
+  },
+  {
+    "func_va": "0x1400518b0",
+    "func_size": 157,
+    "unique_string_hits": 1,
+    "strings": [
+      "DetailedChecksumming"
+    ]
+  },
+  {
+    "func_va": "0x14092c550",
+    "func_size": 145,
+    "unique_string_hits": 1,
+    "strings": [
+      "OnConvertToReplay"
+    ]
+  },
+  {
+    "func_va": "0x14093ac20",
+    "func_size": 141,
+    "unique_string_hits": 1,
+    "strings": [
+      "@UI/ReplayJumping"
+    ]
+  },
+  {
+    "func_va": "0x14091b3b0",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CReplayPanel"
+    ]
+  },
+  {
+    "func_va": "0x140afe360",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CResumeReplayDialog"
+    ]
+  },
+  {
+    "func_va": "0x140afb150",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CConvertToReplayButton"
+    ]
+  },
+  {
+    "func_va": "0x140d39bd0",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CRenameReplayDialog"
+    ]
+  },
+  {
+    "func_va": "0x140d3b910",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CScreenReplay"
+    ]
+  },
+  {
+    "func_va": "0x140d39cf0",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CReplayFilePanelListBoxItem"
+    ]
+  },
+  {
+    "func_va": "0x140d39c60",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CReplayFilePanel"
+    ]
+  },
+  {
+    "func_va": "0x140d3a320",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CSaveReplayDialog"
+    ]
+  },
+  {
+    "func_va": "0x140d36ff0",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CLobbyReplayInfoTileListItem"
+    ]
+  },
+  {
+    "func_va": "0x140d36f60",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CLobbyReplayInfoFrame"
+    ]
+  },
+  {
+    "func_va": "0x140d37110",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CLobbyResumeReplayTileListItem"
+    ]
+  },
+  {
+    "func_va": "0x140d37080",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CLobbyResumeReplayFrame"
+    ]
+  },
+  {
+    "func_va": "0x140da8800",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CSaveReplayPulldownData"
+    ]
+  },
+  {
+    "func_va": "0x14107f2b0",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CSaveReplayPulldownData"
+    ]
+  },
+  {
+    "func_va": "0x140da86b0",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CReplayFilePanelListBoxData"
+    ]
+  },
+  {
+    "func_va": "0x140fa0ce0",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CLobbyReplayInfoTileListData"
+    ]
+  },
+  {
+    "func_va": "0x140fa34d0",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CLobbyResumeReplayTileListData"
+    ]
+  },
+  {
+    "func_va": "0x14139569e",
+    "func_size": 126,
+    "unique_string_hits": 1,
+    "strings": [
+      "BSN::Array<struct NNet::Game::SHijackReplayGameUserInfo,16>::Grow"
+    ]
+  },
+  {
+    "func_va": "0x1421603f0",
+    "func_size": 120,
+    "unique_string_hits": 1,
+    "strings": [
+      "%s - failed to parse ChecksumTable"
+    ]
+  },
+  {
+    "func_va": "0x141dddc80",
+    "func_size": 114,
+    "unique_string_hits": 1,
+    "strings": [
+      "IsDuringReplay"
+    ]
+  },
+  {
+    "func_va": "0x14005eaf0",
+    "func_size": 113,
+    "unique_string_hits": 1,
+    "strings": [
+      "ShowReplay"
+    ]
+  },
+  {
+    "func_va": "0x140089e10",
+    "func_size": 105,
+    "unique_string_hits": 1,
+    "strings": [
+      "replay.details"
+    ]
+  },
+  {
+    "func_va": "0x140089da0",
+    "func_size": 105,
+    "unique_string_hits": 1,
+    "strings": [
+      "replay.details.backup"
+    ]
+  },
+  {
+    "func_va": "0x140089f60",
+    "func_size": 105,
+    "unique_string_hits": 1,
+    "strings": [
+      "replay.gamemetadata.json"
+    ]
+  },
+  {
+    "func_va": "0x14008a040",
+    "func_size": 105,
+    "unique_string_hits": 1,
+    "strings": [
+      "replay.initData"
+    ]
+  },
+  {
+    "func_va": "0x140089fd0",
+    "func_size": 105,
+    "unique_string_hits": 1,
+    "strings": [
+      "replay.initData.backup"
+    ]
+  },
+  {
+    "func_va": "0x14008a0b0",
+    "func_size": 105,
+    "unique_string_hits": 1,
+    "strings": [
+      "replay.input"
+    ]
+  },
+  {
+    "func_va": "0x140089ef0",
+    "func_size": 105,
+    "unique_string_hits": 1,
+    "strings": [
+      "replay.game.events"
+    ]
+  },
+  {
+    "func_va": "0x14008a200",
+    "func_size": 105,
+    "unique_string_hits": 1,
+    "strings": [
+      "replay.message.events"
+    ]
+  },
+  {
+    "func_va": "0x14008a3c0",
+    "func_size": 105,
+    "unique_string_hits": 1,
+    "strings": [
+      "replay.sync.events"
+    ]
+  },
+  {
+    "func_va": "0x14008a430",
+    "func_size": 105,
+    "unique_string_hits": 1,
+    "strings": [
+      "replay.sync.history"
+    ]
+  },
+  {
+    "func_va": "0x14008a580",
+    "func_size": 105,
+    "unique_string_hits": 1,
+    "strings": [
+      "replay.tracker.events"
+    ]
+  },
+  {
+    "func_va": "0x14008a350",
+    "func_size": 105,
+    "unique_string_hits": 1,
+    "strings": [
+      "replay.smartcam.events"
+    ]
+  },
+  {
+    "func_va": "0x140089d30",
+    "func_size": 105,
+    "unique_string_hits": 1,
+    "strings": [
+      "replay.attributes.events"
+    ]
+  },
+  {
+    "func_va": "0x14008a270",
+    "func_size": 105,
+    "unique_string_hits": 1,
+    "strings": [
+      "replay.resumable.events"
+    ]
+  },
+  {
+    "func_va": "0x14008a120",
+    "func_size": 105,
+    "unique_string_hits": 1,
+    "strings": [
+      "replay.load.info"
+    ]
+  },
+  {
+    "func_va": "0x140089e80",
+    "func_size": 105,
+    "unique_string_hits": 1,
+    "strings": [
+      "replay.event.info"
+    ]
+  },
+  {
+    "func_va": "0x14008a2e0",
+    "func_size": 105,
+    "unique_string_hits": 1,
+    "strings": [
+      "replay.server.battlelobby"
+    ]
+  },
+  {
+    "func_va": "0x14008a190",
+    "func_size": 105,
+    "unique_string_hits": 1,
+    "strings": [
+      "replay.local.battlelobby"
+    ]
+  },
+  {
+    "func_va": "0x14008a4a0",
+    "func_size": 105,
+    "unique_string_hits": 1,
+    "strings": [
+      "TempReadReplay"
+    ]
+  },
+  {
+    "func_va": "0x14008a510",
+    "func_size": 105,
+    "unique_string_hits": 1,
+    "strings": [
+      "TempWriteReplay"
+    ]
+  },
+  {
+    "func_va": "0x141383ce0",
+    "func_size": 99,
+    "unique_string_hits": 1,
+    "strings": [
+      "replay.key.frame.toc"
+    ]
+  },
+  {
+    "func_va": "0x1413681c0",
+    "func_size": 98,
+    "unique_string_hits": 1,
+    "strings": [
+      "HijackReplaySession"
+    ]
+  },
+  {
+    "func_va": "0x1421e3ac4",
+    "func_size": 94,
+    "unique_string_hits": 1,
+    "strings": [
+      "BSN::DynArray<struct Battlenet::S2Game::Replay::Event,1024>::EnsureSpace"
+    ]
+  },
+  {
+    "func_va": "0x1400ffd80",
+    "func_size": 92,
+    "unique_string_hits": 1,
+    "strings": [
+      "ServerReplay"
+    ]
+  },
+  {
+    "func_va": "0x1413643b0",
+    "func_size": 84,
+    "unique_string_hits": 1,
+    "strings": [
+      "ConvertToReplaySession"
+    ]
+  },
+  {
+    "func_va": "0x14006cbf0",
+    "func_size": 80,
+    "unique_string_hits": 1,
+    "strings": [
+      "ShowResumeReplay"
+    ]
+  },
+  {
+    "func_va": "0x142701680",
+    "func_size": 80,
+    "unique_string_hits": 1,
+    "strings": [
+      "BSN::Array<struct Battlenet::S2Game::Replay::Slot,16>::operator ="
+    ]
+  },
+  {
+    "func_va": "0x1421b5230",
+    "func_size": 77,
+    "unique_string_hits": 1,
+    "strings": [
+      "BSN::Optional<struct Battlenet::S2Game::Replay::LobbyContextData>::operator const struct Battlenet::S2Game::Replay::LobbyContextData &"
+    ]
+  },
+  {
+    "func_va": "0x142752460",
+    "func_size": 77,
+    "unique_string_hits": 1,
+    "strings": [
+      "BSN::Optional<struct Battlenet::S2Game::Replay::LobbyInfo>::Get"
+    ]
+  },
+  {
+    "func_va": "0x14219d75a",
+    "func_size": 72,
+    "unique_string_hits": 1,
+    "strings": [
+      "BSN::Array<struct Battlenet::S2Game::Replay::Slot,16>::SetCount"
+    ]
+  },
+  {
+    "func_va": "0x14139565a",
+    "func_size": 68,
+    "unique_string_hits": 1,
+    "strings": [
+      "BSN::Array<struct NNet::Game::SHijackReplayGameUserInfo,16>::SetCount"
+    ]
+  },
+  {
+    "func_va": "0x140fe4f50",
+    "func_size": 43,
+    "unique_string_hits": 1,
+    "strings": [
+      "@UI/ObserverOptions/ReplayInterfaceNone"
+    ]
+  }
+]

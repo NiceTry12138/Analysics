@@ -1,0 +1,1454 @@
+[
+  {
+    "func_va": "0x14023c280",
+    "func_size": 105007,
+    "unique_string_hits": 20,
+    "strings": [
+      "AcquireAttackers",
+      "AcquireFilters",
+      "AcquirePriority",
+      "AcquireRadius",
+      "AutoCastAcquireLevel",
+      "CAbilCmdFlags",
+      "CAbilCommand",
+      "CAbilLink",
+      "CAbilSetId",
+      "CBehaviorLink",
+      "CBehaviorLinkArray",
+      "CEffectLink",
+      "CFlagArray<e_classIdCAbilCount>",
+      "CMoverLink",
+      "CUnitLink",
+      "EAcquireLevel",
+      "EClassIdCAbil",
+      "FollowAcquireRange",
+      "Leash",
+      "ResourceAcquire"
+    ]
+  },
+  {
+    "func_va": "0x14033f6a0",
+    "func_size": 89236,
+    "unique_string_hits": 16,
+    "strings": [
+      "AcquirePlayer",
+      "CAbilLink",
+      "CBehaviorCategoryFlags",
+      "CBehaviorLink",
+      "CEffectLink",
+      "CFlagArray<e_classIdCAbilCount>",
+      "CFlagArray<e_classIdCBehaviorCount>",
+      "CMoverLink",
+      "CTurretLink",
+      "CUnitLink",
+      "CWeaponLink",
+      "EClassIdCAbil",
+      "EClassIdCBehavior",
+      "Leash",
+      "PeriodicEffect",
+      "PeriodicEffectRateMultiplier"
+    ]
+  },
+  {
+    "func_va": "0x1403ad3d0",
+    "func_size": 94164,
+    "unique_string_hits": 14,
+    "strings": [
+      "CAbilCommand",
+      "CAbilLink",
+      "CBehaviorCategoryFlags",
+      "CBehaviorLink",
+      "CEffectLink",
+      "CEffectOffset",
+      "CMoverLink",
+      "CTurretLink",
+      "CUnitLink",
+      "CWeaponLink",
+      "EClassIdCBehavior",
+      "PeriodicEffect",
+      "PeriodicEffectArray",
+      "PeriodicEffectRateMultiplier"
+    ]
+  },
+  {
+    "func_va": "0x140495700",
+    "func_size": 69137,
+    "unique_string_hits": 13,
+    "strings": [
+      "AcquireLeashRadius",
+      "AcquireLeashResetRadius",
+      "AcquireMovementLimit",
+      "CAbilCommand",
+      "CAbilLink",
+      "CBehaviorLink",
+      "CEffectLink",
+      "CMoverLink",
+      "CTurretLink",
+      "CUnitLink",
+      "CWeaponLink",
+      "DefaultAcquireLevel",
+      "EAcquireLevel"
+    ]
+  },
+  {
+    "func_va": "0x1404e6340",
+    "func_size": 15743,
+    "unique_string_hits": 11,
+    "strings": [
+      "AcquireCallForHelpFilters",
+      "AcquireCliffLevelRange",
+      "AcquireFilters",
+      "AcquirePrioritization",
+      "AcquireProvokeFilters",
+      "AcquireScanFilters",
+      "AcquireTargetSorts",
+      "Backswing",
+      "CEffectLink",
+      "CUnitLink",
+      "DamagePoint"
+    ]
+  },
+  {
+    "func_va": "0x1404cab00",
+    "func_size": 61230,
+    "unique_string_hits": 8,
+    "strings": [
+      "CAbilLink",
+      "CBehaviorCategoryFlags",
+      "CBehaviorLink",
+      "CEffectLink",
+      "CMoverLink",
+      "CUnitLink",
+      "CWeaponLink",
+      "EClassIdCAbil"
+    ]
+  },
+  {
+    "func_va": "0x1402a0590",
+    "func_size": 177536,
+    "unique_string_hits": 7,
+    "strings": [
+      "CAbilCommand",
+      "CAbilLink",
+      "CBehaviorLink",
+      "CEffectLink",
+      "CUnitLink",
+      "CWeaponLink",
+      "HoldPosition"
+    ]
+  },
+  {
+    "func_va": "0x1402f94d0",
+    "func_size": 132806,
+    "unique_string_hits": 7,
+    "strings": [
+      "CAbilCommand",
+      "CBehaviorLink",
+      "CEffectLink",
+      "CEffectLinks",
+      "CMoverLink",
+      "CUnitLink",
+      "HoldPosition"
+    ]
+  },
+  {
+    "func_va": "0x140213d10",
+    "func_size": 51679,
+    "unique_string_hits": 7,
+    "strings": [
+      "AcquireLeashRadius",
+      "AcquireLeashResetRadius",
+      "AcquireMovementLimit",
+      "CAbilLink",
+      "CBehaviorLink",
+      "CEffectLink",
+      "CUnitLink"
+    ]
+  },
+  {
+    "func_va": "0x1400e5f50",
+    "func_size": 102768,
+    "unique_string_hits": 6,
+    "strings": [
+      "AIDefenseThreat",
+      "AIGetTownThreats",
+      "AISelfDefenseThreatEval",
+      "TriggerAddEventUnitAcquiredTarget",
+      "UnitGroupFilterThreat",
+      "UnitOrderIsAcquired"
+    ]
+  },
+  {
+    "func_va": "0x140c1ef73",
+    "func_size": 788,
+    "unique_string_hits": 6,
+    "strings": [
+      "@@@UI/ButtonBorderQueueActiveHover",
+      "@@@UI/ButtonBorderQueueActiveNormal",
+      "@@@UI/ButtonBorderQueueInactive",
+      "@@@UI/ButtonBorderQueueInactive%02dNormal",
+      "@@@UI/ButtonBorderQueueUnresearched",
+      "@@@UI/ButtonBorderQueueUnresearched%02d"
+    ]
+  },
+  {
+    "func_va": "0x1403ffc50",
+    "func_size": 28419,
+    "unique_string_hits": 4,
+    "strings": [
+      "CAbilLink",
+      "CUnitLink",
+      "HeroicAbilArray",
+      "SHeroHeroicAbility"
+    ]
+  },
+  {
+    "func_va": "0x1404f6330",
+    "func_size": 7220,
+    "unique_string_hits": 4,
+    "strings": [
+      "CAbilLink",
+      "CEffectLink",
+      "CUnitLink",
+      "CWeaponLink"
+    ]
+  },
+  {
+    "func_va": "0x140263830",
+    "func_size": 5692,
+    "unique_string_hits": 4,
+    "strings": [
+      "CAbilCommand",
+      "CBehaviorLink",
+      "CEffectLink",
+      "CUnitLink"
+    ]
+  },
+  {
+    "func_va": "0x140470710",
+    "func_size": 1050,
+    "unique_string_hits": 4,
+    "strings": [
+      "CAbilLink",
+      "CUnitLink",
+      "STacAbilData",
+      "TacAbilData"
+    ]
+  },
+  {
+    "func_va": "0x140361d00",
+    "func_size": 15692,
+    "unique_string_hits": 3,
+    "strings": [
+      "FollowResetTimeoutLeashed",
+      "FollowResetTimeoutUnleashed",
+      "FollowScrollLeash"
+    ]
+  },
+  {
+    "func_va": "0x140474470",
+    "func_size": 10717,
+    "unique_string_hits": 3,
+    "strings": [
+      "CAbilLink",
+      "CBehaviorLink",
+      "CUnitLink"
+    ]
+  },
+  {
+    "func_va": "0x1404485a0",
+    "func_size": 6220,
+    "unique_string_hits": 3,
+    "strings": [
+      "CAbilLink",
+      "CBehaviorLink",
+      "CUnitLink"
+    ]
+  },
+  {
+    "func_va": "0x14040c530",
+    "func_size": 4995,
+    "unique_string_hits": 3,
+    "strings": [
+      "CAbilLink",
+      "CBehaviorLink",
+      "CEffectLink"
+    ]
+  },
+  {
+    "func_va": "0x1400acbc0",
+    "func_size": 75353,
+    "unique_string_hits": 2,
+    "strings": [
+      "LookAtAcquireTarget",
+      "SActorMsgLookAtAcquireTarget"
+    ]
+  },
+  {
+    "func_va": "0x140370fa0",
+    "func_size": 18679,
+    "unique_string_hits": 2,
+    "strings": [
+      "CAbilLink",
+      "CUnitLink"
+    ]
+  },
+  {
+    "func_va": "0x1404b7580",
+    "func_size": 14550,
+    "unique_string_hits": 2,
+    "strings": [
+      "CAbilLink",
+      "CUnitLink"
+    ]
+  },
+  {
+    "func_va": "0x1404ee200",
+    "func_size": 10695,
+    "unique_string_hits": 2,
+    "strings": [
+      "CBehaviorLink",
+      "CEffectLink"
+    ]
+  },
+  {
+    "func_va": "0x14035dd30",
+    "func_size": 9312,
+    "unique_string_hits": 2,
+    "strings": [
+      "CAbilCommand",
+      "CUnitLink"
+    ]
+  },
+  {
+    "func_va": "0x140479750",
+    "func_size": 8832,
+    "unique_string_hits": 2,
+    "strings": [
+      "CAbilLink",
+      "CEffectLink"
+    ]
+  },
+  {
+    "func_va": "0x14047e080",
+    "func_size": 8485,
+    "unique_string_hits": 2,
+    "strings": [
+      "CAbilLink",
+      "CBehaviorLink"
+    ]
+  },
+  {
+    "func_va": "0x1404fb680",
+    "func_size": 7404,
+    "unique_string_hits": 2,
+    "strings": [
+      "EAcquireLevel",
+      "e_acquireLevel"
+    ]
+  },
+  {
+    "func_va": "0x14041ca80",
+    "func_size": 4027,
+    "unique_string_hits": 2,
+    "strings": [
+      "CEffectLink",
+      "CUnitLink"
+    ]
+  },
+  {
+    "func_va": "0x14031f7d0",
+    "func_size": 4027,
+    "unique_string_hits": 2,
+    "strings": [
+      "CAbilCommand",
+      "CUnitLink"
+    ]
+  },
+  {
+    "func_va": "0x1403217e0",
+    "func_size": 4017,
+    "unique_string_hits": 2,
+    "strings": [
+      "CAbilCommand",
+      "CUnitLink"
+    ]
+  },
+  {
+    "func_va": "0x142985370",
+    "func_size": 3302,
+    "unique_string_hits": 2,
+    "strings": [
+      "AcquireCredentialsHandle",
+      "Failed to acquire credentials."
+    ]
+  },
+  {
+    "func_va": "0x141d8393e",
+    "func_size": 790,
+    "unique_string_hits": 2,
+    "strings": [
+      "ActorDebug/LookAtCouldNotAcquireTarget",
+      "ActorDebug/LookAtNoAcquireTarget"
+    ]
+  },
+  {
+    "func_va": "0x141d83e5e",
+    "func_size": 790,
+    "unique_string_hits": 2,
+    "strings": [
+      "ActorDebug/LookAtCouldNotAcquireTarget",
+      "ActorDebug/LookAtNoAcquireTarget"
+    ]
+  },
+  {
+    "func_va": "0x140c1e989",
+    "func_size": 327,
+    "unique_string_hits": 2,
+    "strings": [
+      "@@@UI/ButtonBorderQueueActiveHover",
+      "@@@UI/ButtonBorderQueueActiveNormal"
+    ]
+  },
+  {
+    "func_va": "0x140c1edf4",
+    "func_size": 309,
+    "unique_string_hits": 2,
+    "strings": [
+      "@@@UI/ButtonBorderQueueActiveHover",
+      "@@@UI/ButtonBorderQueueActiveNormal"
+    ]
+  },
+  {
+    "func_va": "0x14038e880",
+    "func_size": 13938,
+    "unique_string_hits": 1,
+    "strings": [
+      "CAbilLink"
+    ]
+  },
+  {
+    "func_va": "0x14041ecc0",
+    "func_size": 11232,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitLink"
+    ]
+  },
+  {
+    "func_va": "0x140501d70",
+    "func_size": 9980,
+    "unique_string_hits": 1,
+    "strings": [
+      "EClassIdCAbil"
+    ]
+  },
+  {
+    "func_va": "0x1404a7ac0",
+    "func_size": 8951,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitLink"
+    ]
+  },
+  {
+    "func_va": "0x1404f2810",
+    "func_size": 8223,
+    "unique_string_hits": 1,
+    "strings": [
+      "CEffectLink"
+    ]
+  },
+  {
+    "func_va": "0x140441d20",
+    "func_size": 6773,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitLink"
+    ]
+  },
+  {
+    "func_va": "0x140458a90",
+    "func_size": 5809,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitLink"
+    ]
+  },
+  {
+    "func_va": "0x14036c1b0",
+    "func_size": 5017,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitLink"
+    ]
+  },
+  {
+    "func_va": "0x14051e610",
+    "func_size": 3484,
+    "unique_string_hits": 1,
+    "strings": [
+      "EClassIdCBehavior"
+    ]
+  },
+  {
+    "func_va": "0x14052a000",
+    "func_size": 3260,
+    "unique_string_hits": 1,
+    "strings": [
+      "EClassIdCEffect"
+    ]
+  },
+  {
+    "func_va": "0x140409970",
+    "func_size": 3215,
+    "unique_string_hits": 1,
+    "strings": [
+      "CAbilCommand"
+    ]
+  },
+  {
+    "func_va": "0x14043e420",
+    "func_size": 3152,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitLink"
+    ]
+  },
+  {
+    "func_va": "0x14045a930",
+    "func_size": 2926,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitLink"
+    ]
+  },
+  {
+    "func_va": "0x14061afe4",
+    "func_size": 2432,
+    "unique_string_hits": 1,
+    "strings": [
+      "Missile/ZeroGravityOnBallisticMover"
+    ]
+  },
+  {
+    "func_va": "0x140322e70",
+    "func_size": 2401,
+    "unique_string_hits": 1,
+    "strings": [
+      "CAbilCommand"
+    ]
+  },
+  {
+    "func_va": "0x140533240",
+    "func_size": 1916,
+    "unique_string_hits": 1,
+    "strings": [
+      "EClassIdCMover"
+    ]
+  },
+  {
+    "func_va": "0x142979ec0",
+    "func_size": 1772,
+    "unique_string_hits": 1,
+    "strings": [
+      "schannel: AcquireCredentialsHandle failed: %s"
+    ]
+  },
+  {
+    "func_va": "0x1404717b0",
+    "func_size": 1542,
+    "unique_string_hits": 1,
+    "strings": [
+      "CAbilLink"
+    ]
+  },
+  {
+    "func_va": "0x140538c90",
+    "func_size": 1356,
+    "unique_string_hits": 1,
+    "strings": [
+      "EClassIdCUnit"
+    ]
+  },
+  {
+    "func_va": "0x14073293a",
+    "func_size": 1305,
+    "unique_string_hits": 1,
+    "strings": [
+      "  Possibly 'CasterNotDead' is missing from 'ValidatorArray' in CEffectLaunchMissile: "
+    ]
+  },
+  {
+    "func_va": "0x141647410",
+    "func_size": 895,
+    "unique_string_hits": 1,
+    "strings": [
+      "CImage,CUnitStatusBar,CSegmentedBar,CProgressBar"
+    ]
+  },
+  {
+    "func_va": "0x141dfbf56",
+    "func_size": 799,
+    "unique_string_hits": 1,
+    "strings": [
+      "ActorDebug/CannotAcquireImpactSource"
+    ]
+  },
+  {
+    "func_va": "0x14292df30",
+    "func_size": 748,
+    "unique_string_hits": 1,
+    "strings": [
+      "schannel AcquireCredentialsHandle_fail"
+    ]
+  },
+  {
+    "func_va": "0x140c67160",
+    "func_size": 685,
+    "unique_string_hits": 1,
+    "strings": [
+      "SpecificUnit"
+    ]
+  },
+  {
+    "func_va": "0x140543520",
+    "func_size": 572,
+    "unique_string_hits": 1,
+    "strings": [
+      "EClassIdCWeapon"
+    ]
+  },
+  {
+    "func_va": "0x141e10830",
+    "func_size": 539,
+    "unique_string_hits": 1,
+    "strings": [
+      "ActorDebug/CannotAcquireReceiverCActorModel"
+    ]
+  },
+  {
+    "func_va": "0x140758e82",
+    "func_size": 483,
+    "unique_string_hits": 1,
+    "strings": [
+      "CAbilHarvest, COrderBuild"
+    ]
+  },
+  {
+    "func_va": "0x140864c90",
+    "func_size": 418,
+    "unique_string_hits": 1,
+    "strings": [
+      "UnitOrderIsAcquired"
+    ]
+  },
+  {
+    "func_va": "0x14074db10",
+    "func_size": 389,
+    "unique_string_hits": 1,
+    "strings": [
+      "CAbilAttack"
+    ]
+  },
+  {
+    "func_va": "0x14076650d",
+    "func_size": 357,
+    "unique_string_hits": 1,
+    "strings": [
+      "CAbilMove"
+    ]
+  },
+  {
+    "func_va": "0x1407aff4e",
+    "func_size": 277,
+    "unique_string_hits": 1,
+    "strings": [
+      "CAbilAttackModifier, COrderAttackModifier"
+    ]
+  },
+  {
+    "func_va": "0x1407ba552",
+    "func_size": 276,
+    "unique_string_hits": 1,
+    "strings": [
+      "CAbilBuildable"
+    ]
+  },
+  {
+    "func_va": "0x1410a1700",
+    "func_size": 270,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitCacheTileListData"
+    ]
+  },
+  {
+    "func_va": "0x1410a5a30",
+    "func_size": 270,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitCacheTileListData"
+    ]
+  },
+  {
+    "func_va": "0x1407b1a6e",
+    "func_size": 260,
+    "unique_string_hits": 1,
+    "strings": [
+      "CAbilAugment, COrderAugment"
+    ]
+  },
+  {
+    "func_va": "0x1410a18b0",
+    "func_size": 254,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitCacheTileListData"
+    ]
+  },
+  {
+    "func_va": "0x14053a450",
+    "func_size": 236,
+    "unique_string_hits": 1,
+    "strings": [
+      "EClassIdCTurret"
+    ]
+  },
+  {
+    "func_va": "0x1407c7686",
+    "func_size": 189,
+    "unique_string_hits": 1,
+    "strings": [
+      "COrderEffect"
+    ]
+  },
+  {
+    "func_va": "0x14091b5f0",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusPanel"
+    ]
+  },
+  {
+    "func_va": "0x140a2b8d0",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusBar"
+    ]
+  },
+  {
+    "func_va": "0x140a2b960",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusDurationBar"
+    ]
+  },
+  {
+    "func_va": "0x140a2ba80",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusLabel"
+    ]
+  },
+  {
+    "func_va": "0x140a2b9f0",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusFrame"
+    ]
+  },
+  {
+    "func_va": "0x140a2b840",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitModelFrame"
+    ]
+  },
+  {
+    "func_va": "0x140a2bb10",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitTargetFrame"
+    ]
+  },
+  {
+    "func_va": "0x140b001c0",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusElement"
+    ]
+  },
+  {
+    "func_va": "0x140b00490",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusHealth"
+    ]
+  },
+  {
+    "func_va": "0x140b00520",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusHealthBar"
+    ]
+  },
+  {
+    "func_va": "0x140b00250",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusEnergyBar"
+    ]
+  },
+  {
+    "func_va": "0x140b00eb0",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusShieldsBar"
+    ]
+  },
+  {
+    "func_va": "0x140b00d90",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusShieldedHealthBar"
+    ]
+  },
+  {
+    "func_va": "0x140b00b50",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusProgressBar"
+    ]
+  },
+  {
+    "func_va": "0x140b012a0",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusVeterancyBar"
+    ]
+  },
+  {
+    "func_va": "0x140b00be0",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusProgressInfo"
+    ]
+  },
+  {
+    "func_va": "0x140b009a0",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusName"
+    ]
+  },
+  {
+    "func_va": "0x140aff7a0",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitCountFrame"
+    ]
+  },
+  {
+    "func_va": "0x140b00a30",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusPlayerName"
+    ]
+  },
+  {
+    "func_va": "0x140b01180",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusUnitName"
+    ]
+  },
+  {
+    "func_va": "0x140b007f0",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusLevel"
+    ]
+  },
+  {
+    "func_va": "0x140affb00",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusAmmo"
+    ]
+  },
+  {
+    "func_va": "0x140aff710",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitButton"
+    ]
+  },
+  {
+    "func_va": "0x140b00fd0",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusShrubIndicator"
+    ]
+  },
+  {
+    "func_va": "0x140b010f0",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusTalentAvailableIndicator"
+    ]
+  },
+  {
+    "func_va": "0x140b01210",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusValidatorAnimElement"
+    ]
+  },
+  {
+    "func_va": "0x140affef0",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusBuffDebuffElement"
+    ]
+  },
+  {
+    "func_va": "0x140b00ac0",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusPreselectionIndicator"
+    ]
+  },
+  {
+    "func_va": "0x140b00760",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusKills"
+    ]
+  },
+  {
+    "func_va": "0x140b00c70",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusResourcesRemaining"
+    ]
+  },
+  {
+    "func_va": "0x140aff8c0",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitFrame"
+    ]
+  },
+  {
+    "func_va": "0x140b005b0",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusHealthLabel"
+    ]
+  },
+  {
+    "func_va": "0x140b00640",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusHealthRegenLabel"
+    ]
+  },
+  {
+    "func_va": "0x140b00e20",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusShieldedHealthLabel"
+    ]
+  },
+  {
+    "func_va": "0x140b002e0",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusEnergyLabel"
+    ]
+  },
+  {
+    "func_va": "0x140b00370",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusEnergyRegenLabel"
+    ]
+  },
+  {
+    "func_va": "0x140b00400",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusEnergyType"
+    ]
+  },
+  {
+    "func_va": "0x140b00f40",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusShieldsLabel"
+    ]
+  },
+  {
+    "func_va": "0x140b00130",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusDamageLabel"
+    ]
+  },
+  {
+    "func_va": "0x140b01060",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusStructureDamageLabel"
+    ]
+  },
+  {
+    "func_va": "0x140affb90",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusAttackRangeLabel"
+    ]
+  },
+  {
+    "func_va": "0x140afa340",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CAbilIcon"
+    ]
+  },
+  {
+    "func_va": "0x140afab20",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CBehaviorBar"
+    ]
+  },
+  {
+    "func_va": "0x140affc20",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusAttackSpeedLabel"
+    ]
+  },
+  {
+    "func_va": "0x140b00910",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusMoveSpeedLabel"
+    ]
+  },
+  {
+    "func_va": "0x140afabb0",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CBehaviorIcon"
+    ]
+  },
+  {
+    "func_va": "0x140aff830",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitEffectModelFrame"
+    ]
+  },
+  {
+    "func_va": "0x140b00880",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusLifeStealLabel"
+    ]
+  },
+  {
+    "func_va": "0x140affa70",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusAbilityPowerLabel"
+    ]
+  },
+  {
+    "func_va": "0x140b000a0",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusCooldownReductionLabel"
+    ]
+  },
+  {
+    "func_va": "0x140affd40",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusBehaviorCharge"
+    ]
+  },
+  {
+    "func_va": "0x140afa3d0",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CAbilTooltip"
+    ]
+  },
+  {
+    "func_va": "0x140b00010",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusControlGroupHotkeyFrame"
+    ]
+  },
+  {
+    "func_va": "0x140aff950",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusAbilCharge"
+    ]
+  },
+  {
+    "func_va": "0x140afff80",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusColor"
+    ]
+  },
+  {
+    "func_va": "0x140b00d00",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusScoreValue"
+    ]
+  },
+  {
+    "func_va": "0x140affdd0",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusBehaviorIcon"
+    ]
+  },
+  {
+    "func_va": "0x140affcb0",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusBehaviorAnim"
+    ]
+  },
+  {
+    "func_va": "0x140affe60",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusBehaviorLabel"
+    ]
+  },
+  {
+    "func_va": "0x140aff9e0",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusAbilIcon"
+    ]
+  },
+  {
+    "func_va": "0x140b006d0",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusItem"
+    ]
+  },
+  {
+    "func_va": "0x140b01330",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitWireframe"
+    ]
+  },
+  {
+    "func_va": "0x140bb3850",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusBehavior"
+    ]
+  },
+  {
+    "func_va": "0x140bb37c0",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusAbil"
+    ]
+  },
+  {
+    "func_va": "0x140bca140",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusPanelBase"
+    ]
+  },
+  {
+    "func_va": "0x140c8a9f0",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusElementDesc"
+    ]
+  },
+  {
+    "func_va": "0x140c8a840",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusBarDesc"
+    ]
+  },
+  {
+    "func_va": "0x140c8ab10",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusLabelDesc"
+    ]
+  },
+  {
+    "func_va": "0x140c8a8d0",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusBehaviorDesc"
+    ]
+  },
+  {
+    "func_va": "0x140c8a960",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusBehaviorLabelDesc"
+    ]
+  },
+  {
+    "func_va": "0x140c8ac30",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusValidatorAnimElementDesc"
+    ]
+  },
+  {
+    "func_va": "0x140c8aa80",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusFrameDesc"
+    ]
+  },
+  {
+    "func_va": "0x140c8aba0",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusNameDesc"
+    ]
+  },
+  {
+    "func_va": "0x140d3ebb0",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitTypeButton"
+    ]
+  },
+  {
+    "func_va": "0x140d3eb20",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitSummary"
+    ]
+  },
+  {
+    "func_va": "0x140d3e8e0",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitCacheFrame"
+    ]
+  },
+  {
+    "func_va": "0x140d3ea90",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitSkinSelectionTileListItem"
+    ]
+  },
+  {
+    "func_va": "0x140d3ea00",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitSkinSelectionFrame"
+    ]
+  },
+  {
+    "func_va": "0x140d3e970",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitCacheTileListItem"
+    ]
+  },
+  {
+    "func_va": "0x14109f780",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitCacheTileListData"
+    ]
+  },
+  {
+    "func_va": "0x1410a0990",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitCacheTileListData"
+    ]
+  },
+  {
+    "func_va": "0x1410e6580",
+    "func_size": 133,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitSkinSelectionTileListData"
+    ]
+  },
+  {
+    "func_va": "0x14083780b",
+    "func_size": 116,
+    "unique_string_hits": 1,
+    "strings": [
+      "Is not leashed"
+    ]
+  },
+  {
+    "func_va": "0x141c4fca0",
+    "func_size": 114,
+    "unique_string_hits": 1,
+    "strings": [
+      "LookAtAcquireTarget"
+    ]
+  },
+  {
+    "func_va": "0x1408377a0",
+    "func_size": 107,
+    "unique_string_hits": 1,
+    "strings": [
+      "Is leashed at anchor position: "
+    ]
+  },
+  {
+    "func_va": "0x141d4dee0",
+    "func_size": 81,
+    "unique_string_hits": 1,
+    "strings": [
+      "CHybridTableCTurretGroupClients"
+    ]
+  },
+  {
+    "func_va": "0x141d89270",
+    "func_size": 81,
+    "unique_string_hits": 1,
+    "strings": [
+      "CHybridTableCTurretGroupInfo"
+    ]
+  },
+  {
+    "func_va": "0x141d89210",
+    "func_size": 81,
+    "unique_string_hits": 1,
+    "strings": [
+      "CHybridTableCTurretGroupAgent"
+    ]
+  },
+  {
+    "func_va": "0x141d892d0",
+    "func_size": 81,
+    "unique_string_hits": 1,
+    "strings": [
+      "CHybridTableCTurretGroupInfoPtr"
+    ]
+  },
+  {
+    "func_va": "0x140035ef0",
+    "func_size": 80,
+    "unique_string_hits": 1,
+    "strings": [
+      "CUnitStatusBuffDebuffElement_VisibleState"
+    ]
+  },
+  {
+    "func_va": "0x1400178d0",
+    "func_size": 39,
+    "unique_string_hits": 1,
+    "strings": [
+      "::CBehaviorAttackModifier."
+    ]
+  }
+]

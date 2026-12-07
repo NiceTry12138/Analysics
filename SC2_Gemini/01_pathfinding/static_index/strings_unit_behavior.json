@@ -1,0 +1,4725 @@
+[
+  {
+    "str_va": "0x1436c4400",
+    "string": "CEffectLink",
+    "xref_count": 120,
+    "xrefs": [
+      {
+        "insn_va": "0x140217e87",
+        "func_va": "0x140213d10",
+        "func_size": 51679
+      },
+      {
+        "insn_va": "0x1402181c8",
+        "func_va": "0x140213d10",
+        "func_size": 51679
+      },
+      {
+        "insn_va": "0x140218433",
+        "func_va": "0x140213d10",
+        "func_size": 51679
+      },
+      {
+        "insn_va": "0x1402186cb",
+        "func_va": "0x140213d10",
+        "func_size": 51679
+      },
+      {
+        "insn_va": "0x14021c472",
+        "func_va": "0x140213d10",
+        "func_size": 51679
+      },
+      {
+        "insn_va": "0x14023e78b",
+        "func_va": "0x14023c280",
+        "func_size": 105007
+      },
+      {
+        "insn_va": "0x140240552",
+        "func_va": "0x14023c280",
+        "func_size": 105007
+      },
+      {
+        "insn_va": "0x1402407c0",
+        "func_va": "0x14023c280",
+        "func_size": 105007
+      },
+      {
+        "insn_va": "0x14024225d",
+        "func_va": "0x14023c280",
+        "func_size": 105007
+      },
+      {
+        "insn_va": "0x1402427f5",
+        "func_va": "0x14023c280",
+        "func_size": 105007
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436c4858",
+    "string": "CUnitLink",
+    "xref_count": 81,
+    "xrefs": [
+      {
+        "insn_va": "0x14021a2bc",
+        "func_va": "0x140213d10",
+        "func_size": 51679
+      },
+      {
+        "insn_va": "0x14023d181",
+        "func_va": "0x14023c280",
+        "func_size": 105007
+      },
+      {
+        "insn_va": "0x14023d68a",
+        "func_va": "0x14023c280",
+        "func_size": 105007
+      },
+      {
+        "insn_va": "0x14023dfae",
+        "func_va": "0x14023c280",
+        "func_size": 105007
+      },
+      {
+        "insn_va": "0x14023e560",
+        "func_va": "0x14023c280",
+        "func_size": 105007
+      },
+      {
+        "insn_va": "0x14023eb1b",
+        "func_va": "0x14023c280",
+        "func_size": 105007
+      },
+      {
+        "insn_va": "0x140240785",
+        "func_va": "0x14023c280",
+        "func_size": 105007
+      },
+      {
+        "insn_va": "0x140240b8a",
+        "func_va": "0x14023c280",
+        "func_size": 105007
+      },
+      {
+        "insn_va": "0x1402422e1",
+        "func_va": "0x14023c280",
+        "func_size": 105007
+      },
+      {
+        "insn_va": "0x140242901",
+        "func_va": "0x14023c280",
+        "func_size": 105007
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436c42c8",
+    "string": "CBehaviorLink",
+    "xref_count": 64,
+    "xrefs": [
+      {
+        "insn_va": "0x1402189df",
+        "func_va": "0x140213d10",
+        "func_size": 51679
+      },
+      {
+        "insn_va": "0x14021b3c3",
+        "func_va": "0x140213d10",
+        "func_size": 51679
+      },
+      {
+        "insn_va": "0x14021bdc2",
+        "func_va": "0x140213d10",
+        "func_size": 51679
+      },
+      {
+        "insn_va": "0x140240f7c",
+        "func_va": "0x14023c280",
+        "func_size": 105007
+      },
+      {
+        "insn_va": "0x140247a07",
+        "func_va": "0x14023c280",
+        "func_size": 105007
+      },
+      {
+        "insn_va": "0x14024dc57",
+        "func_va": "0x14023c280",
+        "func_size": 105007
+      },
+      {
+        "insn_va": "0x14024edb1",
+        "func_va": "0x14023c280",
+        "func_size": 105007
+      },
+      {
+        "insn_va": "0x14024edf4",
+        "func_va": "0x14023c280",
+        "func_size": 105007
+      },
+      {
+        "insn_va": "0x140252322",
+        "func_va": "0x14023c280",
+        "func_size": 105007
+      },
+      {
+        "insn_va": "0x140254215",
+        "func_va": "0x14023c280",
+        "func_size": 105007
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436c41a8",
+    "string": "CAbilLink",
+    "xref_count": 53,
+    "xrefs": [
+      {
+        "insn_va": "0x14021c5b2",
+        "func_va": "0x140213d10",
+        "func_size": 51679
+      },
+      {
+        "insn_va": "0x14021c632",
+        "func_va": "0x140213d10",
+        "func_size": 51679
+      },
+      {
+        "insn_va": "0x14023e294",
+        "func_va": "0x14023c280",
+        "func_size": 105007
+      },
+      {
+        "insn_va": "0x140245d73",
+        "func_va": "0x14023c280",
+        "func_size": 105007
+      },
+      {
+        "insn_va": "0x14024a1dc",
+        "func_va": "0x14023c280",
+        "func_size": 105007
+      },
+      {
+        "insn_va": "0x14024eca5",
+        "func_va": "0x14023c280",
+        "func_size": 105007
+      },
+      {
+        "insn_va": "0x14024ece8",
+        "func_va": "0x14023c280",
+        "func_size": 105007
+      },
+      {
+        "insn_va": "0x1402a84b4",
+        "func_va": "0x1402a0590",
+        "func_size": 177536
+      },
+      {
+        "insn_va": "0x140344336",
+        "func_va": "0x14033f6a0",
+        "func_size": 89236
+      },
+      {
+        "insn_va": "0x140344388",
+        "func_va": "0x14033f6a0",
+        "func_size": 89236
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436c8920",
+    "string": "CAbilCommand",
+    "xref_count": 18,
+    "xrefs": [
+      {
+        "insn_va": "0x14024715a",
+        "func_va": "0x14023c280",
+        "func_size": 105007
+      },
+      {
+        "insn_va": "0x14024b2e2",
+        "func_va": "0x14023c280",
+        "func_size": 105007
+      },
+      {
+        "insn_va": "0x140263e7d",
+        "func_va": "0x140263830",
+        "func_size": 5692
+      },
+      {
+        "insn_va": "0x1402a927a",
+        "func_va": "0x1402a0590",
+        "func_size": 177536
+      },
+      {
+        "insn_va": "0x1402ab7a4",
+        "func_va": "0x1402a0590",
+        "func_size": 177536
+      },
+      {
+        "insn_va": "0x1402b177a",
+        "func_va": "0x1402a0590",
+        "func_size": 177536
+      },
+      {
+        "insn_va": "0x1402c70b2",
+        "func_va": "0x1402a0590",
+        "func_size": 177536
+      },
+      {
+        "insn_va": "0x1402c77ef",
+        "func_va": "0x1402a0590",
+        "func_size": 177536
+      },
+      {
+        "insn_va": "0x140311cd1",
+        "func_va": "0x1402f94d0",
+        "func_size": 132806
+      },
+      {
+        "insn_va": "0x14031fa5c",
+        "func_va": "0x14031f7d0",
+        "func_size": 4027
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436c48f0",
+    "string": "CWeaponLink",
+    "xref_count": 9,
+    "xrefs": [
+      {
+        "insn_va": "0x1402b0fe0",
+        "func_va": "0x1402a0590",
+        "func_size": 177536
+      },
+      {
+        "insn_va": "0x14034451a",
+        "func_va": "0x14033f6a0",
+        "func_size": 89236
+      },
+      {
+        "insn_va": "0x14034454f",
+        "func_va": "0x14033f6a0",
+        "func_size": 89236
+      },
+      {
+        "insn_va": "0x1403aebba",
+        "func_va": "0x1403ad3d0",
+        "func_size": 94164
+      },
+      {
+        "insn_va": "0x140496e62",
+        "func_va": "0x140495700",
+        "func_size": 69137
+      },
+      {
+        "insn_va": "0x140497859",
+        "func_va": "0x140495700",
+        "func_size": 69137
+      },
+      {
+        "insn_va": "0x1404d4937",
+        "func_va": "0x1404cab00",
+        "func_size": 61230
+      },
+      {
+        "insn_va": "0x1404d4b1d",
+        "func_va": "0x1404cab00",
+        "func_size": 61230
+      },
+      {
+        "insn_va": "0x1404f64c2",
+        "func_va": "0x1404f6330",
+        "func_size": 7220
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436c4598",
+    "string": "CMoverLink",
+    "xref_count": 8,
+    "xrefs": [
+      {
+        "insn_va": "0x14024a389",
+        "func_va": "0x14023c280",
+        "func_size": 105007
+      },
+      {
+        "insn_va": "0x140315353",
+        "func_va": "0x1402f94d0",
+        "func_size": 132806
+      },
+      {
+        "insn_va": "0x14035138b",
+        "func_va": "0x14033f6a0",
+        "func_size": 89236
+      },
+      {
+        "insn_va": "0x1403513cc",
+        "func_va": "0x14033f6a0",
+        "func_size": 89236
+      },
+      {
+        "insn_va": "0x14035140d",
+        "func_va": "0x14033f6a0",
+        "func_size": 89236
+      },
+      {
+        "insn_va": "0x1403b00d9",
+        "func_va": "0x1403ad3d0",
+        "func_size": 94164
+      },
+      {
+        "insn_va": "0x14049a156",
+        "func_va": "0x140495700",
+        "func_size": 69137
+      },
+      {
+        "insn_va": "0x1404d2d2c",
+        "func_va": "0x1404cab00",
+        "func_size": 61230
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436c91f8",
+    "string": "EClassIdCAbil",
+    "xref_count": 8,
+    "xrefs": [
+      {
+        "insn_va": "0x140250013",
+        "func_va": "0x14023c280",
+        "func_size": 105007
+      },
+      {
+        "insn_va": "0x14025003f",
+        "func_va": "0x14023c280",
+        "func_size": 105007
+      },
+      {
+        "insn_va": "0x140251798",
+        "func_va": "0x14023c280",
+        "func_size": 105007
+      },
+      {
+        "insn_va": "0x1403495e4",
+        "func_va": "0x14033f6a0",
+        "func_size": 89236
+      },
+      {
+        "insn_va": "0x140349614",
+        "func_va": "0x14033f6a0",
+        "func_size": 89236
+      },
+      {
+        "insn_va": "0x1404d1545",
+        "func_va": "0x1404cab00",
+        "func_size": 61230
+      },
+      {
+        "insn_va": "0x1404d337b",
+        "func_va": "0x1404cab00",
+        "func_size": 61230
+      },
+      {
+        "insn_va": "0x140501d99",
+        "func_va": "0x140501d70",
+        "func_size": 9980
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436e6d50",
+    "string": "CEffectOffset",
+    "xref_count": 6,
+    "xrefs": [
+      {
+        "insn_va": "0x1403ae022",
+        "func_va": "0x1403ad3d0",
+        "func_size": 94164
+      },
+      {
+        "insn_va": "0x1403b4456",
+        "func_va": "0x1403ad3d0",
+        "func_size": 94164
+      },
+      {
+        "insn_va": "0x1403b44cc",
+        "func_va": "0x1403ad3d0",
+        "func_size": 94164
+      },
+      {
+        "insn_va": "0x1403b4542",
+        "func_va": "0x1403ad3d0",
+        "func_size": 94164
+      },
+      {
+        "insn_va": "0x1403b460b",
+        "func_va": "0x1403ad3d0",
+        "func_size": 94164
+      },
+      {
+        "insn_va": "0x1403bc945",
+        "func_va": "0x1403ad3d0",
+        "func_size": 94164
+      }
+    ]
+  },
+  {
+    "str_va": "0x142bd8c68",
+    "string": "CUnitCacheTileListData",
+    "xref_count": 5,
+    "xrefs": [
+      {
+        "insn_va": "0x14109f7a4",
+        "func_va": "0x14109f780",
+        "func_size": 133
+      },
+      {
+        "insn_va": "0x1410a09b4",
+        "func_va": "0x1410a0990",
+        "func_size": 133
+      },
+      {
+        "insn_va": "0x1410a1738",
+        "func_va": "0x1410a1700",
+        "func_size": 270
+      },
+      {
+        "insn_va": "0x1410a18d7",
+        "func_va": "0x1410a18b0",
+        "func_size": 254
+      },
+      {
+        "insn_va": "0x1410a5a68",
+        "func_va": "0x1410a5a30",
+        "func_size": 270
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436c4848",
+    "string": "CTurretLink",
+    "xref_count": 5,
+    "xrefs": [
+      {
+        "insn_va": "0x1403445a0",
+        "func_va": "0x14033f6a0",
+        "func_size": 89236
+      },
+      {
+        "insn_va": "0x1403445e3",
+        "func_va": "0x14033f6a0",
+        "func_size": 89236
+      },
+      {
+        "insn_va": "0x1403afc8f",
+        "func_va": "0x1403ad3d0",
+        "func_size": 94164
+      },
+      {
+        "insn_va": "0x140496e9d",
+        "func_va": "0x140495700",
+        "func_size": 69137
+      },
+      {
+        "insn_va": "0x14049a943",
+        "func_va": "0x140495700",
+        "func_size": 69137
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436e0658",
+    "string": "CBehaviorCategoryFlags",
+    "xref_count": 5,
+    "xrefs": [
+      {
+        "insn_va": "0x1403432e4",
+        "func_va": "0x14033f6a0",
+        "func_size": 89236
+      },
+      {
+        "insn_va": "0x14034bfd8",
+        "func_va": "0x14033f6a0",
+        "func_size": 89236
+      },
+      {
+        "insn_va": "0x1403c1051",
+        "func_va": "0x1403ad3d0",
+        "func_size": 94164
+      },
+      {
+        "insn_va": "0x1403c2e75",
+        "func_va": "0x1403ad3d0",
+        "func_size": 94164
+      },
+      {
+        "insn_va": "0x1404d5e9c",
+        "func_va": "0x1404cab00",
+        "func_size": 61230
+      }
+    ]
+  },
+  {
+    "str_va": "0x142d09528",
+    "string": "ActorDebug/LookAtCouldNotAcquireTarget",
+    "xref_count": 4,
+    "xrefs": [
+      {
+        "insn_va": "0x141d839e1",
+        "func_va": "0x141d8393e",
+        "func_size": 790
+      },
+      {
+        "insn_va": "0x141d83a74",
+        "func_va": "0x141d8393e",
+        "func_size": 790
+      },
+      {
+        "insn_va": "0x141d83f01",
+        "func_va": "0x141d83e5e",
+        "func_size": 790
+      },
+      {
+        "insn_va": "0x141d83f94",
+        "func_va": "0x141d83e5e",
+        "func_size": 790
+      }
+    ]
+  },
+  {
+    "str_va": "0x142d09550",
+    "string": "ActorDebug/LookAtNoAcquireTarget",
+    "xref_count": 4,
+    "xrefs": [
+      {
+        "insn_va": "0x141d83ae3",
+        "func_va": "0x141d8393e",
+        "func_size": 790
+      },
+      {
+        "insn_va": "0x141d83b68",
+        "func_va": "0x141d8393e",
+        "func_size": 790
+      },
+      {
+        "insn_va": "0x141d84003",
+        "func_va": "0x141d83e5e",
+        "func_size": 790
+      },
+      {
+        "insn_va": "0x141d84088",
+        "func_va": "0x141d83e5e",
+        "func_size": 790
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436c8288",
+    "string": "EAcquireLevel",
+    "xref_count": 4,
+    "xrefs": [
+      {
+        "insn_va": "0x14024211c",
+        "func_va": "0x14023c280",
+        "func_size": 105007
+      },
+      {
+        "insn_va": "0x14024e7b0",
+        "func_va": "0x14023c280",
+        "func_size": 105007
+      },
+      {
+        "insn_va": "0x1404991a3",
+        "func_va": "0x140495700",
+        "func_size": 69137
+      },
+      {
+        "insn_va": "0x1404fbe03",
+        "func_va": "0x1404fb680",
+        "func_size": 7404
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436c9030",
+    "string": "CFlagArray<e_classIdCAbilCount>",
+    "xref_count": 4,
+    "xrefs": [
+      {
+        "insn_va": "0x14024e6f7",
+        "func_va": "0x14023c280",
+        "func_size": 105007
+      },
+      {
+        "insn_va": "0x14024e736",
+        "func_va": "0x14023c280",
+        "func_size": 105007
+      },
+      {
+        "insn_va": "0x14025149d",
+        "func_va": "0x14023c280",
+        "func_size": 105007
+      },
+      {
+        "insn_va": "0x140343190",
+        "func_va": "0x14033f6a0",
+        "func_size": 89236
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436cf908",
+    "string": "HoldPosition",
+    "xref_count": 4,
+    "xrefs": [
+      {
+        "insn_va": "0x1402a14fa",
+        "func_va": "0x1402a0590",
+        "func_size": 177536
+      },
+      {
+        "insn_va": "0x1402b1eab",
+        "func_va": "0x1402a0590",
+        "func_size": 177536
+      },
+      {
+        "insn_va": "0x140302c77",
+        "func_va": "0x1402f94d0",
+        "func_size": 132806
+      },
+      {
+        "insn_va": "0x140302fc6",
+        "func_va": "0x1402f94d0",
+        "func_size": 132806
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436e11c0",
+    "string": "EClassIdCBehavior",
+    "xref_count": 4,
+    "xrefs": [
+      {
+        "insn_va": "0x1403496c0",
+        "func_va": "0x14033f6a0",
+        "func_size": 89236
+      },
+      {
+        "insn_va": "0x1403496f1",
+        "func_va": "0x14033f6a0",
+        "func_size": 89236
+      },
+      {
+        "insn_va": "0x1403c108c",
+        "func_va": "0x1403ad3d0",
+        "func_size": 94164
+      },
+      {
+        "insn_va": "0x14051e639",
+        "func_va": "0x14051e610",
+        "func_size": 3484
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b21150",
+    "string": "@@@UI/ButtonBorderQueueActiveNormal",
+    "xref_count": 3,
+    "xrefs": [
+      {
+        "insn_va": "0x140c1e9bc",
+        "func_va": "0x140c1e989",
+        "func_size": 327
+      },
+      {
+        "insn_va": "0x140c1ee0b",
+        "func_va": "0x140c1edf4",
+        "func_size": 309
+      },
+      {
+        "insn_va": "0x140c1efd7",
+        "func_va": "0x140c1ef73",
+        "func_size": 788
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b21178",
+    "string": "@@@UI/ButtonBorderQueueActiveHover",
+    "xref_count": 3,
+    "xrefs": [
+      {
+        "insn_va": "0x140c1e9db",
+        "func_va": "0x140c1e989",
+        "func_size": 327
+      },
+      {
+        "insn_va": "0x140c1ee2d",
+        "func_va": "0x140c1edf4",
+        "func_size": 309
+      },
+      {
+        "insn_va": "0x140c1f001",
+        "func_va": "0x140c1ef73",
+        "func_size": 788
+      }
+    ]
+  },
+  {
+    "str_va": "0x142cebf50",
+    "string": "LookAtAcquireTarget",
+    "xref_count": 3,
+    "xrefs": [
+      {
+        "insn_va": "0x1400b83a2",
+        "func_va": "0x1400acbc0",
+        "func_size": 75353
+      },
+      {
+        "insn_va": "0x141c4fccb",
+        "func_va": "0x141c4fca0",
+        "func_size": 114
+      },
+      {
+        "insn_va": "0x141c4fd20",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436c86d8",
+    "string": "AcquirePriority",
+    "xref_count": 3,
+    "xrefs": [
+      {
+        "insn_va": "0x140243e45",
+        "func_va": "0x14023c280",
+        "func_size": 105007
+      },
+      {
+        "insn_va": "0x140246cc2",
+        "func_va": "0x14023c280",
+        "func_size": 105007
+      },
+      {
+        "insn_va": "0x14024f6d0",
+        "func_va": "0x14023c280",
+        "func_size": 105007
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436e17d8",
+    "string": "PeriodicEffect",
+    "xref_count": 3,
+    "xrefs": [
+      {
+        "insn_va": "0x14034f433",
+        "func_va": "0x14033f6a0",
+        "func_size": 89236
+      },
+      {
+        "insn_va": "0x1403b30bc",
+        "func_va": "0x1403ad3d0",
+        "func_size": 94164
+      },
+      {
+        "insn_va": "0x1403bd306",
+        "func_va": "0x1403ad3d0",
+        "func_size": 94164
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436e17e8",
+    "string": "PeriodicEffectRateMultiplier",
+    "xref_count": 3,
+    "xrefs": [
+      {
+        "insn_va": "0x14034f477",
+        "func_va": "0x14033f6a0",
+        "func_size": 89236
+      },
+      {
+        "insn_va": "0x1403b3140",
+        "func_va": "0x1403ad3d0",
+        "func_size": 94164
+      },
+      {
+        "insn_va": "0x1403b4dd9",
+        "func_va": "0x1403ad3d0",
+        "func_size": 94164
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ac90e8",
+    "string": "CAbilBuildable",
+    "xref_count": 2,
+    "xrefs": [
+      {
+        "insn_va": "0x1405a63a0",
+        "func_va": null,
+        "func_size": 0
+      },
+      {
+        "insn_va": "0x1407ba5fc",
+        "func_va": "0x1407ba552",
+        "func_size": 276
+      }
+    ]
+  },
+  {
+    "str_va": "0x142aca9e0",
+    "string": "CAbilMove",
+    "xref_count": 2,
+    "xrefs": [
+      {
+        "insn_va": "0x1405a6450",
+        "func_va": null,
+        "func_size": 0
+      },
+      {
+        "insn_va": "0x140766636",
+        "func_va": "0x14076650d",
+        "func_size": 357
+      }
+    ]
+  },
+  {
+    "str_va": "0x142acea70",
+    "string": "Missile/ZeroGravityOnBallisticMover",
+    "xref_count": 2,
+    "xrefs": [
+      {
+        "insn_va": "0x14061b1f5",
+        "func_va": "0x14061afe4",
+        "func_size": 2432
+      },
+      {
+        "insn_va": "0x14061b276",
+        "func_va": "0x14061afe4",
+        "func_size": 2432
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ada350",
+    "string": "  Possibly 'CasterNotDead' is missing from 'ValidatorArray' in CEffectLaunchMissile: ",
+    "xref_count": 2,
+    "xrefs": [
+      {
+        "insn_va": "0x140732d4b",
+        "func_va": "0x14073293a",
+        "func_size": 1305
+      },
+      {
+        "insn_va": "0x140732dc2",
+        "func_va": "0x14073293a",
+        "func_size": 1305
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ada680",
+    "string": "CAbilAttack",
+    "xref_count": 2,
+    "xrefs": [
+      {
+        "insn_va": "0x14074c1d0",
+        "func_va": null,
+        "func_size": 0
+      },
+      {
+        "insn_va": "0x14074dc59",
+        "func_va": "0x14074db10",
+        "func_size": 389
+      }
+    ]
+  },
+  {
+    "str_va": "0x142add620",
+    "string": "UnitOrderIsAcquired",
+    "xref_count": 2,
+    "xrefs": [
+      {
+        "insn_va": "0x1400fb482",
+        "func_va": "0x1400e5f50",
+        "func_size": 102768
+      },
+      {
+        "insn_va": "0x140864db4",
+        "func_va": "0x140864c90",
+        "func_size": 418
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b210b0",
+    "string": "@@@UI/ButtonBorderQueueUnresearched",
+    "xref_count": 2,
+    "xrefs": [
+      {
+        "insn_va": "0x140c1f137",
+        "func_va": "0x140c1ef73",
+        "func_size": 788
+      },
+      {
+        "insn_va": "0x140c1f156",
+        "func_va": "0x140c1ef73",
+        "func_size": 788
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b21100",
+    "string": "@@@UI/ButtonBorderQueueInactive",
+    "xref_count": 2,
+    "xrefs": [
+      {
+        "insn_va": "0x140c1f03f",
+        "func_va": "0x140c1ef73",
+        "func_size": 788
+      },
+      {
+        "insn_va": "0x140c1f05e",
+        "func_va": "0x140c1ef73",
+        "func_size": 788
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c58678",
+    "string": "CImage,CUnitStatusBar,CSegmentedBar,CProgressBar",
+    "xref_count": 2,
+    "xrefs": [
+      {
+        "insn_va": "0x141647563",
+        "func_va": "0x141647410",
+        "func_size": 895
+      },
+      {
+        "insn_va": "0x1416475d6",
+        "func_va": "0x141647410",
+        "func_size": 895
+      }
+    ]
+  },
+  {
+    "str_va": "0x142d12538",
+    "string": "ActorDebug/CannotAcquireImpactSource",
+    "xref_count": 2,
+    "xrefs": [
+      {
+        "insn_va": "0x141dfbff8",
+        "func_va": "0x141dfbf56",
+        "func_size": 799
+      },
+      {
+        "insn_va": "0x141dfc02a",
+        "func_va": "0x141dfbf56",
+        "func_size": 799
+      }
+    ]
+  },
+  {
+    "str_va": "0x142d18658",
+    "string": "ActorDebug/CannotAcquireReceiverCActorModel",
+    "xref_count": 2,
+    "xrefs": [
+      {
+        "insn_va": "0x141e10967",
+        "func_va": "0x141e10830",
+        "func_size": 539
+      },
+      {
+        "insn_va": "0x141e109de",
+        "func_va": "0x141e10830",
+        "func_size": 539
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436c5c20",
+    "string": "AcquireMovementLimit",
+    "xref_count": 2,
+    "xrefs": [
+      {
+        "insn_va": "0x14021cef4",
+        "func_va": "0x140213d10",
+        "func_size": 51679
+      },
+      {
+        "insn_va": "0x14049ee8f",
+        "func_va": "0x140495700",
+        "func_size": 69137
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436c5c38",
+    "string": "AcquireLeashRadius",
+    "xref_count": 2,
+    "xrefs": [
+      {
+        "insn_va": "0x14021cf40",
+        "func_va": "0x140213d10",
+        "func_size": 51679
+      },
+      {
+        "insn_va": "0x14049eef5",
+        "func_va": "0x140495700",
+        "func_size": 69137
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436c5c50",
+    "string": "AcquireLeashResetRadius",
+    "xref_count": 2,
+    "xrefs": [
+      {
+        "insn_va": "0x14021cf80",
+        "func_va": "0x140213d10",
+        "func_size": 51679
+      },
+      {
+        "insn_va": "0x14049ef40",
+        "func_va": "0x140495700",
+        "func_size": 69137
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436c8400",
+    "string": "AutoCastAcquireLevel",
+    "xref_count": 2,
+    "xrefs": [
+      {
+        "insn_va": "0x14024343a",
+        "func_va": "0x14023c280",
+        "func_size": 105007
+      },
+      {
+        "insn_va": "0x14024f247",
+        "func_va": "0x14023c280",
+        "func_size": 105007
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436c87d8",
+    "string": "Leash",
+    "xref_count": 2,
+    "xrefs": [
+      {
+        "insn_va": "0x14024625b",
+        "func_va": "0x14023c280",
+        "func_size": 105007
+      },
+      {
+        "insn_va": "0x140354eec",
+        "func_va": "0x14033f6a0",
+        "func_size": 89236
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436c8880",
+    "string": "AcquireFilters",
+    "xref_count": 2,
+    "xrefs": [
+      {
+        "insn_va": "0x140246b33",
+        "func_va": "0x14023c280",
+        "func_size": 105007
+      },
+      {
+        "insn_va": "0x1404e71bf",
+        "func_va": "0x1404e6340",
+        "func_size": 15743
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ac82c0",
+    "string": "CAbilArmMagazine",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1405a6330",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ac84d0",
+    "string": "CAbilAttackModifier",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1405a6340",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ac86d0",
+    "string": "CAbilAugment",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1405a6350",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ac88c8",
+    "string": "CAbilBattery",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1405a6360",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ac8ac0",
+    "string": "CAbilBeacon",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1405a6370",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ac8cb8",
+    "string": "CAbilBehavior",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1405a6380",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ac8eb0",
+    "string": "CAbilBuild",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1405a6390",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ac9318",
+    "string": "CAbilEffectInstant",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1405a63b0",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ac9560",
+    "string": "CAbilEffectTarget",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1405a63c0",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ac9760",
+    "string": "CAbilHarvest",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1405a63d0",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ac9958",
+    "string": "CAbilInteract",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1405a63e0",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ac9b58",
+    "string": "CAbilInventory",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1405a63f0",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ac9d90",
+    "string": "CAbilLearn",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1405a6400",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ac9f88",
+    "string": "CAbilRally",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1405a6480",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142aca198",
+    "string": "CAbilMorph",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1405a6430",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142aca3a8",
+    "string": "CAbilMorphPlacement",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1405a6440",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142aca5a8",
+    "string": "CAbilMerge",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1405a6410",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142aca7e8",
+    "string": "CAbilMergeable",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1405a6420",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142acabd8",
+    "string": "CAbilPawn",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1405a6460",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142acadd0",
+    "string": "CAbilQueue",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1405a6470",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142acafc8",
+    "string": "CAbilRedirectInstant",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1405a6490",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142acb1c8",
+    "string": "CAbilRedirectTarget",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1405a64a0",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142acb408",
+    "string": "CAbilResearch",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1405a64b0",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142acb640",
+    "string": "CAbilRevive",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1405a64c0",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142acb878",
+    "string": "CAbilSpecialize",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1405a64d0",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142acba70",
+    "string": "CAbilStop",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1405a64e0",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142acbcb0",
+    "string": "CAbilTrain",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1405a64f0",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142acbea8",
+    "string": "CAbilTransport",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1405a6500",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142acc0e0",
+    "string": "CAbilWarpable",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1405a6520",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142acc2d8",
+    "string": "CAbilWarpTrain",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1405a6510",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142acc770",
+    "string": "CBehaviorAttackModifier",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1405bbc10",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142acc8f8",
+    "string": "CBehaviorVeterancy",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1405bbcc0",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142acca88",
+    "string": "CBehaviorAttribute",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1405bbc20",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142accc10",
+    "string": "CBehaviorClickResponse",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1405bbc30",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142accd98",
+    "string": "CBehaviorConjoined",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1405bbc40",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142accf20",
+    "string": "CBehaviorCreepSource",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1405bbc50",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142acd0a8",
+    "string": "CBehaviorJump",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1405bbc60",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142acd228",
+    "string": "CBehaviorPowerSource",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1405bbc70",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142acd3b0",
+    "string": "CBehaviorPowerUser",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1405bbc80",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142acd538",
+    "string": "CBehaviorResource",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1405bbc90",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142acd6c0",
+    "string": "CBehaviorSpawn",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1405bbca0",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142acd840",
+    "string": "CBehaviorUnitTracker",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1405bbcb0",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142acd9c8",
+    "string": "CBehaviorWander",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1405bbcd0",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ace0a0",
+    "string": "::CBehaviorAttackModifier.",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1400178d4",
+        "func_va": "0x1400178d0",
+        "func_size": 39
+      }
+    ]
+  },
+  {
+    "str_va": "0x142aceef0",
+    "string": "CMoverMissile",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14061c470",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142acf0e0",
+    "string": "COrderArmMagazine",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14061e880",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142acf228",
+    "string": "COrderAttack",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14061e890",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142acf368",
+    "string": "COrderAttackModifier",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14061e8a0",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142acf4b0",
+    "string": "COrderAugment",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14061e8b0",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142acf600",
+    "string": "COrderBehavior",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14061e8c0",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142acf748",
+    "string": "COrderBuild",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14061e8f0",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142acfa28",
+    "string": "COrderEffectAbil",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14061e920",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142acfb70",
+    "string": "COrderEffectFollow",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14061e930",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142acfcb8",
+    "string": "COrderHarvest",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14061e960",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142acfdf8",
+    "string": "COrderTake",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14061ea70",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142acff38",
+    "string": "COrderDrop",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14061e910",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ad0080",
+    "string": "COrderBuildItem",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14061e900",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ad01c0",
+    "string": "COrderItemEffect",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14061e980",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ad0340",
+    "string": "COrderEffectItem",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14061e940",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ad0498",
+    "string": "COrderBehaviorItem",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14061e8d0",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ad0680",
+    "string": "COrderLearn",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14061e990",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ad07c0",
+    "string": "COrderMerge",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14061e9b0",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ad0900",
+    "string": "COrderMorph",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14061e9c0",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ad0a40",
+    "string": "COrderMove",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14061e9d0",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ad0b80",
+    "string": "COrderTurn",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14061eaa0",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ad0cc0",
+    "string": "COrderFollow",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14061e950",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ad0e00",
+    "string": "COrderPatrol",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14061e9e0",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ad0f40",
+    "string": "COrderHoldPos",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14061e970",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ad1080",
+    "string": "COrderBoard",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14061e8e0",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ad11c0",
+    "string": "COrderPowerup",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14061ea00",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ad1300",
+    "string": "COrderRecharge",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14061ea10",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ad14e0",
+    "string": "COrderResearch",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14061ea30",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ad16c0",
+    "string": "COrderRevive",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14061ea40",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ad18a0",
+    "string": "COrderSpecialize",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14061ea50",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ad19e8",
+    "string": "COrderStop",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14061ea60",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ad1b28",
+    "string": "COrderTaunt",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14061ea80",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ad1c68",
+    "string": "COrderRequestPickup",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14061ea20",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ad1e58",
+    "string": "COrderTrain",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14061ea90",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ad1f98",
+    "string": "COrderLoad",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14061e9a0",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ad20d8",
+    "string": "COrderPickup",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14061e9f0",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ad2218",
+    "string": "COrderUnload",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14061eab0",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ad75a0",
+    "string": "CWeaponStrafe",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14068e860",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ada778",
+    "string": "CAbilHarvest, COrderBuild",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14075901b",
+        "func_va": "0x140758e82",
+        "func_size": 483
+      }
+    ]
+  },
+  {
+    "str_va": "0x142adb620",
+    "string": "CAbilAttackModifier, COrderAttackModifier",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1407b0017",
+        "func_va": "0x1407aff4e",
+        "func_size": 277
+      }
+    ]
+  },
+  {
+    "str_va": "0x142adb650",
+    "string": "CAbilAugment, COrderAugment",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1407b1b26",
+        "func_va": "0x1407b1a6e",
+        "func_size": 260
+      }
+    ]
+  },
+  {
+    "str_va": "0x142adb968",
+    "string": "COrderEffect",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1407c770a",
+        "func_va": "0x1407c7686",
+        "func_size": 189
+      }
+    ]
+  },
+  {
+    "str_va": "0x142adc028",
+    "string": "CBehaviorBuff",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140821180",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142adc4d0",
+    "string": "CBehaviorReveal",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140833660",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142adc520",
+    "string": "Is leashed at anchor position: ",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1408377bd",
+        "func_va": "0x1408377a0",
+        "func_size": 107
+      }
+    ]
+  },
+  {
+    "str_va": "0x142adc540",
+    "string": "Is not leashed",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14083784e",
+        "func_va": "0x14083780b",
+        "func_size": 116
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ae0578",
+    "string": "CWeaponLegacy",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1408f3360",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ae22b0",
+    "string": "CUnitStatusPanel",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14091b614",
+        "func_va": "0x14091b5f0",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142aea9e8",
+    "string": "CUnitStatusBar",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140a2b8f4",
+        "func_va": "0x140a2b8d0",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142aeaa18",
+    "string": "CUnitStatusDurationBar",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140a2b984",
+        "func_va": "0x140a2b960",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142aeaa58",
+    "string": "CUnitStatusLabel",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140a2baa4",
+        "func_va": "0x140a2ba80",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142aeac38",
+    "string": "CUnitStatusFrame",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140a2ba14",
+        "func_va": "0x140a2b9f0",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142aeac60",
+    "string": "CUnitModelFrame",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140a2b864",
+        "func_va": "0x140a2b840",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142aeac70",
+    "string": "CUnitTargetFrame",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140a2bb34",
+        "func_va": "0x140a2bb10",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142afb400",
+    "string": "CUnitStatusElement",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b001e4",
+        "func_va": "0x140b001c0",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142afb4f0",
+    "string": "CUnitStatusHealth",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b004b4",
+        "func_va": "0x140b00490",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142afb558",
+    "string": "CUnitStatusHealthBar",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b00544",
+        "func_va": "0x140b00520",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142afb588",
+    "string": "CUnitStatusEnergyBar",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b00274",
+        "func_va": "0x140b00250",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142afb5a0",
+    "string": "CUnitStatusShieldsBar",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b00ed4",
+        "func_va": "0x140b00eb0",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142afb5b8",
+    "string": "CUnitStatusShieldedHealthBar",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b00db4",
+        "func_va": "0x140b00d90",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142afb600",
+    "string": "CUnitStatusProgressBar",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b00b74",
+        "func_va": "0x140b00b50",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142afb920",
+    "string": "CUnitStatusVeterancyBar",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b012c4",
+        "func_va": "0x140b012a0",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142afb9d8",
+    "string": "CUnitStatusProgressInfo",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b00c04",
+        "func_va": "0x140b00be0",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142afba00",
+    "string": "CUnitStatusName",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b009c4",
+        "func_va": "0x140b009a0",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142afba10",
+    "string": "CUnitCountFrame",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140aff7c4",
+        "func_va": "0x140aff7a0",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142afbb00",
+    "string": "CUnitStatusPlayerName",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b00a54",
+        "func_va": "0x140b00a30",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142afbbe0",
+    "string": "CUnitStatusUnitName",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b011a4",
+        "func_va": "0x140b01180",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142afbd08",
+    "string": "CUnitStatusLevel",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b00814",
+        "func_va": "0x140b007f0",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142afbe70",
+    "string": "CUnitStatusAmmo",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140affb24",
+        "func_va": "0x140affb00",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142afbe98",
+    "string": "CUnitButton",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140aff734",
+        "func_va": "0x140aff710",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142afbec8",
+    "string": "CUnitStatusShrubIndicator",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b00ff4",
+        "func_va": "0x140b00fd0",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142afc020",
+    "string": "CUnitStatusTalentAvailableIndicator",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b01114",
+        "func_va": "0x140b010f0",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142afc980",
+    "string": "CUnitStatusValidatorAnimElement",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b01234",
+        "func_va": "0x140b01210",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142afd400",
+    "string": "CUnitStatusBuffDebuffElement",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140afff14",
+        "func_va": "0x140affef0",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142afd5d8",
+    "string": "CUnitStatusPreselectionIndicator",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b00ae4",
+        "func_va": "0x140b00ac0",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142afd638",
+    "string": "CUnitStatusKills",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b00784",
+        "func_va": "0x140b00760",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142afd6a0",
+    "string": "CUnitStatusResourcesRemaining",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b00c94",
+        "func_va": "0x140b00c70",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142afdae0",
+    "string": "CUnitFrame",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140aff8e4",
+        "func_va": "0x140aff8c0",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142afdb28",
+    "string": "CUnitStatusHealthLabel",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b005d4",
+        "func_va": "0x140b005b0",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142afdb88",
+    "string": "CUnitStatusHealthRegenLabel",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b00664",
+        "func_va": "0x140b00640",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142afdbb8",
+    "string": "CUnitStatusShieldedHealthLabel",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b00e44",
+        "func_va": "0x140b00e20",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142afdbd8",
+    "string": "CUnitStatusEnergyLabel",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b00304",
+        "func_va": "0x140b002e0",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142afdc08",
+    "string": "CUnitStatusEnergyRegenLabel",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b00394",
+        "func_va": "0x140b00370",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142afdc38",
+    "string": "CUnitStatusEnergyType",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b00424",
+        "func_va": "0x140b00400",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142afdfe8",
+    "string": "CUnitStatusShieldsLabel",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b00f64",
+        "func_va": "0x140b00f40",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142afe540",
+    "string": "CUnitStatusDamageLabel",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b00154",
+        "func_va": "0x140b00130",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142afe940",
+    "string": "CUnitStatusStructureDamageLabel",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b01084",
+        "func_va": "0x140b01060",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142afe960",
+    "string": "CUnitStatusAttackRangeLabel",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140affbb4",
+        "func_va": "0x140affb90",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142afe980",
+    "string": "CAbilIcon",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140afa364",
+        "func_va": "0x140afa340",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142afe990",
+    "string": "CBehaviorBar",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140afab44",
+        "func_va": "0x140afab20",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142afe9b8",
+    "string": "CUnitStatusAttackSpeedLabel",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140affc44",
+        "func_va": "0x140affc20",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142afea10",
+    "string": "CUnitStatusMoveSpeedLabel",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b00934",
+        "func_va": "0x140b00910",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142afea30",
+    "string": "CBehaviorIcon",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140afabd4",
+        "func_va": "0x140afabb0",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142afea40",
+    "string": "CUnitEffectModelFrame",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140aff854",
+        "func_va": "0x140aff830",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142afea58",
+    "string": "CUnitStatusLifeStealLabel",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b008a4",
+        "func_va": "0x140b00880",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142afea78",
+    "string": "CUnitStatusAbilityPowerLabel",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140affa94",
+        "func_va": "0x140affa70",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142afea98",
+    "string": "CUnitStatusCooldownReductionLabel",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b000c4",
+        "func_va": "0x140b000a0",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142afeac0",
+    "string": "CUnitStatusBehaviorCharge",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140affd64",
+        "func_va": "0x140affd40",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142afeae0",
+    "string": "CAbilTooltip",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140afa3f4",
+        "func_va": "0x140afa3d0",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142afeb18",
+    "string": "CUnitStatusControlGroupHotkeyFrame",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b00034",
+        "func_va": "0x140b00010",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142afeb68",
+    "string": "CUnitStatusAbilCharge",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140aff974",
+        "func_va": "0x140aff950",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142afee80",
+    "string": "CUnitStatusColor",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140afffa4",
+        "func_va": "0x140afff80",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142afeed0",
+    "string": "CUnitStatusScoreValue",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b00d24",
+        "func_va": "0x140b00d00",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142afef78",
+    "string": "CUnitStatusBehaviorIcon",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140affdf4",
+        "func_va": "0x140affdd0",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142afefc0",
+    "string": "CUnitStatusBehaviorAnim",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140affcd4",
+        "func_va": "0x140affcb0",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142aff028",
+    "string": "CUnitStatusBehaviorLabel",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140affe84",
+        "func_va": "0x140affe60",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142aff0e0",
+    "string": "CUnitStatusAbilIcon",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140affa04",
+        "func_va": "0x140aff9e0",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142aff160",
+    "string": "CUnitStatusItem",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b006f4",
+        "func_va": "0x140b006d0",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142aff260",
+    "string": "CUnitWireframe",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b01354",
+        "func_va": "0x140b01330",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b08f28",
+    "string": "CUnitStatusBuffDebuffElement_VisibleState",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140035ef4",
+        "func_va": "0x140035ef0",
+        "func_size": 80
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b0f658",
+    "string": "CUnitStatusBehavior",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140bb3874",
+        "func_va": "0x140bb3850",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b100a8",
+    "string": "CUnitStatusAbil",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140bb37e4",
+        "func_va": "0x140bb37c0",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b12e90",
+    "string": "CUnitStatusPanelBase",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140bca164",
+        "func_va": "0x140bca140",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b210d8",
+    "string": "@@@UI/ButtonBorderQueueUnresearched%02d",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140c1f179",
+        "func_va": "0x140c1ef73",
+        "func_size": 788
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b21120",
+    "string": "@@@UI/ButtonBorderQueueInactive%02dNormal",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140c1f092",
+        "func_va": "0x140c1ef73",
+        "func_size": 788
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b2f888",
+    "string": "SpecificUnit",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140c6736e",
+        "func_va": "0x140c67160",
+        "func_size": 685
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b376f8",
+    "string": "CUnitStatusElementDesc",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140c8aa14",
+        "func_va": "0x140c8a9f0",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b37780",
+    "string": "CUnitStatusBarDesc",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140c8a864",
+        "func_va": "0x140c8a840",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b37808",
+    "string": "CUnitStatusLabelDesc",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140c8ab34",
+        "func_va": "0x140c8ab10",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b37890",
+    "string": "CUnitStatusBehaviorDesc",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140c8a8f4",
+        "func_va": "0x140c8a8d0",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b37918",
+    "string": "CUnitStatusBehaviorLabelDesc",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140c8a984",
+        "func_va": "0x140c8a960",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b379a8",
+    "string": "CUnitStatusValidatorAnimElementDesc",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140c8ac54",
+        "func_va": "0x140c8ac30",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b37a40",
+    "string": "CUnitStatusFrameDesc",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140c8aaa4",
+        "func_va": "0x140c8aa80",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b37ac8",
+    "string": "CUnitStatusNameDesc",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140c8abc4",
+        "func_va": "0x140c8aba0",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b48cc0",
+    "string": "CUnitTypeButton",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140d3ebd4",
+        "func_va": "0x140d3ebb0",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b48e98",
+    "string": "CUnitSummary",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140d3eb44",
+        "func_va": "0x140d3eb20",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b4c318",
+    "string": "CUnitCacheFrame",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140d3e904",
+        "func_va": "0x140d3e8e0",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b4c7c8",
+    "string": "CUnitSkinSelectionTileListItem",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140d3eab4",
+        "func_va": "0x140d3ea90",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b4c8b8",
+    "string": "CUnitSkinSelectionFrame",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140d3ea24",
+        "func_va": "0x140d3ea00",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b4e790",
+    "string": "CUnitCacheTileListItem",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140d3e994",
+        "func_va": "0x140d3e970",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142be8638",
+    "string": "CUnitSkinSelectionTileListData",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1410e65a4",
+        "func_va": "0x1410e6580",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142cf51a8",
+    "string": "SActorMsgLookAtAcquireTarget",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1400b8375",
+        "func_va": "0x1400acbc0",
+        "func_size": 75353
+      }
+    ]
+  },
+  {
+    "str_va": "0x142d036b8",
+    "string": "CHybridTableCTurretGroupClients",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x141d4def0",
+        "func_va": "0x141d4dee0",
+        "func_size": 81
+      }
+    ]
+  },
+  {
+    "str_va": "0x142d09398",
+    "string": "CHybridTableCTurretGroupInfo",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x141d89280",
+        "func_va": "0x141d89270",
+        "func_size": 81
+      }
+    ]
+  },
+  {
+    "str_va": "0x142d093b8",
+    "string": "CHybridTableCTurretGroupAgent",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x141d89220",
+        "func_va": "0x141d89210",
+        "func_size": 81
+      }
+    ]
+  },
+  {
+    "str_va": "0x142d093d8",
+    "string": "CHybridTableCTurretGroupInfoPtr",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x141d892e0",
+        "func_va": "0x141d892d0",
+        "func_size": 81
+      }
+    ]
+  },
+  {
+    "str_va": "0x1435c2108",
+    "string": "AIGetTownThreats",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1400e734e",
+        "func_va": "0x1400e5f50",
+        "func_size": 102768
+      }
+    ]
+  },
+  {
+    "str_va": "0x1435c35c0",
+    "string": "AIDefenseThreat",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1400e93d7",
+        "func_va": "0x1400e5f50",
+        "func_size": 102768
+      }
+    ]
+  },
+  {
+    "str_va": "0x1435c35d0",
+    "string": "AISelfDefenseThreatEval",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1400e940a",
+        "func_va": "0x1400e5f50",
+        "func_size": 102768
+      }
+    ]
+  },
+  {
+    "str_va": "0x1435cf5f0",
+    "string": "TriggerAddEventUnitAcquiredTarget",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1400fc076",
+        "func_va": "0x1400e5f50",
+        "func_size": 102768
+      }
+    ]
+  },
+  {
+    "str_va": "0x1435cf960",
+    "string": "UnitGroupFilterThreat",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1400fd097",
+        "func_va": "0x1400e5f50",
+        "func_size": 102768
+      }
+    ]
+  },
+  {
+    "str_va": "0x143652d18",
+    "string": "schannel AcquireCredentialsHandle_fail",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14292dff6",
+        "func_va": "0x14292df30",
+        "func_size": 748
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436a8a70",
+    "string": "schannel: AcquireCredentialsHandle failed: %s",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14297a281",
+        "func_va": "0x142979ec0",
+        "func_size": 1772
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436ab510",
+    "string": "AcquireCredentialsHandle",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x142985526",
+        "func_va": "0x142985370",
+        "func_size": 3302
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436ab530",
+    "string": "Failed to acquire credentials.",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14298553c",
+        "func_va": "0x142985370",
+        "func_size": 3302
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436c7bd0",
+    "string": "CAbilCmdFlags",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14023c2c7",
+        "func_va": "0x14023c280",
+        "func_size": 105007
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436c8078",
+    "string": "CAbilSetId",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140240dc1",
+        "func_va": "0x14023c280",
+        "func_size": 105007
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436c8a20",
+    "string": "CBehaviorLinkArray",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140248da7",
+        "func_va": "0x14023c280",
+        "func_size": 105007
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436c8d20",
+    "string": "AcquireAttackers",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14024b39f",
+        "func_va": "0x14023c280",
+        "func_size": 105007
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436c8de0",
+    "string": "AcquireRadius",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14024bc12",
+        "func_va": "0x14023c280",
+        "func_size": 105007
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436c8e10",
+    "string": "ResourceAcquire",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14024bd35",
+        "func_va": "0x14023c280",
+        "func_size": 105007
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436c9238",
+    "string": "FollowAcquireRange",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1402507de",
+        "func_va": "0x14023c280",
+        "func_size": 105007
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436dd990",
+    "string": "CEffectLinks",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14031462e",
+        "func_va": "0x1402f94d0",
+        "func_size": 132806
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436e0630",
+    "string": "CFlagArray<e_classIdCBehaviorCount>",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1403431fd",
+        "func_va": "0x14033f6a0",
+        "func_size": 89236
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436e1840",
+    "string": "AcquirePlayer",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14034f5cd",
+        "func_va": "0x14033f6a0",
+        "func_size": 89236
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436e2988",
+    "string": "FollowResetTimeoutLeashed",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1403638dd",
+        "func_va": "0x140361d00",
+        "func_size": 15692
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436e29a8",
+    "string": "FollowResetTimeoutUnleashed",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140363921",
+        "func_va": "0x140361d00",
+        "func_size": 15692
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436e29c8",
+    "string": "FollowScrollLeash",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140363965",
+        "func_va": "0x140361d00",
+        "func_size": 15692
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436e72e0",
+    "string": "PeriodicEffectArray",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1403b4d0c",
+        "func_va": "0x1403ad3d0",
+        "func_size": 94164
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436ead18",
+    "string": "SHeroHeroicAbility",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1404031d5",
+        "func_va": "0x1403ffc50",
+        "func_size": 28419
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436eb1d8",
+    "string": "HeroicAbilArray",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140404bb0",
+        "func_va": "0x1403ffc50",
+        "func_size": 28419
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436f1ef8",
+    "string": "STacAbilData",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1404709b9",
+        "func_va": "0x140470710",
+        "func_size": 1050
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436f1f28",
+    "string": "TacAbilData",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140470a51",
+        "func_va": "0x140470710",
+        "func_size": 1050
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436f4be0",
+    "string": "DefaultAcquireLevel",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14049c327",
+        "func_va": "0x140495700",
+        "func_size": 69137
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436fa4d8",
+    "string": "AcquireCallForHelpFilters",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1404e7203",
+        "func_va": "0x1404e6340",
+        "func_size": 15743
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436fa4f8",
+    "string": "AcquireProvokeFilters",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1404e7247",
+        "func_va": "0x1404e6340",
+        "func_size": 15743
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436fa510",
+    "string": "AcquireScanFilters",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1404e728b",
+        "func_va": "0x1404e6340",
+        "func_size": 15743
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436fa528",
+    "string": "AcquireTargetSorts",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1404e72cf",
+        "func_va": "0x1404e6340",
+        "func_size": 15743
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436fa540",
+    "string": "AcquirePrioritization",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1404e730e",
+        "func_va": "0x1404e6340",
+        "func_size": 15743
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436fa558",
+    "string": "AcquireCliffLevelRange",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1404e7347",
+        "func_va": "0x1404e6340",
+        "func_size": 15743
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436fa5c0",
+    "string": "DamagePoint",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1404e7740",
+        "func_va": "0x1404e6340",
+        "func_size": 15743
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436fa600",
+    "string": "Backswing",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1404e780f",
+        "func_va": "0x1404e6340",
+        "func_size": 15743
+      }
+    ]
+  },
+  {
+    "str_va": "0x1437010e0",
+    "string": "e_acquireLevel",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1404fbdf4",
+        "func_va": "0x1404fb680",
+        "func_size": 7404
+      }
+    ]
+  },
+  {
+    "str_va": "0x143723508",
+    "string": "EClassIdCEffect",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14052a029",
+        "func_va": "0x14052a000",
+        "func_size": 3260
+      }
+    ]
+  },
+  {
+    "str_va": "0x143726660",
+    "string": "EClassIdCMover",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140533269",
+        "func_va": "0x140533240",
+        "func_size": 1916
+      }
+    ]
+  },
+  {
+    "str_va": "0x14372e708",
+    "string": "EClassIdCUnit",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140538cb9",
+        "func_va": "0x140538c90",
+        "func_size": 1356
+      }
+    ]
+  },
+  {
+    "str_va": "0x143730a48",
+    "string": "EClassIdCTurret",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14053a479",
+        "func_va": "0x14053a450",
+        "func_size": 236
+      }
+    ]
+  },
+  {
+    "str_va": "0x143733888",
+    "string": "EClassIdCWeapon",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140543549",
+        "func_va": "0x140543520",
+        "func_size": 572
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ad3098",
+    "string": "EventUnitAcquiredTarget",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14353b701",
+    "string": "TOON_REAL_LIFE_THREAT",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436bd780",
+    "string": "LookAtAcquireTarget",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436c793c",
+    "string": "CAbil",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436c7948",
+    "string": "CAbilProgress",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436c7958",
+    "string": "CAbilEffect",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436c7968",
+    "string": "CAbilQueueable",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436c7978",
+    "string": "CAbilRedirect",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436c7988",
+    "string": "CAbilArmMagazine",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436c79a0",
+    "string": "CAbilAttack",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436c79b0",
+    "string": "CAbilAugment",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436c79c0",
+    "string": "CAbilAttackModifier",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436c79d8",
+    "string": "CAbilBattery",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436c79e8",
+    "string": "CAbilBeacon",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436c79f8",
+    "string": "CAbilBehavior",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436c7a08",
+    "string": "CAbilBuild",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436c7a18",
+    "string": "CAbilBuildable",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436c7a28",
+    "string": "CAbilEffectInstant",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436c7a40",
+    "string": "CAbilEffectTarget",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436c7a58",
+    "string": "CAbilHarvest",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436c7a68",
+    "string": "CAbilInteract",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436c7a78",
+    "string": "CAbilInventory",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436c7a88",
+    "string": "CAbilLearn",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436c7a98",
+    "string": "CAbilMerge",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436c7aa8",
+    "string": "CAbilMergeable",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436c7ab8",
+    "string": "CAbilMorph",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436c7ac8",
+    "string": "CAbilMorphPlacement",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436c7ae0",
+    "string": "CAbilMove",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436c7af0",
+    "string": "CAbilPawn",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436c7b00",
+    "string": "CAbilQueue",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436c7b10",
+    "string": "CAbilRally",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436c7b20",
+    "string": "CAbilRedirectInstant",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436c7b38",
+    "string": "CAbilRedirectTarget",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436c7b50",
+    "string": "CAbilResearch",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436c7b60",
+    "string": "CAbilRevive",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436c7b70",
+    "string": "CAbilSpecialize",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436c7b80",
+    "string": "CAbilStop",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436c7b90",
+    "string": "CAbilTrain",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436c7ba0",
+    "string": "CAbilTransport",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436c7bb0",
+    "string": "CAbilWarpable",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436c7bc0",
+    "string": "CAbilWarpTrain",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e0078",
+    "string": "CBehavior",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e0088",
+    "string": "CBehaviorAttackModifier",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e00a0",
+    "string": "CBehaviorAttribute",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e00b8",
+    "string": "CBehaviorUnitTracker",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e00d0",
+    "string": "CBehaviorBuff",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e00e0",
+    "string": "CBehaviorClickResponse",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e00f8",
+    "string": "CBehaviorConjoined",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e0110",
+    "string": "CBehaviorCreepSource",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e0128",
+    "string": "CBehaviorJump",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e0138",
+    "string": "CBehaviorPowerSource",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e0150",
+    "string": "CBehaviorPowerUser",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e0168",
+    "string": "CBehaviorResource",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e0180",
+    "string": "CBehaviorReveal",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e0190",
+    "string": "CBehaviorSpawn",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e01a0",
+    "string": "CBehaviorVeterancy",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e01b8",
+    "string": "CBehaviorWander",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e6948",
+    "string": "CEffect",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e6950",
+    "string": "CEffectResponse",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e6960",
+    "string": "CEffectAddTrackedUnit",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e6978",
+    "string": "CEffectClearTrackedUnits",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e6998",
+    "string": "CEffectAddTrackedUnits",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e69b0",
+    "string": "CEffectRemoveTrackedUnit",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e69d0",
+    "string": "CEffectApplyBehavior",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e69e8",
+    "string": "CEffectApplyForce",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e6a00",
+    "string": "CEffectApplyKinetic",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e6a18",
+    "string": "CEffectCancelOrder",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e6a30",
+    "string": "CEffectCreateHealer",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e6a48",
+    "string": "CEffectCreep",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e6a58",
+    "string": "CEffectCreatePersistent",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e6a70",
+    "string": "CEffectRandomPointInCircle",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e6a90",
+    "string": "CEffectCreateUnit",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e6aa8",
+    "string": "CEffectDamage",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e6ab8",
+    "string": "CEffectDestroyHealer",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e6ad0",
+    "string": "CEffectDestroyPersistent",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e6af0",
+    "string": "CEffectEnumArea",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e6b00",
+    "string": "CEffectEnumTrackedUnits",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e6b18",
+    "string": "CEffectEnumMagazine",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e6b30",
+    "string": "CEffectEnumTransport",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e6b48",
+    "string": "CEffectEnumInventory",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e6b60",
+    "string": "CEffectLastTarget",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e6b78",
+    "string": "CEffectLoadContainer",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e6b90",
+    "string": "CEffectIssueOrder",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e6ba8",
+    "string": "CEffectLaunchMissile",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e6bc0",
+    "string": "CEffectModifyPlayer",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e6bd8",
+    "string": "CEffectModifyUnit",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e6bf0",
+    "string": "CEffectMorph",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e6c00",
+    "string": "CEffectRedirectMissile",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e6c18",
+    "string": "CEffectReleaseMagazine",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e6c30",
+    "string": "CEffectRemoveBehavior",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e6c48",
+    "string": "CEffectRemoveKinetic",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e6c60",
+    "string": "CEffectReturnMagazine",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e6c78",
+    "string": "CEffectSet",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e6c88",
+    "string": "CEffectSwitch",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e6c98",
+    "string": "CEffectTeleport",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e6ca8",
+    "string": "CEffectTransferBehavior",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e6cc0",
+    "string": "CEffectUseCalldown",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e6cd8",
+    "string": "CEffectUseMagazine",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436e6cf0",
+    "string": "CEffectUserData",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436edbc0",
+    "string": "CMover",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436edbc8",
+    "string": "CMoverAvoid",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436edbd8",
+    "string": "CMoverFlock",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436edbe8",
+    "string": "CMoverMissile",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436edbf8",
+    "string": "CMoverNull",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436f41a8",
+    "string": "CTurret",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436f4888",
+    "string": "CUnit",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436f4890",
+    "string": "CUnitHero",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436f9048",
+    "string": "CValidatorUnitOrderQueue",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436fa448",
+    "string": "CWeapon",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436fa450",
+    "string": "CWeaponLegacy",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436fa460",
+    "string": "CWeaponStrafe",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143706838",
+    "string": "CAbilUnknown",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143706a58",
+    "string": "UnitOrderQueue",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143706aa8",
+    "string": "LeashRetarget",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143706ea8",
+    "string": "PassengerAcquireExternal",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143706ec8",
+    "string": "PassengerAcquirePassengers",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143706ee8",
+    "string": "PassengerAcquireTransport",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143706f08",
+    "string": "TransportAcquirePassengers",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143706f28",
+    "string": "ExternalAcquirePassenger",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143707260",
+    "string": "RequireAcquiredTarget",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143707278",
+    "string": "RequireAcquiredTargetUnmorph",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143707860",
+    "string": "AcquireMove",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143718cc0",
+    "string": "MustTargetHeroicUnits",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143718cd8",
+    "string": "CantTargetHeroicUnits",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143718cf0",
+    "string": "MustTargetRoboticUnits",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143718d08",
+    "string": "CantTargetRoboticUnits",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143718d60",
+    "string": "MustTargetPsionicUnits",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143718d78",
+    "string": "CantTargetPsionicUnits",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1437194f8",
+    "string": "OrderQueueIsFull",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14371e9b0",
+    "string": "CBehaviorUnknown",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14371ec50",
+    "string": "ShareAcquire",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14371ed68",
+    "string": "GenerateThreat",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14371f168",
+    "string": "SuppressThreat",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143722e08",
+    "string": "CEffectUnknown",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143723448",
+    "string": "Acquire",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143726448",
+    "string": "CMoverUnknown",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14372ded0",
+    "string": "CUnitUnknown",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14372e068",
+    "string": "AlwaysThreatens",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14372e098",
+    "string": "AIThreatGround",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14372e0a8",
+    "string": "AIThreatAir",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14372e1e8",
+    "string": "AcquireRally",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14372e5f8",
+    "string": "AcquireNoFlee",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1437309f8",
+    "string": "CTurretUnknown",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143732978",
+    "string": "IsThreat",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143732ce0",
+    "string": "OrderQueuePaused",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143732cf8",
+    "string": "OrderQueueUninterruptible",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1437336d8",
+    "string": "CWeaponUnknown",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1437337a8",
+    "string": "IgnoreThreat",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143b90a14",
+    "string": "AcquireSRWLockExclusive",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143b90a2e",
+    "string": "TryAcquireSRWLockExclusive",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143b91a00",
+    "string": "CryptAcquireContextW",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143b927a8",
+    "string": "CryptAcquireContextA",
+    "xref_count": 0,
+    "xrefs": []
+  }
+]

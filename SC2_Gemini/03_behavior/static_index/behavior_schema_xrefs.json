@@ -1,0 +1,658 @@
+{
+  "DamagePoint": {
+    "str_vas": [
+      "0x1436fa5c0"
+    ],
+    "xrefs": [
+      {
+        "ins": "0x1404e7740",
+        "func": "0x1404e6340",
+        "size": 15743
+      }
+    ]
+  },
+  "Backswing": {
+    "str_vas": [
+      "0x1436fa600"
+    ],
+    "xrefs": [
+      {
+        "ins": "0x1404e780f",
+        "func": "0x1404e6340",
+        "size": 15743
+      }
+    ]
+  },
+  "RandomDelayMin": {
+    "str_vas": [
+      "0x1436c7eb0"
+    ],
+    "xrefs": [
+      {
+        "ins": "0x14023ed94",
+        "func": "0x14023c280",
+        "size": 105007
+      },
+      {
+        "ins": "0x1404e998d",
+        "func": "0x1404e6340",
+        "size": 15743
+      }
+    ]
+  },
+  "RandomDelayMax": {
+    "str_vas": [
+      "0x1436c7ec0"
+    ],
+    "xrefs": [
+      {
+        "ins": "0x14023edd3",
+        "func": "0x14023c280",
+        "size": 105007
+      },
+      {
+        "ins": "0x1404e99cc",
+        "func": "0x1404e6340",
+        "size": 15743
+      }
+    ]
+  },
+  "LegacyOptions": {
+    "str_vas": [
+      "0x1436fa668"
+    ],
+    "xrefs": [
+      {
+        "ins": "0x1404e9895",
+        "func": "0x1404e6340",
+        "size": 15743
+      }
+    ]
+  },
+  "OnlyFireWhileInAttackOrder": {
+    "str_vas": [
+      "0x143733700"
+    ],
+    "xrefs": []
+  },
+  "CanInitiateAttackOrder": {
+    "str_vas": [
+      "0x1437336e8"
+    ],
+    "xrefs": []
+  },
+  "CastIntroTime": {
+    "str_vas": [
+      "0x1436c8480"
+    ],
+    "xrefs": [
+      {
+        "ins": "0x140243612",
+        "func": "0x14023c280",
+        "size": 105007
+      }
+    ]
+  },
+  "CastOutroTime": {
+    "str_vas": [
+      "0x1436c8490"
+    ],
+    "xrefs": [
+      {
+        "ins": "0x140243656",
+        "func": "0x14023c280",
+        "size": 105007
+      }
+    ]
+  },
+  "FinishTime": {
+    "str_vas": [
+      "0x1436c84a0"
+    ],
+    "xrefs": [
+      {
+        "ins": "0x14024369a",
+        "func": "0x14023c280",
+        "size": 105007
+      }
+    ]
+  },
+  "UninterruptibleArray": {
+    "str_vas": [
+      "0x1436c8518"
+    ],
+    "xrefs": [
+      {
+        "ins": "0x140243867",
+        "func": "0x14023c280",
+        "size": 105007
+      },
+      {
+        "ins": "0x14024bfb4",
+        "func": "0x14023c280",
+        "size": 105007
+      }
+    ]
+  },
+  "SmartPriority": {
+    "str_vas": [
+      "0x1436c83d8"
+    ],
+    "xrefs": [
+      {
+        "ins": "0x1402433a1",
+        "func": "0x14023c280",
+        "size": 105007
+      },
+      {
+        "ins": "0x140246bb3",
+        "func": "0x14023c280",
+        "size": 105007
+      },
+      {
+        "ins": "0x1402474e8",
+        "func": "0x14023c280",
+        "size": 105007
+      },
+      {
+        "ins": "0x140247c96",
+        "func": "0x14023c280",
+        "size": 105007
+      },
+      {
+        "ins": "0x140248528",
+        "func": "0x14023c280",
+        "size": 105007
+      },
+      {
+        "ins": "0x140248afa",
+        "func": "0x14023c280",
+        "size": 105007
+      },
+      {
+        "ins": "0x14024a7e6",
+        "func": "0x14023c280",
+        "size": 105007
+      },
+      {
+        "ins": "0x14024c006",
+        "func": "0x14023c280",
+        "size": 105007
+      },
+      {
+        "ins": "0x14024ce5f",
+        "func": "0x14023c280",
+        "size": 105007
+      },
+      {
+        "ins": "0x14024d6eb",
+        "func": "0x14023c280",
+        "size": 105007
+      }
+    ]
+  },
+  "AutoCastRange": {
+    "str_vas": [
+      "0x1436c8428"
+    ],
+    "xrefs": [
+      {
+        "ins": "0x1402434bc",
+        "func": "0x14023c280",
+        "size": 105007
+      },
+      {
+        "ins": "0x1402485aa",
+        "func": "0x14023c280",
+        "size": 105007
+      },
+      {
+        "ins": "0x14024cf2b",
+        "func": "0x14023c280",
+        "size": 105007
+      },
+      {
+        "ins": "0x14024f31c",
+        "func": "0x14023c280",
+        "size": 105007
+      }
+    ]
+  },
+  "AcquireLeashRadius": {
+    "str_vas": [
+      "0x1436c5c38"
+    ],
+    "xrefs": [
+      {
+        "ins": "0x14021cf40",
+        "func": "0x140213d10",
+        "size": 51679
+      },
+      {
+        "ins": "0x14049eef5",
+        "func": "0x140495700",
+        "size": 69137
+      }
+    ]
+  },
+  "AttackTargetPriority": {
+    "str_vas": [
+      "0x1436e06d8"
+    ],
+    "xrefs": [
+      {
+        "ins": "0x140344c4c",
+        "func": "0x14033f6a0",
+        "size": 89236
+      },
+      {
+        "ins": "0x14049d80e",
+        "func": "0x140495700",
+        "size": 69137
+      }
+    ]
+  },
+  "AcquireTargetSorts": {
+    "str_vas": [
+      "0x1436fa528"
+    ],
+    "xrefs": [
+      {
+        "ins": "0x1404e72cf",
+        "func": "0x1404e6340",
+        "size": 15743
+      }
+    ]
+  },
+  "CallForHelp": {
+    "str_vas": [
+      "0x143700ae0"
+    ],
+    "xrefs": []
+  },
+  "YawRate": {
+    "str_vas": [
+      "0x1436f41e0"
+    ],
+    "xrefs": [
+      {
+        "ins": "0x14048c845",
+        "func": "0x14048c630",
+        "size": 1489
+      }
+    ]
+  },
+  "YawIdleRate": {
+    "str_vas": [
+      "0x1436f41e8"
+    ],
+    "xrefs": [
+      {
+        "ins": "0x14048c87b",
+        "func": "0x14048c630",
+        "size": 1489
+      }
+    ]
+  },
+  "TurretArray": {
+    "str_vas": [
+      "0x1436f50c8"
+    ],
+    "xrefs": [
+      {
+        "ins": "0x14049da2e",
+        "func": "0x140495700",
+        "size": 69137
+      }
+    ]
+  },
+  "WeaponArray": {
+    "str_vas": [
+      "0x1436e0f28"
+    ],
+    "xrefs": [
+      {
+        "ins": "0x1403464b6",
+        "func": "0x14033f6a0",
+        "size": 89236
+      },
+      {
+        "ins": "0x14049da89",
+        "func": "0x140495700",
+        "size": 69137
+      }
+    ]
+  },
+  "BehaviorArray": {
+    "str_vas": [
+      "0x1436c8a50"
+    ],
+    "xrefs": [
+      {
+        "ins": "0x1402493fb",
+        "func": "0x14023c280",
+        "size": 105007
+      },
+      {
+        "ins": "0x140474a76",
+        "func": "0x140474470",
+        "size": 10717
+      },
+      {
+        "ins": "0x14049d9e7",
+        "func": "0x140495700",
+        "size": 69137
+      }
+    ]
+  },
+  "AbilArray": {
+    "str_vas": [
+      "0x1436eae00"
+    ],
+    "xrefs": [
+      {
+        "ins": "0x1403fff2e",
+        "func": "0x1403ffc50",
+        "size": 28419
+      },
+      {
+        "ins": "0x14049d9b4",
+        "func": "0x140495700",
+        "size": 69137
+      }
+    ]
+  },
+  "CWeaponLegacy": {
+    "str_vas": [
+      "0x142ae0578",
+      "0x1436fa450"
+    ],
+    "xrefs": [
+      {
+        "ins": "0x1408f3360",
+        "func": "0x0",
+        "size": 0
+      }
+    ]
+  },
+  "CWeaponStrafe": {
+    "str_vas": [
+      "0x142ad75a0",
+      "0x1436fa460"
+    ],
+    "xrefs": [
+      {
+        "ins": "0x14068e860",
+        "func": "0x0",
+        "size": 0
+      }
+    ]
+  },
+  "CTurret": {
+    "str_vas": [
+      "0x1436f41a8"
+    ],
+    "xrefs": []
+  },
+  "CAbilAttack": {
+    "str_vas": [
+      "0x142ada680",
+      "0x1436c79a0"
+    ],
+    "xrefs": [
+      {
+        "ins": "0x14074c1d0",
+        "func": "0x0",
+        "size": 0
+      },
+      {
+        "ins": "0x14074dc59",
+        "func": "0x14074db10",
+        "size": 389
+      }
+    ]
+  },
+  "CAbilMove": {
+    "str_vas": [
+      "0x142aca9e0",
+      "0x1436c7ae0"
+    ],
+    "xrefs": [
+      {
+        "ins": "0x1405a6450",
+        "func": "0x0",
+        "size": 0
+      },
+      {
+        "ins": "0x140766636",
+        "func": "0x14076650d",
+        "size": 357
+      }
+    ]
+  },
+  "CAbilEffect": {
+    "str_vas": [
+      "0x1436c7958"
+    ],
+    "xrefs": []
+  },
+  "CAbilEffectTarget": {
+    "str_vas": [
+      "0x142ac9560",
+      "0x1436c7a40"
+    ],
+    "xrefs": [
+      {
+        "ins": "0x1405a63c0",
+        "func": "0x0",
+        "size": 0
+      }
+    ]
+  },
+  "CAbilEffectInstant": {
+    "str_vas": [
+      "0x142ac9318",
+      "0x1436c7a28"
+    ],
+    "xrefs": [
+      {
+        "ins": "0x1405a63b0",
+        "func": "0x0",
+        "size": 0
+      }
+    ]
+  },
+  "CBehaviorBuff": {
+    "str_vas": [
+      "0x142adc028",
+      "0x1436e00d0"
+    ],
+    "xrefs": [
+      {
+        "ins": "0x140821180",
+        "func": "0x0",
+        "size": 0
+      }
+    ]
+  },
+  "CEffectDamage": {
+    "str_vas": [
+      "0x1436e6aa8"
+    ],
+    "xrefs": []
+  },
+  "CEffectLaunchMissile": {
+    "str_vas": [
+      "0x1436e6ba8"
+    ],
+    "xrefs": []
+  },
+  "CEffectEnumArea": {
+    "str_vas": [
+      "0x1436e6af0"
+    ],
+    "xrefs": []
+  },
+  "CEffectCreatePersistent": {
+    "str_vas": [
+      "0x1436e6a58"
+    ],
+    "xrefs": []
+  },
+  "CEffectSet": {
+    "str_vas": [
+      "0x1436e6c78"
+    ],
+    "xrefs": []
+  },
+  "EAbilEffectStage": {
+    "str_vas": [
+      "0x1436c8750"
+    ],
+    "xrefs": [
+      {
+        "ins": "0x1402450f1",
+        "func": "0x14023c280",
+        "size": 105007
+      },
+      {
+        "ins": "0x140245124",
+        "func": "0x14023c280",
+        "size": 105007
+      },
+      {
+        "ins": "0x140245150",
+        "func": "0x14023c280",
+        "size": 105007
+      },
+      {
+        "ins": "0x14024517c",
+        "func": "0x14023c280",
+        "size": 105007
+      },
+      {
+        "ins": "0x1402451a8",
+        "func": "0x14023c280",
+        "size": 105007
+      },
+      {
+        "ins": "0x1402451d1",
+        "func": "0x14023c280",
+        "size": 105007
+      },
+      {
+        "ins": "0x1402451fa",
+        "func": "0x14023c280",
+        "size": 105007
+      },
+      {
+        "ins": "0x140245223",
+        "func": "0x14023c280",
+        "size": 105007
+      },
+      {
+        "ins": "0x14024524d",
+        "func": "0x14023c280",
+        "size": 105007
+      },
+      {
+        "ins": "0x140245277",
+        "func": "0x14023c280",
+        "size": 105007
+      }
+    ]
+  },
+  "ECmdFlags": {
+    "str_vas": [
+      "0x1436e7870"
+    ],
+    "xrefs": [
+      {
+        "ins": "0x1403bc5f6",
+        "func": "0x1403ad3d0",
+        "size": 94164
+      },
+      {
+        "ins": "0x1404d325c",
+        "func": "0x1404cab00",
+        "size": 61230
+      },
+      {
+        "ins": "0x140538f43",
+        "func": "0x140538c90",
+        "size": 1356
+      }
+    ]
+  },
+  "CValidator": {
+    "str_vas": [
+      "0x1436f8930"
+    ],
+    "xrefs": []
+  },
+  "Order Initializing: ": {
+    "str_vas": [
+      "0x142ac7d40"
+    ],
+    "xrefs": [
+      {
+        "ins": "0x14059c47f",
+        "func": "0x14059c310",
+        "size": 377
+      }
+    ]
+  },
+  "Weapon": {
+    "str_vas": [
+      "0x142abf940",
+      "0x1436bcbb4"
+    ],
+    "xrefs": [
+      {
+        "ins": "0x1400b3497",
+        "func": "0x1400acbc0",
+        "size": 75353
+      },
+      {
+        "ins": "0x1402b1255",
+        "func": "0x1402a0590",
+        "size": 177536
+      },
+      {
+        "ins": "0x1403aec6c",
+        "func": "0x1403ad3d0",
+        "size": 94164
+      },
+      {
+        "ins": "0x1403bf372",
+        "func": "0x1403ad3d0",
+        "size": 94164
+      },
+      {
+        "ins": "0x140497999",
+        "func": "0x140495700",
+        "size": 69137
+      },
+      {
+        "ins": "0x1404d49ae",
+        "func": "0x1404cab00",
+        "size": 61230
+      },
+      {
+        "ins": "0x1404d4b93",
+        "func": "0x1404cab00",
+        "size": 61230
+      },
+      {
+        "ins": "0x141c78ceb",
+        "func": "0x141c78cc0",
+        "size": 114
+      },
+      {
+        "ins": "0x141c78d50",
+        "func": "0x0",
+        "size": 0
+      }
+    ]
+  }
+}

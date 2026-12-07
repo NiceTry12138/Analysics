@@ -1,0 +1,4678 @@
+[
+  {
+    "str_va": "0x1436c5578",
+    "string": "CFixed",
+    "xref_count": 358,
+    "xrefs": [
+      {
+        "insn_va": "0x140214599",
+        "func_va": "0x140213d10",
+        "func_size": 51679
+      },
+      {
+        "insn_va": "0x1402157e2",
+        "func_va": "0x140213d10",
+        "func_size": 51679
+      },
+      {
+        "insn_va": "0x140215bf4",
+        "func_va": "0x140213d10",
+        "func_size": 51679
+      },
+      {
+        "insn_va": "0x140218d1b",
+        "func_va": "0x140213d10",
+        "func_size": 51679
+      },
+      {
+        "insn_va": "0x140219a5b",
+        "func_va": "0x140213d10",
+        "func_size": 51679
+      },
+      {
+        "insn_va": "0x14021ad76",
+        "func_va": "0x140213d10",
+        "func_size": 51679
+      },
+      {
+        "insn_va": "0x14021bdf3",
+        "func_va": "0x140213d10",
+        "func_size": 51679
+      },
+      {
+        "insn_va": "0x14021c157",
+        "func_va": "0x140213d10",
+        "func_size": 51679
+      },
+      {
+        "insn_va": "0x14021c32c",
+        "func_va": "0x140213d10",
+        "func_size": 51679
+      },
+      {
+        "insn_va": "0x14021c36c",
+        "func_va": "0x140213d10",
+        "func_size": 51679
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b40930",
+    "string": "BSN::Array<struct Battlenet::S2Game::Replay::Slot,16>::operator []",
+    "xref_count": 18,
+    "xrefs": [
+      {
+        "insn_va": "0x140ced506",
+        "func_va": "0x140ced383",
+        "func_size": 1779
+      },
+      {
+        "insn_va": "0x140ced53a",
+        "func_va": "0x140ced383",
+        "func_size": 1779
+      },
+      {
+        "insn_va": "0x140ced575",
+        "func_va": "0x140ced383",
+        "func_size": 1779
+      },
+      {
+        "insn_va": "0x140ced5ad",
+        "func_va": "0x140ced383",
+        "func_size": 1779
+      },
+      {
+        "insn_va": "0x140ced5e1",
+        "func_va": "0x140ced383",
+        "func_size": 1779
+      },
+      {
+        "insn_va": "0x140ced6b3",
+        "func_va": "0x140ced383",
+        "func_size": 1779
+      },
+      {
+        "insn_va": "0x140ced74d",
+        "func_va": "0x140ced383",
+        "func_size": 1779
+      },
+      {
+        "insn_va": "0x140ced7ae",
+        "func_va": "0x140ced383",
+        "func_size": 1779
+      },
+      {
+        "insn_va": "0x140ced7f1",
+        "func_va": "0x140ced383",
+        "func_size": 1779
+      },
+      {
+        "insn_va": "0x140ced831",
+        "func_va": "0x140ced383",
+        "func_size": 1779
+      }
+    ]
+  },
+  {
+    "str_va": "0x142af4068",
+    "string": "ConvertToReplayButton",
+    "xref_count": 4,
+    "xrefs": [
+      {
+        "insn_va": "0x14002a3c5",
+        "func_va": "0x140028980",
+        "func_size": 44571
+      },
+      {
+        "insn_va": "0x14002a425",
+        "func_va": "0x140028980",
+        "func_size": 44571
+      },
+      {
+        "insn_va": "0x140a956ea",
+        "func_va": "0x140a94db0",
+        "func_size": 2641
+      },
+      {
+        "insn_va": "0x140c0b4ca",
+        "func_va": "0x140c0b3f0",
+        "func_size": 304
+      }
+    ]
+  },
+  {
+    "str_va": "0x142afca88",
+    "string": "ReplayPanel",
+    "xref_count": 4,
+    "xrefs": [
+      {
+        "insn_va": "0x14002e7bd",
+        "func_va": "0x140028980",
+        "func_size": 44571
+      },
+      {
+        "insn_va": "0x14002e81d",
+        "func_va": "0x140028980",
+        "func_size": 44571
+      },
+      {
+        "insn_va": "0x1410202aa",
+        "func_va": "0x141020100",
+        "func_size": 517
+      },
+      {
+        "insn_va": "0x14107f8ad",
+        "func_va": "0x14107f810",
+        "func_size": 308
+      }
+    ]
+  },
+  {
+    "str_va": "0x142bac930",
+    "string": "BSN::DynArray<struct Battlenet::S2Game::Replay::Event,1024>::operator []",
+    "xref_count": 4,
+    "xrefs": [
+      {
+        "insn_va": "0x140fa5327",
+        "func_va": "0x140fa52fe",
+        "func_size": 355
+      },
+      {
+        "insn_va": "0x140fa5362",
+        "func_va": "0x140fa52fe",
+        "func_size": 355
+      },
+      {
+        "insn_va": "0x140fa539e",
+        "func_va": "0x140fa52fe",
+        "func_size": 355
+      },
+      {
+        "insn_va": "0x140fa53f6",
+        "func_va": "0x140fa52fe",
+        "func_size": 355
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c035e8",
+    "string": "[Desync.Partition<",
+    "xref_count": 4,
+    "xrefs": [
+      {
+        "insn_va": "0x14136ba5f",
+        "func_va": "0x14136b9af",
+        "func_size": 1261
+      },
+      {
+        "insn_va": "0x14136bc5e",
+        "func_va": "0x14136b9af",
+        "func_size": 1261
+      },
+      {
+        "insn_va": "0x141371718",
+        "func_va": "0x141371540",
+        "func_size": 5914
+      },
+      {
+        "insn_va": "0x141371a3e",
+        "func_va": "0x141371540",
+        "func_size": 5914
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c037d8",
+    "string": "Desync.History.GameChecksums.Turn<",
+    "xref_count": 4,
+    "xrefs": [
+      {
+        "insn_va": "0x14136c467",
+        "func_va": "0x14136bfac",
+        "func_size": 2346
+      },
+      {
+        "insn_va": "0x14136c5f7",
+        "func_va": "0x14136bfac",
+        "func_size": 2346
+      },
+      {
+        "insn_va": "0x141372778",
+        "func_va": "0x141371540",
+        "func_size": 5914
+      },
+      {
+        "insn_va": "0x14137297d",
+        "func_va": "0x141371540",
+        "func_size": 5914
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c03800",
+    "string": ">.GameLoop<",
+    "xref_count": 4,
+    "xrefs": [
+      {
+        "insn_va": "0x14136c4dd",
+        "func_va": "0x14136bfac",
+        "func_size": 2346
+      },
+      {
+        "insn_va": "0x14136c6ed",
+        "func_va": "0x14136bfac",
+        "func_size": 2346
+      },
+      {
+        "insn_va": "0x141372802",
+        "func_va": "0x141371540",
+        "func_size": 5914
+      },
+      {
+        "insn_va": "0x141372a72",
+        "func_va": "0x141371540",
+        "func_size": 5914
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c03810",
+    "string": "Desync.History.SessionChecksums.Turn<",
+    "xref_count": 4,
+    "xrefs": [
+      {
+        "insn_va": "0x14136c677",
+        "func_va": "0x14136bfac",
+        "func_size": 2346
+      },
+      {
+        "insn_va": "0x14136c805",
+        "func_va": "0x14136bfac",
+        "func_size": 2346
+      },
+      {
+        "insn_va": "0x1413729e9",
+        "func_va": "0x141371540",
+        "func_size": 5914
+      },
+      {
+        "insn_va": "0x141372be7",
+        "func_va": "0x141371540",
+        "func_size": 5914
+      }
+    ]
+  },
+  {
+    "str_va": "0x14360db70",
+    "string": "BSN::Optional<struct Battlenet::S2Game::Replay::LobbyInfo>::Get",
+    "xref_count": 4,
+    "xrefs": [
+      {
+        "insn_va": "0x142751399",
+        "func_va": "0x1427510f0",
+        "func_size": 1718
+      },
+      {
+        "insn_va": "0x142751ed7",
+        "func_va": "0x1427517b0",
+        "func_size": 2963
+      },
+      {
+        "insn_va": "0x142751fc1",
+        "func_va": "0x1427517b0",
+        "func_size": 2963
+      },
+      {
+        "insn_va": "0x142752486",
+        "func_va": "0x142752460",
+        "func_size": 77
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ad93d0",
+    "string": "BSN::Array<struct NNet::Game::SHijackReplayGameUserInfo,16>::operator []",
+    "xref_count": 3,
+    "xrefs": [
+      {
+        "insn_va": "0x1406a8014",
+        "func_va": "0x1406a7fe7",
+        "func_size": 683
+      },
+      {
+        "insn_va": "0x140981ac5",
+        "func_va": "0x140981a7a",
+        "func_size": 1181
+      },
+      {
+        "insn_va": "0x141369147",
+        "func_va": "0x141368231",
+        "func_size": 3967
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b288e0",
+    "string": "BSN::Array<struct NNet::Game::SHijackReplaySessionUserInfo,16>::Grow",
+    "xref_count": 3,
+    "xrefs": [
+      {
+        "insn_va": "0x140c467f7",
+        "func_va": "0x140c46591",
+        "func_size": 799
+      },
+      {
+        "insn_va": "0x14136cd62",
+        "func_va": "0x14136cb8e",
+        "func_size": 608
+      },
+      {
+        "insn_va": "0x1413953e2",
+        "func_va": "0x141395380",
+        "func_size": 194
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b52ab8",
+    "string": "CSaveReplayPulldownData",
+    "xref_count": 3,
+    "xrefs": [
+      {
+        "insn_va": "0x140da8824",
+        "func_va": "0x140da8800",
+        "func_size": 133
+      },
+      {
+        "insn_va": "0x140dac90e",
+        "func_va": "0x140dac8e0",
+        "func_size": 169
+      },
+      {
+        "insn_va": "0x14107f2d4",
+        "func_va": "0x14107f2b0",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142d0d350",
+    "string": "IsDuringReplay",
+    "xref_count": 3,
+    "xrefs": [
+      {
+        "insn_va": "0x1400cc171",
+        "func_va": "0x1400c9ec0",
+        "func_size": 26819
+      },
+      {
+        "insn_va": "0x141dddcab",
+        "func_va": "0x141dddc80",
+        "func_size": 114
+      },
+      {
+        "insn_va": "0x141dddd00",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x14349ddb8",
+    "string": "System_Mopaq::SectorReadHandler::InitializeChecksumTable",
+    "xref_count": 3,
+    "xrefs": [
+      {
+        "insn_va": "0x142160076",
+        "func_va": "0x142160020",
+        "func_size": 479
+      },
+      {
+        "insn_va": "0x142160108",
+        "func_va": "0x142160020",
+        "func_size": 479
+      },
+      {
+        "insn_va": "0x142160186",
+        "func_va": "0x142160020",
+        "func_size": 479
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ab3c10",
+    "string": "Replays\\",
+    "xref_count": 2,
+    "xrefs": [
+      {
+        "insn_va": "0x140121dc3",
+        "func_va": "0x140121cc0",
+        "func_size": 450
+      },
+      {
+        "insn_va": "0x140121f98",
+        "func_va": "0x140121e90",
+        "func_size": 593
+      }
+    ]
+  },
+  {
+    "str_va": "0x142abad5c",
+    "string": "DESYNC",
+    "xref_count": 2,
+    "xrefs": [
+      {
+        "insn_va": "0x1401974b6",
+        "func_va": "0x1401966c0",
+        "func_size": 7356
+      },
+      {
+        "insn_va": "0x14019a2a1",
+        "func_va": "0x140199e10",
+        "func_size": 1656
+      }
+    ]
+  },
+  {
+    "str_va": "0x142abad68",
+    "string": "REPLAY-DESYNC",
+    "xref_count": 2,
+    "xrefs": [
+      {
+        "insn_va": "0x1401974ce",
+        "func_va": "0x1401966c0",
+        "func_size": 7356
+      },
+      {
+        "insn_va": "0x14019a2be",
+        "func_va": "0x140199e10",
+        "func_size": 1656
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ac63a8",
+    "string": "GameLoop",
+    "xref_count": 2,
+    "xrefs": [
+      {
+        "insn_va": "0x140561de9",
+        "func_va": "0x1405609d0",
+        "func_size": 8796
+      },
+      {
+        "insn_va": "0x141371acd",
+        "func_va": "0x141371540",
+        "func_size": 5914
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ae5578",
+    "string": "isReplay",
+    "xref_count": 2,
+    "xrefs": [
+      {
+        "insn_va": "0x1409896a7",
+        "func_va": "0x140989670",
+        "func_size": 814
+      },
+      {
+        "insn_va": "0x1409911e8",
+        "func_va": "0x1409911a0",
+        "func_size": 278
+      }
+    ]
+  },
+  {
+    "str_va": "0x142afcb50",
+    "string": "ResumeReplayDialog",
+    "xref_count": 2,
+    "xrefs": [
+      {
+        "insn_va": "0x14002ee13",
+        "func_va": "0x140028980",
+        "func_size": 44571
+      },
+      {
+        "insn_va": "0x14002ee50",
+        "func_va": "0x140028980",
+        "func_size": 44571
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b28870",
+    "string": "BSN::Array<struct NNet::Game::SHijackReplaySessionUserInfo,16>::Append",
+    "xref_count": 2,
+    "xrefs": [
+      {
+        "insn_va": "0x140c467c9",
+        "func_va": "0x140c46591",
+        "func_size": 799
+      },
+      {
+        "insn_va": "0x14136cd34",
+        "func_va": "0x14136cb8e",
+        "func_size": 608
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b40980",
+    "string": "BSN::Array<struct Battlenet::S2Game::Replay::Slot,16>::SetCount",
+    "xref_count": 2,
+    "xrefs": [
+      {
+        "insn_va": "0x140ced3a3",
+        "func_va": "0x140ced383",
+        "func_size": 1779
+      },
+      {
+        "insn_va": "0x14219d77e",
+        "func_va": "0x14219d75a",
+        "func_size": 72
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b40a28",
+    "string": "BSN::Array<struct Battlenet::S2Game::Replay::Slot,16>::Grow",
+    "xref_count": 2,
+    "xrefs": [
+      {
+        "insn_va": "0x140ced3e2",
+        "func_va": "0x140ced383",
+        "func_size": 1779
+      },
+      {
+        "insn_va": "0x14219d7c2",
+        "func_va": "0x14219d7a2",
+        "func_size": 176
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b40bc0",
+    "string": "BSN::DynArray<struct Battlenet::S2Game::Replay::Event,1024>::EnsureSpace",
+    "xref_count": 2,
+    "xrefs": [
+      {
+        "insn_va": "0x140ced151",
+        "func_va": "0x140ced0e2",
+        "func_size": 652
+      },
+      {
+        "insn_va": "0x1421e3af1",
+        "func_va": "0x1421e3ac4",
+        "func_size": 94
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b40ca0",
+    "string": "BSN::DynArray<struct Battlenet::S2Game::Replay::Event,1024>::ReAlloc",
+    "xref_count": 2,
+    "xrefs": [
+      {
+        "insn_va": "0x140ced18d",
+        "func_va": "0x140ced0e2",
+        "func_size": 652
+      },
+      {
+        "insn_va": "0x1421eb8ee",
+        "func_va": "0x1421eb8c0",
+        "func_size": 158
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b52af0",
+    "string": "CReplayFilePanelListBoxData",
+    "xref_count": 2,
+    "xrefs": [
+      {
+        "insn_va": "0x140da86d4",
+        "func_va": "0x140da86b0",
+        "func_size": 133
+      },
+      {
+        "insn_va": "0x140dac69e",
+        "func_va": "0x140dac670",
+        "func_size": 169
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b53de8",
+    "string": "@UI/AllReplays",
+    "xref_count": 2,
+    "xrefs": [
+      {
+        "insn_va": "0x140dafb21",
+        "func_va": "0x140dafa60",
+        "func_size": 597
+      },
+      {
+        "insn_va": "0x140db7a74",
+        "func_va": "0x140db7890",
+        "func_size": 720
+      }
+    ]
+  },
+  {
+    "str_va": "0x142bcb088",
+    "string": "IsReplayLobby",
+    "xref_count": 2,
+    "xrefs": [
+      {
+        "insn_va": "0x14104d58c",
+        "func_va": "0x14104d0f0",
+        "func_size": 1600
+      },
+      {
+        "insn_va": "0x141050783",
+        "func_va": "0x141050208",
+        "func_size": 1891
+      }
+    ]
+  },
+  {
+    "str_va": "0x142bcb098",
+    "string": "IsResumeReplay",
+    "xref_count": 2,
+    "xrefs": [
+      {
+        "insn_va": "0x14104d5fc",
+        "func_va": "0x14104d0f0",
+        "func_size": 1600
+      },
+      {
+        "insn_va": "0x14105088b",
+        "func_va": "0x141050208",
+        "func_size": 1891
+      }
+    ]
+  },
+  {
+    "str_va": "0x142bcf0b0",
+    "string": "UI/Text/GameOver_Desync",
+    "xref_count": 2,
+    "xrefs": [
+      {
+        "insn_va": "0x141061592",
+        "func_va": "0x141061520",
+        "func_size": 441
+      },
+      {
+        "insn_va": "0x14107bd32",
+        "func_va": "0x14107bcc0",
+        "func_size": 441
+      }
+    ]
+  },
+  {
+    "str_va": "0x142bd3970",
+    "string": "@@UI/ScreenReplay/ContextMenu/Recover",
+    "xref_count": 2,
+    "xrefs": [
+      {
+        "insn_va": "0x14107fefd",
+        "func_va": "0x14107fee0",
+        "func_size": 284
+      },
+      {
+        "insn_va": "0x1410805d1",
+        "func_va": "0x1410804ba",
+        "func_size": 402
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c03608",
+    "string": "[:Desync.Partition<",
+    "xref_count": 2,
+    "xrefs": [
+      {
+        "insn_va": "0x14136bc01",
+        "func_va": "0x14136b9af",
+        "func_size": 1261
+      },
+      {
+        "insn_va": "0x141371990",
+        "func_va": "0x141371540",
+        "func_size": 5914
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c03628",
+    "string": "A desync occurred:",
+    "xref_count": 2,
+    "xrefs": [
+      {
+        "insn_va": "0x14136bc91",
+        "func_va": "0x14136b9af",
+        "func_size": 1261
+      },
+      {
+        "insn_va": "0x14136c836",
+        "func_va": "0x14136bfac",
+        "func_size": 2346
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c036a8",
+    "string": "gameLoop=",
+    "xref_count": 2,
+    "xrefs": [
+      {
+        "insn_va": "0x1413733fd",
+        "func_va": "0x1413733c8",
+        "func_size": 921
+      },
+      {
+        "insn_va": "0x141373724",
+        "func_va": "0x1413733c8",
+        "func_size": 921
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c036d0",
+    "string": "Desync between peers in network session.",
+    "xref_count": 2,
+    "xrefs": [
+      {
+        "insn_va": "0x1413715be",
+        "func_va": "0x141371540",
+        "func_size": 5914
+      },
+      {
+        "insn_va": "0x141372ccf",
+        "func_va": "0x141372c60",
+        "func_size": 763
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c03d40",
+    "string": "BSN::Array<struct NNet::Game::SHijackReplayGameUserInfo,16>::Grow",
+    "xref_count": 2,
+    "xrefs": [
+      {
+        "insn_va": "0x141368d2b",
+        "func_va": "0x141368231",
+        "func_size": 3967
+      },
+      {
+        "insn_va": "0x1413956b7",
+        "func_va": "0x14139569e",
+        "func_size": 126
+      }
+    ]
+  },
+  {
+    "str_va": "0x142d55bc0",
+    "string": "m_replay",
+    "xref_count": 2,
+    "xrefs": [
+      {
+        "insn_va": "0x142111c00",
+        "func_va": null,
+        "func_size": 0
+      },
+      {
+        "insn_va": "0x1426ce4e0",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x1435caf98",
+    "string": "TriggerAddEventPlanetPanelReplayPressed",
+    "xref_count": 2,
+    "xrefs": [
+      {
+        "insn_va": "0x1400f476a",
+        "func_va": "0x1400e5f50",
+        "func_size": 102768
+      },
+      {
+        "insn_va": "0x142415e05",
+        "func_va": "0x142415d50",
+        "func_size": 330
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ab24d8",
+    "string": "replayinterface",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14000f901",
+        "func_va": "0x14000f8e0",
+        "func_size": 205
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ab2768",
+    "string": "displayreplaytime",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14000c686",
+        "func_va": "0x14000c680",
+        "func_size": 166
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ab84b0",
+    "string": "build-replay-hash",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1401745bd",
+        "func_va": "0x14017401b",
+        "func_size": 2207
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ac6350",
+    "string": "Checksums",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1405617a1",
+        "func_va": "0x1405609d0",
+        "func_size": 8796
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ac6360",
+    "string": "ScriptChecksum",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140561a25",
+        "func_va": "0x1405609d0",
+        "func_size": 8796
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ac63d8",
+    "string": "<LoadGameLoop>",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14056203f",
+        "func_va": "0x1405609d0",
+        "func_size": 8796
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ac64a8",
+    "string": "GameUpdateChecksums(e_updateChecksumsGameInitializeSource)",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140560571",
+        "func_va": "0x140560450",
+        "func_size": 615
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ad8af8",
+    "string": "checksum",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14069fe7a",
+        "func_va": "0x14069fde0",
+        "func_size": 854
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ad8b08",
+    "string": "Checksum disabled.",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14069fedc",
+        "func_va": "0x14069fde0",
+        "func_size": 854
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ad8b20",
+    "string": "Checksum enabled.",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14069fed5",
+        "func_va": "0x14069fde0",
+        "func_size": 854
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ae2288",
+    "string": "CReplayPanel",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14091b3d4",
+        "func_va": "0x14091b3b0",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ae3468",
+    "string": "@UI/ReplayJumping",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14093ac4c",
+        "func_va": "0x14093ac20",
+        "func_size": 141
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ae3548",
+    "string": "OnConvertToReplay",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14092c576",
+        "func_va": "0x14092c550",
+        "func_size": 145
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ae3950",
+    "string": "UIContainer/FullscreenUpperContainer/ObserverPanelMovingContainer/ReplayPanel",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14092cc43",
+        "func_va": "0x14092c640",
+        "func_size": 2565
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ae39a0",
+    "string": "UIContainer/FullscreenUpperContainer/ReplayLabel",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14092cc88",
+        "func_va": "0x14092c640",
+        "func_size": 2565
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ae3c58",
+    "string": "@UI/Text/GameOver_Desync",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14091fd57",
+        "func_va": "0x14091fcb0",
+        "func_size": 229
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ae3c78",
+    "string": "@UI/Text/GameOver_ReplayDesync",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14091fd42",
+        "func_va": "0x14091fcb0",
+        "func_size": 229
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ae4ea0",
+    "string": "observedReplayPlayer",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140021e7a",
+        "func_va": "0x140021e60",
+        "func_size": 162
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ae5428",
+    "string": "IsReplaying",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14098481c",
+        "func_va": "0x140983918",
+        "func_size": 8112
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ae5438",
+    "string": "IsResumingReplay",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1409848f3",
+        "func_va": "0x140983918",
+        "func_size": 8112
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ae54d8",
+    "string": "DefinitionChecksum",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1409851bc",
+        "func_va": "0x140983918",
+        "func_size": 8112
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ae54f0",
+    "string": "WorkingSetChecksum",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140985281",
+        "func_va": "0x140983918",
+        "func_size": 8112
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ae5508",
+    "string": "CAMChecksum",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14098533f",
+        "func_va": "0x140983918",
+        "func_size": 8112
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ae5518",
+    "string": "CRMChecksum",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1409853fd",
+        "func_va": "0x140983918",
+        "func_size": 8112
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ae85c8",
+    "string": "CAchievementTermReplay",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1409a0da0",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ae89b0",
+    "string": "VisualizePerGameLoop",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140022d08",
+        "func_va": "0x140022cf0",
+        "func_size": 167
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ae99b8",
+    "string": "Loading replay failed",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1409dc8ad",
+        "func_va": "0x1409dc85d",
+        "func_size": 251
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ae99d0",
+    "string": "Replay is from an incompatible game version",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1409dc177",
+        "func_va": "0x1409dbfc0",
+        "func_size": 454
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ae9a00",
+    "string": "This replay requires map_data to be set.",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1409dc7f3",
+        "func_va": "0x1409dc186",
+        "func_size": 1751
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ae9a30",
+    "string": "Invalid replay, no cache handles or mod_path found.",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1409dc805",
+        "func_va": "0x1409dc186",
+        "func_size": 1751
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ae9a68",
+    "string": "Not a two-player replay.",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1409dc7fc",
+        "func_va": "0x1409dc186",
+        "func_size": 1751
+      }
+    ]
+  },
+  {
+    "str_va": "0x142af3bc8",
+    "string": "@UI/GameMenuQuitReplay_Control",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140a9c5a3",
+        "func_va": "0x140a9c510",
+        "func_size": 664
+      }
+    ]
+  },
+  {
+    "str_va": "0x142af3be8",
+    "string": "@UI/GameMenuQuitReplay_Hotkey",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140a9c5c2",
+        "func_va": "0x140a9c510",
+        "func_size": 664
+      }
+    ]
+  },
+  {
+    "str_va": "0x142af3d08",
+    "string": "@UI/GameMenuConvertToReplay_Control",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140a9bcf3",
+        "func_va": "0x140a9bc8c",
+        "func_size": 149
+      }
+    ]
+  },
+  {
+    "str_va": "0x142af3d30",
+    "string": "@UI/GameMenuConvertToReplayQuit_Control",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140a9bcdf",
+        "func_va": "0x140a9bc8c",
+        "func_size": 149
+      }
+    ]
+  },
+  {
+    "str_va": "0x142af4080",
+    "string": "ConvertToReplayButton/Button",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140a9572f",
+        "func_va": "0x140a94db0",
+        "func_size": 2641
+      }
+    ]
+  },
+  {
+    "str_va": "0x142afef60",
+    "string": "CResumeReplayDialog",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140afe384",
+        "func_va": "0x140afe360",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142aff348",
+    "string": "CConvertToReplayButton",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140afb174",
+        "func_va": "0x140afb150",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b01ba0",
+    "string": "@UI/ReplayDecSpeed",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b594db",
+        "func_va": "0x140b594a0",
+        "func_size": 1441
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b01bb8",
+    "string": "@UI/ReplayIncSpeed",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b595b1",
+        "func_va": "0x140b594a0",
+        "func_size": 1441
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b01bd0",
+    "string": "@UI/ReplayPlay",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b59687",
+        "func_va": "0x140b594a0",
+        "func_size": 1441
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b01be0",
+    "string": "@UI/ReplayPause",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b5975d",
+        "func_va": "0x140b594a0",
+        "func_size": 1441
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b01bf0",
+    "string": "@UI/ReplayRestart",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b59833",
+        "func_va": "0x140b594a0",
+        "func_size": 1441
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b01c08",
+    "string": "@UI/ReplayHide",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b59909",
+        "func_va": "0x140b594a0",
+        "func_size": 1441
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b01c20",
+    "string": "@UI/ReplayLoading",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b5a410",
+        "func_va": "0x140b5a3bc",
+        "func_size": 293
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b01c38",
+    "string": "@UI/ReplayFastForwarding",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b5a436",
+        "func_va": "0x140b5a3bc",
+        "func_size": 293
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b01c58",
+    "string": "@UI/ReplayComplete",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b5a462",
+        "func_va": "0x140b5a3bc",
+        "func_size": 293
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b05a78",
+    "string": "Can't issue actions in a replay",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b92557",
+        "func_va": "0x140b91f30",
+        "func_size": 2200
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b05b68",
+    "string": "TempStartReplay.SC2Replay",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b98918",
+        "func_va": "0x140b988d1",
+        "func_size": 1454
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b05c10",
+    "string": "Could not open details for the replay: ",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b95edb",
+        "func_va": "0x140b95e90",
+        "func_size": 180
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b05c38",
+    "string": "Could not open header for the replay: ",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b95f88",
+        "func_va": "0x140b95f44",
+        "func_size": 165
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b05c60",
+    "string": "Could not open initData for the replay: ",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b960fd",
+        "func_va": "0x140b95fe9",
+        "func_size": 987
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b05ce0",
+    "string": "TempReplayInfo.SC2Replay",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b9809f",
+        "func_va": "0x140b9805a",
+        "func_size": 763
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b05d00",
+    "string": "Failed to parse replay header.",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b91bf1",
+        "func_va": "0x140b91bc0",
+        "func_size": 196
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b05d20",
+    "string": "Replay build version is not available.",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b91cbb",
+        "func_va": "0x140b91c84",
+        "func_size": 274
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b05d48",
+    "string": "Required files of replay build version are not available.",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b91d0f",
+        "func_va": "0x140b91c84",
+        "func_size": 274
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b05f10",
+    "string": "Must end current replay before you join a game",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b92042",
+        "func_va": "0x140b91f30",
+        "func_size": 2200
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b05f68",
+    "string": "RestartGame not supported for replays",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b920d9",
+        "func_va": "0x140b91f30",
+        "func_size": 2200
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b05ff8",
+    "string": "Not supported in replays",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b922f7",
+        "func_va": "0x140b91f30",
+        "func_size": 2200
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b06090",
+    "string": "Not allowed during replays",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b9272a",
+        "func_va": "0x140b91f30",
+        "func_size": 2200
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b060b0",
+    "string": "Can't save a replay of a replay",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b9269f",
+        "func_va": "0x140b91f30",
+        "func_size": 2200
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b060e8",
+    "string": "SaveReplay not supported for replays",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b92649",
+        "func_va": "0x140b91f30",
+        "func_size": 2200
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b06110",
+    "string": "Not currently recording a replay. May be caused by using RequestQuickLoad.",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b92693",
+        "func_va": "0x140b91f30",
+        "func_size": 2200
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b06160",
+    "string": "TempReplay.SC2Replay",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b983cd",
+        "func_va": "0x140b98382",
+        "func_size": 546
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b06178",
+    "string": "MapCommand not support in replay",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b926e0",
+        "func_va": "0x140b91f30",
+        "func_size": 2200
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b06248",
+    "string": "TempWarmstartReplay.SC2Replay",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b98f41",
+        "func_va": "0x140b98eea",
+        "func_size": 539
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b06268",
+    "string": "Cannot save replay data",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b98f56",
+        "func_va": "0x140b98eea",
+        "func_size": 539
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b06298",
+    "string": "Not in a replay",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140b927a2",
+        "func_va": "0x140b91f30",
+        "func_size": 2200
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b19538",
+    "string": "@UI/BattleReportPanelReplayDifficulty",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140bf3c02",
+        "func_va": "0x140bf3bd0",
+        "func_size": 437
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b37010",
+    "string": "ShowWhenReplaying",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140039835",
+        "func_va": "0x1400397b0",
+        "func_size": 345
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b420e0",
+    "string": "StandardFilePanel/VersionQueryReplayConfirmationDialogTemplate",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140d14a4a",
+        "func_va": "0x140d14a10",
+        "func_size": 1439
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b43388",
+    "string": "replay",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140d1d4da",
+        "func_va": "0x140d1d475",
+        "func_size": 1124
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b46c78",
+    "string": "LobbyReplayInfoFrame",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140046c1b",
+        "func_va": "0x14003cb10",
+        "func_size": 77018
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b46c90",
+    "string": "LobbyReplayInfoTileListItem",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140046cbf",
+        "func_va": "0x14003cb10",
+        "func_size": 77018
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b46cb0",
+    "string": "LobbyResumeReplayFrame",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140046d48",
+        "func_va": "0x14003cb10",
+        "func_size": 77018
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b46cc8",
+    "string": "LobbyResumeReplayTileListItem",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140046dd1",
+        "func_va": "0x14003cb10",
+        "func_size": 77018
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b47448",
+    "string": "RenameReplayDialog",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140049459",
+        "func_va": "0x14003cb10",
+        "func_size": 77018
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b47460",
+    "string": "ReplayFilePanel",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1400494e2",
+        "func_va": "0x14003cb10",
+        "func_size": 77018
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b47470",
+    "string": "ReplayFilePanelListBoxItem",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14004956b",
+        "func_va": "0x14003cb10",
+        "func_size": 77018
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b47588",
+    "string": "SaveReplayDialog",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140049b4e",
+        "func_va": "0x14003cb10",
+        "func_size": 77018
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b477d0",
+    "string": "ScreenReplay",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14004a826",
+        "func_va": "0x14003cb10",
+        "func_size": 77018
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b48e08",
+    "string": "CRenameReplayDialog",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140d39bf4",
+        "func_va": "0x140d39bd0",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b49cd0",
+    "string": "CScreenReplay",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140d3b934",
+        "func_va": "0x140d3b910",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b4cdf8",
+    "string": "CReplayFilePanelListBoxItem",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140d39d14",
+        "func_va": "0x140d39cf0",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b4d2d0",
+    "string": "CReplayFilePanel",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140d39c84",
+        "func_va": "0x140d39c60",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b4ddc8",
+    "string": "CSaveReplayDialog",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140d3a344",
+        "func_va": "0x140d3a320",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b4ed80",
+    "string": "CLobbyReplayInfoTileListItem",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140d37014",
+        "func_va": "0x140d36ff0",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b4f100",
+    "string": "CLobbyReplayInfoFrame",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140d36f84",
+        "func_va": "0x140d36f60",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b4f7e0",
+    "string": "CLobbyResumeReplayTileListItem",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140d37134",
+        "func_va": "0x140d37110",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b4f8c0",
+    "string": "CLobbyResumeReplayFrame",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140d370a4",
+        "func_va": "0x140d37080",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b53df8",
+    "string": "@UI/ReplaySupportedVersion",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140da8423",
+        "func_va": "0x140da8370",
+        "func_size": 277
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b53e18",
+    "string": "@UI/AutoReplays",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140db7a93",
+        "func_va": "0x140db7890",
+        "func_size": 720
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b5ee18",
+    "string": "DetailedChecksumming",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1400518b6",
+        "func_va": "0x1400518b0",
+        "func_size": 157
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b934f8",
+    "string": "ShowReplay",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14005eaf4",
+        "func_va": "0x14005eaf0",
+        "func_size": 113
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b93828",
+    "string": "@UI/CustomGameInvitePanel/MessageReplayParty",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140f32f13",
+        "func_va": "0x140f32e9d",
+        "func_size": 187
+      }
+    ]
+  },
+  {
+    "str_va": "0x142b93858",
+    "string": "@UI/CustomGameInvitePanel/MessageReplay",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140f32d5f",
+        "func_va": "0x140f32d1a",
+        "func_size": 283
+      }
+    ]
+  },
+  {
+    "str_va": "0x142bab5d8",
+    "string": "CLobbyReplayInfoTileListData",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140fa0d04",
+        "func_va": "0x140fa0ce0",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142babe20",
+    "string": "CLobbyResumeReplayTileListData",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140fa34f4",
+        "func_va": "0x140fa34d0",
+        "func_size": 133
+      }
+    ]
+  },
+  {
+    "str_va": "0x142bb77b8",
+    "string": "@UI/ObserverOptions/ReplayInterfaceNone",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140fe4f54",
+        "func_va": "0x140fe4f50",
+        "func_size": 43
+      }
+    ]
+  },
+  {
+    "str_va": "0x142bb77e0",
+    "string": "ReplayPanel/ReplayInterfacePulldown",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140fe3bc5",
+        "func_va": "0x140fe3b90",
+        "func_size": 534
+      }
+    ]
+  },
+  {
+    "str_va": "0x142bb7808",
+    "string": "ReplayPanel/ReplayTimeCheckBox",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140fe3c88",
+        "func_va": "0x140fe3b90",
+        "func_size": 534
+      }
+    ]
+  },
+  {
+    "str_va": "0x142bba388",
+    "string": "@UI/PartyReadyPanel/ReplayMessage",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140fef1f8",
+        "func_va": "0x140fef050",
+        "func_size": 692
+      }
+    ]
+  },
+  {
+    "str_va": "0x142bc1188",
+    "string": "@UI/FilePanelRenameReplayDialogTitle",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x141014ed1",
+        "func_va": "0x141014eb2",
+        "func_size": 671
+      }
+    ]
+  },
+  {
+    "str_va": "0x142bcaa50",
+    "string": "ShowResumeReplay",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14006cbf4",
+        "func_va": "0x14006cbf0",
+        "func_size": 80
+      }
+    ]
+  },
+  {
+    "str_va": "0x142bd1048",
+    "string": "MultiBackground/JoinPanel/ReplayButton",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14106ee23",
+        "func_va": "0x14106ec30",
+        "func_size": 1276
+      }
+    ]
+  },
+  {
+    "str_va": "0x142bd1230",
+    "string": "All players must have the same Multi.<PRODUCT>Replay file in their install folder.",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14106ddff",
+        "func_va": "0x14106dd50",
+        "func_size": 966
+      }
+    ]
+  },
+  {
+    "str_va": "0x142bd1288",
+    "string": "Failed to open replay.",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14106df2f",
+        "func_va": "0x14106dd50",
+        "func_size": 966
+      }
+    ]
+  },
+  {
+    "str_va": "0x142bd12a0",
+    "string": "Failed to read replay data.",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14106dffd",
+        "func_va": "0x14106dd50",
+        "func_size": 966
+      }
+    ]
+  },
+  {
+    "str_va": "0x142bd12c0",
+    "string": "Can only watch replays created in the Release Candidate application.",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14106e022",
+        "func_va": "0x14106dd50",
+        "func_size": 966
+      }
+    ]
+  },
+  {
+    "str_va": "0x142bd1308",
+    "string": "Can only watch replays from build ",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14106e04b",
+        "func_va": "0x14106dd50",
+        "func_size": 966
+      }
+    ]
+  },
+  {
+    "str_va": "0x142bd1330",
+    "string": "Can't watch replays of Battle.net games.",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14106e0b1",
+        "func_va": "0x14106dd50",
+        "func_size": 966
+      }
+    ]
+  },
+  {
+    "str_va": "0x142bd1588",
+    "string": "Map is different than map used to create replay.",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14106d4c2",
+        "func_va": "0x14106d34d",
+        "func_size": 1834
+      }
+    ]
+  },
+  {
+    "str_va": "0x142bd15c0",
+    "string": "Mods are different than mods used to create replay.",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14106d4f7",
+        "func_va": "0x14106d34d",
+        "func_size": 1834
+      }
+    ]
+  },
+  {
+    "str_va": "0x142bd2170",
+    "string": "NavigationContainer/ReplayButton",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x141073964",
+        "func_va": "0x141073730",
+        "func_size": 655
+      }
+    ]
+  },
+  {
+    "str_va": "0x142bd3500",
+    "string": "lastReplayFilePath",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14006fe50",
+        "func_va": "0x14006fe40",
+        "func_size": 231
+      }
+    ]
+  },
+  {
+    "str_va": "0x142bd3518",
+    "string": "lastReplaySaveMode",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14006ff36",
+        "func_va": "0x14006ff30",
+        "func_size": 161
+      }
+    ]
+  },
+  {
+    "str_va": "0x142bd3998",
+    "string": "@@UI/ScreenReplay/ContextMenu/Recover/Tooltip",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14107ff24",
+        "func_va": "0x14107fee0",
+        "func_size": 284
+      }
+    ]
+  },
+  {
+    "str_va": "0x142bd39c8",
+    "string": "@UI/ScreenReplay/CreateLobby/IncompatibleInvalidReplayTooltip",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14108043d",
+        "func_va": "0x1410803d9",
+        "func_size": 147
+      }
+    ]
+  },
+  {
+    "str_va": "0x142bd3a08",
+    "string": "@UI/ScreenReplay/CreateLobby/IncompatibleCampaignReplayTooltip",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1410803e0",
+        "func_va": "0x1410803d9",
+        "func_size": 147
+      }
+    ]
+  },
+  {
+    "str_va": "0x142bd3a50",
+    "string": "@UI/ScreenReplay/CreateLobby/IncompatibleChallengeReplayTooltip",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1410803ff",
+        "func_va": "0x1410803d9",
+        "func_size": 147
+      }
+    ]
+  },
+  {
+    "str_va": "0x142bd3a90",
+    "string": "@UI/ScreenReplay/CreateLobby/IncompatibleVersionTooltip",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14108041e",
+        "func_va": "0x1410803d9",
+        "func_size": 147
+      }
+    ]
+  },
+  {
+    "str_va": "0x142bd4228",
+    "string": "WatchReplayButton",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x141082fad",
+        "func_va": "0x141082fa0",
+        "func_size": 426
+      }
+    ]
+  },
+  {
+    "str_va": "0x142bd4240",
+    "string": "RenameReplayButton",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x141082ff5",
+        "func_va": "0x141082fa0",
+        "func_size": 426
+      }
+    ]
+  },
+  {
+    "str_va": "0x142bd4288",
+    "string": "@UI/ScreenScore/ReplayDisabledTooltip",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x141083bb1",
+        "func_va": "0x141083ac0",
+        "func_size": 347
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c02358",
+    "string": "replay sync record.log",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x141362e1d",
+        "func_va": "0x141362b30",
+        "func_size": 2338
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c02370",
+    "string": "replay sync playback.log",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x141362e59",
+        "func_va": "0x141362b30",
+        "func_size": 2338
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c02470",
+    "string": "savereplayonfatal",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140089ae8",
+        "func_va": "0x140089ad0",
+        "func_size": 167
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c02488",
+    "string": "savereplayonsuccess",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140089b98",
+        "func_va": "0x140089b80",
+        "func_size": 167
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c02580",
+    "string": "replaySavePath",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140089a32",
+        "func_va": "0x140089a00",
+        "func_size": 207
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c03620",
+    "string": "Desync",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14136bc85",
+        "func_va": "0x14136b9af",
+        "func_size": 1261
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c03658",
+    "string": "Multiplayer Desync",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14136f5d5",
+        "func_va": "0x14136f4ea",
+        "func_size": 679
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c03700",
+    "string": "[Desync.GameLoop] ",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x141371663",
+        "func_va": "0x141371540",
+        "func_size": 5914
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c03720",
+    "string": "Desync Events:",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x141371a94",
+        "func_va": "0x141371540",
+        "func_size": 5914
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c03748",
+    "string": "Desync.Current.GameChecksums",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x141371ddc",
+        "func_va": "0x141371540",
+        "func_size": 5914
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c03768",
+    "string": "Desync.Current.SessionChecksums",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x141371f78",
+        "func_va": "0x141371540",
+        "func_size": 5914
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c03788",
+    "string": "Desync.GameStart.ModChecksums<",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x141372021",
+        "func_va": "0x141371540",
+        "func_size": 5914
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c037a8",
+    "string": "Desync.GameStart.SessionLobby.Turn<",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1413723c4",
+        "func_va": "0x141371540",
+        "func_size": 5914
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c038f0",
+    "string": "Replay Desync",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14136c82a",
+        "func_va": "0x14136bfac",
+        "func_size": 2346
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c03900",
+    "string": "Desync between recorded replay and playback simulation.",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x141373864",
+        "func_va": "0x141373802",
+        "func_size": 337
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c039f0",
+    "string": "ReceiveTurn-CATCHUP-DESYNC",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14136fa76",
+        "func_va": "0x14136f92e",
+        "func_size": 761
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c03a10",
+    "string": "ReceiveTurn-DESYNC",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14136fa6b",
+        "func_va": "0x14136f92e",
+        "func_size": 761
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c03a80",
+    "string": "ReceiveTurn-CSessionOverEvent-DESYNC",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14136fbe6",
+        "func_va": "0x14136f92e",
+        "func_size": 761
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c03b78",
+    "string": "HijackReplaySession",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1413681dd",
+        "func_va": "0x1413681c0",
+        "func_size": 98
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c03b90",
+    "string": "ConvertToReplaySession",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1413643bf",
+        "func_va": "0x1413643b0",
+        "func_size": 84
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c03c40",
+    "string": "BSN::Array<struct NNet::Game::SHijackReplayGameUserInfo,16>::Append",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x141368cfc",
+        "func_va": "0x141368231",
+        "func_size": 3967
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c03c90",
+    "string": "BSN::Array<struct NNet::Game::SHijackReplaySessionUserInfo,16>::operator []",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14136839e",
+        "func_va": "0x141368231",
+        "func_size": 3967
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c04440",
+    "string": "replay.details",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140089e14",
+        "func_va": "0x140089e10",
+        "func_size": 105
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c04450",
+    "string": "replay.details.backup",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140089da4",
+        "func_va": "0x140089da0",
+        "func_size": 105
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c04468",
+    "string": "replay.gamemetadata.json",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140089f64",
+        "func_va": "0x140089f60",
+        "func_size": 105
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c04488",
+    "string": "replay.initData",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14008a044",
+        "func_va": "0x14008a040",
+        "func_size": 105
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c04498",
+    "string": "replay.initData.backup",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140089fd4",
+        "func_va": "0x140089fd0",
+        "func_size": 105
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c044b0",
+    "string": "replay.input",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14008a0b4",
+        "func_va": "0x14008a0b0",
+        "func_size": 105
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c044c0",
+    "string": "replay.game.events",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140089ef4",
+        "func_va": "0x140089ef0",
+        "func_size": 105
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c044d8",
+    "string": "replay.message.events",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14008a204",
+        "func_va": "0x14008a200",
+        "func_size": 105
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c044f0",
+    "string": "replay.sync.events",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14008a3c4",
+        "func_va": "0x14008a3c0",
+        "func_size": 105
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c04508",
+    "string": "replay.sync.history",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14008a434",
+        "func_va": "0x14008a430",
+        "func_size": 105
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c04520",
+    "string": "replay.tracker.events",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14008a584",
+        "func_va": "0x14008a580",
+        "func_size": 105
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c04538",
+    "string": "replay.smartcam.events",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14008a354",
+        "func_va": "0x14008a350",
+        "func_size": 105
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c04550",
+    "string": "replay.attributes.events",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140089d34",
+        "func_va": "0x140089d30",
+        "func_size": 105
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c04570",
+    "string": "replay.resumable.events",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14008a274",
+        "func_va": "0x14008a270",
+        "func_size": 105
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c04588",
+    "string": "replay.load.info",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14008a124",
+        "func_va": "0x14008a120",
+        "func_size": 105
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c045a0",
+    "string": "replay.event.info",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x140089e84",
+        "func_va": "0x140089e80",
+        "func_size": 105
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c045b8",
+    "string": "replay.server.battlelobby",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14008a2e4",
+        "func_va": "0x14008a2e0",
+        "func_size": 105
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c045d8",
+    "string": "replay.local.battlelobby",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14008a194",
+        "func_va": "0x14008a190",
+        "func_size": 105
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c045f8",
+    "string": "TempReadReplay",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14008a4a4",
+        "func_va": "0x14008a4a0",
+        "func_size": 105
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c04608",
+    "string": "TempWriteReplay",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14008a514",
+        "func_va": "0x14008a510",
+        "func_size": 105
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c046d0",
+    "string": "replay.key.frame.toc",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x141383cfe",
+        "func_va": "0x141383ce0",
+        "func_size": 99
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c24510",
+    "string": "BSN::Array<struct NNet::Game::SHijackReplayGameUserInfo,16>::SetCount",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14139567e",
+        "func_va": "0x14139565a",
+        "func_size": 68
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c245b0",
+    "string": "BSN::Array<struct NNet::Game::SHijackReplaySessionUserInfo,16>::SetCount",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1413953ae",
+        "func_va": "0x141395380",
+        "func_size": 194
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c255c0",
+    "string": "GameLoop:",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14139e52d",
+        "func_va": "0x14139e507",
+        "func_size": 543
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c28788",
+    "string": "Pre-populate Cache Replays Thread",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1413cbe5f",
+        "func_va": "0x1413cbdb0",
+        "func_size": 1188
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c287b0",
+    "string": "Replays/",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1413cc2fa",
+        "func_va": "0x1413cc2e3",
+        "func_size": 408
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c288d8",
+    "string": "UI/BattleNetCachePrePopulateProgressProcessingReplays",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1413cb4e4",
+        "func_va": "0x1413caf90",
+        "func_size": 2328
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c28f48",
+    "string": ".StormReplay",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1413cd15e",
+        "func_va": "0x1413cd030",
+        "func_size": 1921
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c29380",
+    "string": "Multi.StormReplay",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1413cd524",
+        "func_va": "0x1413cd030",
+        "func_size": 1921
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c299c8",
+    "string": ".SC2Replay",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1413cd8e1",
+        "func_va": "0x1413cd7c0",
+        "func_size": 2068
+      }
+    ]
+  },
+  {
+    "str_va": "0x142c29d68",
+    "string": "Multi.SC2Replay",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1413cdbfe",
+        "func_va": "0x1413cd7c0",
+        "func_size": 2068
+      }
+    ]
+  },
+  {
+    "str_va": "0x142d0de70",
+    "string": "SActorTermIsDuringReplay",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1400cc1fa",
+        "func_va": "0x1400c9ec0",
+        "func_size": 26819
+      }
+    ]
+  },
+  {
+    "str_va": "0x142d4ff18",
+    "string": "ReplayLaunchStats",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1420751d7",
+        "func_va": "0x142075160",
+        "func_size": 647
+      }
+    ]
+  },
+  {
+    "str_va": "0x142d4ff40",
+    "string": "replayVersion",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1420752b7",
+        "func_va": "0x142075160",
+        "func_size": 647
+      }
+    ]
+  },
+  {
+    "str_va": "0x14349d588",
+    "string": "Blizzard::Mopaq::MpqErrorHandler::HandleReadChecksumError",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x142152363",
+        "func_va": null,
+        "func_size": 0
+      }
+    ]
+  },
+  {
+    "str_va": "0x14349dd08",
+    "string": "%s - failed to parse ChecksumTable",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x142160445",
+        "func_va": "0x1421603f0",
+        "func_size": 120
+      }
+    ]
+  },
+  {
+    "str_va": "0x14349ddf8",
+    "string": "%s - fail to validate checksum %u %u",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14216007d",
+        "func_va": "0x142160020",
+        "func_size": 479
+      }
+    ]
+  },
+  {
+    "str_va": "0x14349de20",
+    "string": "%s - fail to read checksum %u %u",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x142160113",
+        "func_va": "0x142160020",
+        "func_size": 479
+      }
+    ]
+  },
+  {
+    "str_va": "0x14349de48",
+    "string": "%s - fail to decompress checksum %u",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14216018d",
+        "func_va": "0x142160020",
+        "func_size": 479
+      }
+    ]
+  },
+  {
+    "str_va": "0x14355f820",
+    "string": "BSN::Optional<struct Battlenet::S2Game::Replay::LobbyContextData>::operator const struct Battlenet::S2Game::Replay::LobbyContextData &",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1421b5256",
+        "func_va": "0x1421b5230",
+        "func_size": 77
+      }
+    ]
+  },
+  {
+    "str_va": "0x1435e5130",
+    "string": "ServerReplay",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1400ffd84",
+        "func_va": "0x1400ffd80",
+        "func_size": 92
+      }
+    ]
+  },
+  {
+    "str_va": "0x1435e5140",
+    "string": "Failed to open replay file: %s",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1424aaf01",
+        "func_va": "0x1424aae00",
+        "func_size": 964
+      }
+    ]
+  },
+  {
+    "str_va": "0x1435e5180",
+    "string": "Version mismatch: %s ReplayVersion: %u ClientVersion: %u",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1424ab0a3",
+        "func_va": "0x1424aae00",
+        "func_size": 964
+      }
+    ]
+  },
+  {
+    "str_va": "0x14360b670",
+    "string": "BSN::Array<struct Battlenet::S2Game::Replay::Slot,16>::operator =",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1427016af",
+        "func_va": "0x142701680",
+        "func_size": 80
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436a8f50",
+    "string": "schannel: failed to setup replay detection",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14297ac5d",
+        "func_va": "0x14297aba0",
+        "func_size": 860
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436e1840",
+    "string": "AcquirePlayer",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14034f5cd",
+        "func_va": "0x14033f6a0",
+        "func_size": 89236
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436ea608",
+    "string": "SuppressSkinsInReplay",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x1403ec358",
+        "func_va": "0x1403de160",
+        "func_size": 70467
+      }
+    ]
+  },
+  {
+    "str_va": "0x1436f0390",
+    "string": "IgnorePlayerRace",
+    "xref_count": 1,
+    "xrefs": [
+      {
+        "insn_va": "0x14044f8a2",
+        "func_va": "0x14044ed90",
+        "func_size": 10320
+      }
+    ]
+  },
+  {
+    "str_va": "0x142ad2a78",
+    "string": "EventPlayerPlanetPanelReplay",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142ae9618",
+    "string": "e_gameStateLoadingReplay",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142ae9668",
+    "string": "e_gameStateInReplay",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142af56d0",
+    "string": "IgnorePlayerPrimaryLogo",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142af56e8",
+    "string": "IgnorePlayerSecondaryLogo",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142b01778",
+    "string": "@UI/ReplaySpeed1",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142b01790",
+    "string": "@UI/ReplaySpeed2",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142b017a8",
+    "string": "@UI/ReplaySpeed3",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142b017c0",
+    "string": "@UI/ReplaySpeed4",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142b017d8",
+    "string": "@UI/ReplaySpeed5",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142b418c0",
+    "string": "@UI/GameLaunchVersionQueryReplayTitle",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142b418e8",
+    "string": "@UI/GameLaunchVersionQueryReplay",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142b41910",
+    "string": "@UI/GameLaunchVersionQueryReplayUnsupported",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142b41940",
+    "string": "@UI/GameLaunchVersionQueryReplayLoadButton",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142b41970",
+    "string": "@UI/GameLaunchVersionQueryReplayLoadButton_Hotkey",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142b41bb0",
+    "string": "@UI/GameLaunchReplayOpenFailure",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142b423a0",
+    "string": "ScreenReplay/ScreenReplay",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142b42758",
+    "string": "SaveReplayDialog/SaveReplayDialog",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142b42b40",
+    "string": "RenameReplayDialog/RenameReplayDialog",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142b51608",
+    "string": "@UI/IconFileReplayCampaign",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142b51628",
+    "string": "@UI/IconFileReplayChallenge",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142b51648",
+    "string": "@UI/IconFileReplayMultiplayer",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142b51668",
+    "string": "@UI/IconFileReplayAutomatic",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142babdf0",
+    "string": "EndOfReplayFile",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c03040",
+    "string": "GameLoops",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c03084",
+    "string": "Replay",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c03090",
+    "string": "DesyncReportGameLoop",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c030a8",
+    "string": "DesyncReportCount",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c030d8",
+    "string": "TurnChecksum",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c0385a",
+    "string": "Desync:",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c03899",
+    "string": "  (no differences in checksum array)",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c1afc8",
+    "string": "NNet::TFileChecksum",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c1b657",
+    "string": "e_userDesynced",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c1b69e",
+    "string": "e_replayDesynced",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c1b6e0",
+    "string": "e_userCatchupDesynced",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c1ba33",
+    "string": "e_replayJump",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c1bb9b",
+    "string": "e_hijackReplaySession",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c1bbb1",
+    "string": "e_hijackReplayGame",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c1bd88",
+    "string": "e_triggerPlanetPanelPanelReplay",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c1c353",
+    "string": "e_convertToReplaySession",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c1cf35",
+    "string": "m_syncChecksummingEnabled",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c1d20f",
+    "string": "NNet::Game::SReplayJumpEvent",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c1d22c",
+    "string": "m_replayJumpGameLoop",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c1d7d9",
+    "string": "m_unitTagsChecksum",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c1d7ec",
+    "string": "m_subgroupIndicesChecksum",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c1d806",
+    "string": "m_subgroupsChecksum",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c1d835",
+    "string": "NNet::Game::TSyncChecksum",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c1db57",
+    "string": "NNet::Game::SHijackReplaySessionUserInfo",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c1dbae",
+    "string": "NNet::Game::SHijackReplaySessionEvent",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c1dbe9",
+    "string": "NNet::Game::SHijackReplayGameUserInfo",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c1dc28",
+    "string": "NNet::Game::SHijackReplayGameEvent",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c1e0ef",
+    "string": "m_finishGameLoop",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c1e460",
+    "string": "NNet::Game::STriggerPlanetPanelReplayEvent",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c1eeee",
+    "string": "NNet::Game::SConvertToReplaySessionEvent",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c1f415",
+    "string": "e_replay",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c1f432",
+    "string": "e_serverReplay",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c1f7ed",
+    "string": "m_mapFileSyncChecksum",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c1f813",
+    "string": "m_modFileSyncChecksum",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c1fcfa",
+    "string": "m_checksums",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c200a0",
+    "string": "NNet::Replay::EReplayType::Enum",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c200ee",
+    "string": "NNet::Replay::CSignature",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c20107",
+    "string": "NNet::Replay::SHeader",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c2011d",
+    "string": "m_elapsedGameLoops",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c2015d",
+    "string": "m_replayCompatibilityHash",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c2018e",
+    "string": "NNet::Replay::SInitData",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c201b7",
+    "string": "NNet::Replay::SGameUserId",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c201d1",
+    "string": "NNet::Replay::EEventId::Enum",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c2020d",
+    "string": "NNet::Replay::SGameSyncInfoEvent",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c2023a",
+    "string": "NNet::Replay::SGameSyncValueEvent",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c2025c",
+    "string": "NNet::Replay::Tracker::EEventId::Enum",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c20306",
+    "string": "NNet::Replay::Tracker::CatalogName",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c20329",
+    "string": "NNet::Replay::Tracker::TUIntMiniBits",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c2034e",
+    "string": "NNet::Replay::Tracker::SPlayerStats",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c208d3",
+    "string": "NNet::Replay::Tracker::SPlayerStatsEvent",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c2090f",
+    "string": "NNet::Replay::Tracker::SUnitBornEvent",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c209d2",
+    "string": "NNet::Replay::Tracker::SUnitDiedEvent",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c20a35",
+    "string": "NNet::Replay::Tracker::SUnitOwnerChangeEvent",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c20a62",
+    "string": "NNet::Replay::Tracker::SUnitTypeChangeEvent",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c20a8e",
+    "string": "NNet::Replay::Tracker::SUpgradeEvent",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c20ac5",
+    "string": "NNet::Replay::Tracker::SUnitInitEvent",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c20aeb",
+    "string": "NNet::Replay::Tracker::SUnitDoneEvent",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c20b11",
+    "string": "NNet::Replay::Tracker::SUnitPositionsEvent",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c20b55",
+    "string": "NNet::Replay::Tracker::SPlayerSetupEvent",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c21fc5",
+    "string": "NNet_B38215_B38624::Game::TSyncChecksum",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c22180",
+    "string": "NNet_B38215_B38624::Replay::SInitData",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c22b64",
+    "string": "NNet_B38749_B39117::Game::TSyncChecksum",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c22d0a",
+    "string": "NNet_B38749_B39117::Replay::SInitData",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c236ee",
+    "string": "NNet_B39576_B42253::Game::TSyncChecksum",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142c23894",
+    "string": "NNet_B39576_B42253::Replay::SInitData",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x142d4e9e8",
+    "string": "@UI/RestrictedStateUploadingReplay",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14351f9f9",
+    "string": "Battlenet::BattlePay::FixedPointPrice",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14352009e",
+    "string": "Battlenet::BattlePay::FixedPointPercent",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14352121d",
+    "string": "replayChunk",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143521229",
+    "string": "replay",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143521283",
+    "string": "S2ClientReplayFile",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1435215a7",
+    "string": "Battlenet::Cache::Shared::Purpose::ReplayChunk",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1435215d6",
+    "string": "Battlenet::Cache::Shared::Purpose::Replay",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143521725",
+    "string": "Battlenet::Cache::Shared::Purpose::S2ClientReplayFile",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14352175b",
+    "string": "m_clientReplayInfo",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143521c8e",
+    "string": "Battlenet::Client::S2GameDefines::ClientReplayInfo",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14352cba3",
+    "string": "Battlenet::Ladder::FixedPointRating",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14352ea48",
+    "string": "JoinReplay",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14352eaf1",
+    "string": "Battlenet::Party::ReadyProcess::JoinReplay",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14352ebd2",
+    "string": "Battlenet::S2Master::ReplayFileData",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14352ebf6",
+    "string": "m_replayHandle",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14352ec16",
+    "string": "Battlenet::S2Game::Replay::LobbyContextData",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14352eca9",
+    "string": "Battlenet::S2Game::Replay::LobbyType::Enum",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143532bb5",
+    "string": "m_saveReplay",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14353387b",
+    "string": "DESYNC",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1435338d3",
+    "string": "CATCHUP_DESYNC",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143535aec",
+    "string": "replayData",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143535b21",
+    "string": "Battlenet::S2Master::AdvertData::ReplayData",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14353619a",
+    "string": "REPLAY_LOBBY_RESOLVED",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143536447",
+    "string": "Battlenet::Client::S2GameDefines::LaunchReplayType::Enum",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143537925",
+    "string": "REPLAY",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143538469",
+    "string": "REPLAYPOST",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143538486",
+    "string": "REPLAYJOIN",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143538877",
+    "string": "Battlenet::Client::S2Master::ReplayJoin",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14353889f",
+    "string": "Battlenet::Client::S2Master::ReplayJoinResponse",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1435388cf",
+    "string": "ReplayJoin",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1435388da",
+    "string": "Battlenet::Client::S2Master::ReplayJoinResponse::Result",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143538912",
+    "string": "Battlenet::Client::S2Master::ReplayJoinResponse::Result::Success",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143538953",
+    "string": "Battlenet::Client::S2Master::ReplayJoinResponse::Result::Failure",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14353aa03",
+    "string": "Battlenet::Client::S2Master::ReplayPost",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14353aa2b",
+    "string": "Battlenet::Client::S2Master::ReplayPostRequest",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14353aa5a",
+    "string": "ReplayPost",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14353aa65",
+    "string": "Battlenet::Client::S2Master::ReplayPostResponse",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14353aa95",
+    "string": "Battlenet::Client::S2Master::ReplayPostResponse::Result",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14353aacd",
+    "string": "Battlenet::Client::S2Master::ReplayPostResponse::Result::Success",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14353ab0e",
+    "string": "Battlenet::Client::S2Master::ReplayPostResponse::Result::Failure",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143543580",
+    "string": "CreateReplayLobby",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143543fed",
+    "string": "Battlenet::Event::Creep::Invoke::Advert::CreateReplayLobby",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143544047",
+    "string": "Battlenet::Event::Creep::Invoke::Advert::ReplayPost",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143546461",
+    "string": "Battlenet::Event::Larva::PartyReadyProcessNotify::JoinReplay",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143546973",
+    "string": "DoReplayPost",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143546980",
+    "string": "ReplayPostFailure",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143546992",
+    "string": "ReplayJoinFailure",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1435469a4",
+    "string": "ReplayUploadStatus",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1435479d2",
+    "string": "m_replayLobbyContextData",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143547ba6",
+    "string": "Battlenet::Event::Larva::Invoke::Advert::ReplayPost",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143547bda",
+    "string": "Battlenet::Event::Larva::Invoke::Advert::ReplayJoin",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143547c0e",
+    "string": "Battlenet::Event::Larva::Invoke::Advert::DoReplayPost",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143547c44",
+    "string": "Battlenet::Event::Larva::Invoke::Advert::ReplayPostFailure",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143547c7f",
+    "string": "Battlenet::Event::Larva::Invoke::Advert::ReplayJoinFailure",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143547cba",
+    "string": "Battlenet::Event::Larva::Invoke::Advert::ReplayUploadStatus",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1435490c3",
+    "string": "Battlenet::Event::Larva::Invoke::Advert::ReplayUploadStatus::Status",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1435495c5",
+    "string": "Battlenet::Event::Larva::Invoke::Advert::ReplayUploadStatus::Status::Start",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143549610",
+    "string": "Battlenet::Event::Larva::Invoke::Advert::ReplayUploadStatus::Status::Update",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14354966e",
+    "string": "Battlenet::Event::Larva::Invoke::Advert::ReplayUploadStatus::Status::Finished",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14354ade4",
+    "string": "Battlenet::Event::S2GameEngine::StartReplayRequest",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14354ae17",
+    "string": "m_replayPath",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14354af3f",
+    "string": "PublishReplay",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14354af74",
+    "string": "GetReplayInfoResponse",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14354af8a",
+    "string": "LaunchLastReplayResult",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14354b19e",
+    "string": "Battlenet::Event::S2GameEngine::Request::Event::PublishReplay",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14354b1dc",
+    "string": "m_replayFile",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14354b33e",
+    "string": "Battlenet::Event::S2GameEngine::Request::Event::GetReplayInfoResponse",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14354b384",
+    "string": "Battlenet::Event::S2GameEngine::Request::Event::LaunchLastReplayResult",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14354b4a3",
+    "string": "Battlenet::Event::S2GameEngine::Request::Event::GetReplayInfoResponse::Success",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14354b4f2",
+    "string": "Battlenet::Event::S2GameEngine::Request::Event::GetReplayInfoResponse::Failure",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14354b541",
+    "string": "Battlenet::Event::S2GameEngine::Request::Event::LaunchLastReplayResult::Success",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14354b591",
+    "string": "Battlenet::Event::S2GameEngine::Request::Event::LaunchLastReplayResult::Failure",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14354b5e1",
+    "string": "Battlenet::S2Game::Replay::LobbyInfo",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14354b611",
+    "string": "m_replayTitle",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14354b643",
+    "string": "Battlenet::S2Game::Replay::SlotList",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14354b667",
+    "string": "Battlenet::S2Game::Replay::EventList",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14354b68c",
+    "string": "Battlenet::S2Game::Replay::Slot",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14354b6cc",
+    "string": "Battlenet::S2Game::Replay::Event",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14354b6ed",
+    "string": "Battlenet::S2Game::Replay::EventType::Enum",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14354b74e",
+    "string": "EndOfReplayFile",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14354b823",
+    "string": "StartReplay",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14354b82f",
+    "string": "GetReplayInfo",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14354b83d",
+    "string": "LaunchLastReplay",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14354bc17",
+    "string": "Battlenet::Event::S2GameEngine::Response::Event::StartReplay",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14354bc54",
+    "string": "Battlenet::Event::S2GameEngine::Response::Event::GetReplayInfo",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14354bc93",
+    "string": "Battlenet::Event::S2GameEngine::Response::Event::LaunchLastReplay",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14354cfb8",
+    "string": "ReplayLobbyInfo",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14354d889",
+    "string": "Battlenet::Event::Starcraft2::ToApp::S2GameLobby::ReplayLobbyInfo",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14354e0ee",
+    "string": "Battlenet::Event::Starcraft2::ToApp::S2GameLobby::ReplayLobbyInfo::Success",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14354e145",
+    "string": "Battlenet::Event::Starcraft2::ToApp::S2GameLobby::ReplayLobbyInfo::Failure",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14354ef41",
+    "string": "REPLAY_PAGE",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14354f449",
+    "string": "Battlenet::Event::UserInterface::ReplaySaveInfo::Enum",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14354f5e6",
+    "string": "ReplaySaved",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14354fb28",
+    "string": "Battlenet::Event::UserInterface::ToUI::Requests::ReplaySaved",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14354ff9d",
+    "string": "SaveLastReplay",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14354ffb8",
+    "string": "LaunchReplay",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143550546",
+    "string": "Battlenet::Event::UserInterface::FromUI::Requests::SaveLastReplay",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1435505c7",
+    "string": "Battlenet::Event::UserInterface::FromUI::Requests::LaunchReplay",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143550838",
+    "string": "Battlenet::Event::UserInterface::FromUI::Requests::LaunchLastReplay",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143553a28",
+    "string": "m_replayCacheHandle",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143553e0f",
+    "string": "WATCHING_REPLAY",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143553e40",
+    "string": "MULTIPLAYER_REPLAYLOBBY",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143554644",
+    "string": "Battlenet::S2Game::ReplayManifest::Alpha6",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143554682",
+    "string": "Battlenet::S2Game::ReplayManifest::Version",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1435546b4",
+    "string": "Battlenet::S2Game::ReplayManifest::Version::Alpha6",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143598589",
+    "string": "Battlenet::BattlePay::FixedPointPrice",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143598c2e",
+    "string": "Battlenet::BattlePay::FixedPointPercent",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14359ac08",
+    "string": "m_saveReplay",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14359be7a",
+    "string": "DESYNC",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14359bee3",
+    "string": "CATCHUP_DESYNC",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14359d997",
+    "string": "Battlenet::Ladder::FixedPointRating",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14359e4d4",
+    "string": "replayData",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14359e509",
+    "string": "Battlenet::S2Master::AdvertData::ReplayData",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14359e5ab",
+    "string": "Battlenet::S2Master::ReplayFileData",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14359e5cf",
+    "string": "m_replayHandle",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14359e5ef",
+    "string": "Battlenet::S2Game::Replay::LobbyContextData",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14359e671",
+    "string": "Battlenet::S2Game::Replay::LobbyType::Enum",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14359ed4a",
+    "string": "REPLAY_LOBBY_RESOLVED",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14359eff7",
+    "string": "Battlenet::Client::S2GameDefines::ClientReplayInfo",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14359f038",
+    "string": "Battlenet::Client::S2GameDefines::LaunchReplayType::Enum",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1435a5462",
+    "string": "JoinReplay",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1435a5517",
+    "string": "Battlenet::Party::ReadyProcess::JoinReplay",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1435a7a41",
+    "string": "m_replayCacheHandle",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1435a840d",
+    "string": "WATCHING_REPLAY",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1435a843e",
+    "string": "MULTIPLAYER_REPLAYLOBBY",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1435a8e29",
+    "string": "Battlenet::S2Game::ReplayManifest::Alpha6",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1435a8e6f",
+    "string": "Battlenet::S2Game::ReplayManifest::Version",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1435a8ea1",
+    "string": "Battlenet::S2Game::ReplayManifest::Version::Alpha6",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1435a91aa",
+    "string": "Battlenet::S2Game::Replay::Slot",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1435a91f9",
+    "string": "Battlenet::S2Game::Replay::SlotList",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1435a921d",
+    "string": "Battlenet::S2Game::Replay::EventType::Enum",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1435a927e",
+    "string": "EndOfReplayFile",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1435a928e",
+    "string": "Battlenet::S2Game::Replay::Event",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1435a92af",
+    "string": "Battlenet::S2Game::Replay::EventList",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1435a92d4",
+    "string": "Battlenet::S2Game::Replay::LobbyInfo",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1435a9304",
+    "string": "m_replayTitle",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1435a9c76",
+    "string": "REPLAY",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1435dd828",
+    "string": "2\".SC2APIProtocol.RequestStartReplayH",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1435ddae0",
+    "string": "2!.SC2APIProtocol.RequestSaveReplayH",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1435ddb8a",
+    "string": "2!.SC2APIProtocol.RequestReplayInfoH",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1435ddd68",
+    "string": "2#.SC2APIProtocol.ResponseStartReplayH",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1435de02d",
+    "string": "2\".SC2APIProtocol.ResponseSaveReplayH",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1435de0da",
+    "string": "2\".SC2APIProtocol.ResponseReplayInfoH",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1435e47d8",
+    "string": "gameLoop",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436300f4",
+    "string": "Battlenet::BattlePay::FixedPointPrice",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143630799",
+    "string": "Battlenet::BattlePay::FixedPointPercent",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x143633840",
+    "string": "REPLAY",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436b42a8",
+    "string": "ReplayPlayPause",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436b42b8",
+    "string": "ReplayRestart",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436b42c8",
+    "string": "ReplaySkipBack",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436b42d8",
+    "string": "ReplaySkipNext",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436b42e8",
+    "string": "ReplaySpeedDec",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436b42f8",
+    "string": "ReplaySpeedInc",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436b4308",
+    "string": "ReplayStop",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436b4318",
+    "string": "ReplayHide",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436bebf8",
+    "string": "IsDuringReplay",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436ca7f0",
+    "string": "CAchievementTermReplay",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x1436db7c0",
+    "string": "SActorTermIsDuringReplay",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14371584c",
+    "string": "Replay",
+    "xref_count": 0,
+    "xrefs": []
+  },
+  {
+    "str_va": "0x14371f300",
+    "string": "IgnorePlayerAlliedFlags",
+    "xref_count": 0,
+    "xrefs": []
+  }
+]
