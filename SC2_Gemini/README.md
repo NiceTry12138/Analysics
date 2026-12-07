@@ -60,5 +60,5 @@ SC2_Gemini/
 | 静态全景测绘 | **已完成** | 已提取 219,682 个 `.pdata` 函数边界、3,006 项 RTTI vtable、三专题字符串+xref 索引与引擎反射元数据 |
 | 01 寻路与移动系统（全栈） | **全部完成 (6/6)** | 已产出 [01 地形与数据结构](01_pathfinding/01_terrain_and_navmesh_structures.md)、[02 寻路算法与体型净空](01_pathfinding/02_pathfinding_algorithm_and_radius.md)、[03 建筑动态更新](01_pathfinding/03_building_footprint_and_dynamic_updates.md)、[04 移动 Tick 与到达收敛](01_pathfinding/04_movement_tick_and_steering.md)、[05 局部避让与圆推挤投影](01_pathfinding/05_local_avoidance_and_push_separation.md)、[06 建筑放置螺旋与疏散](01_pathfinding/06_building_placement_spiral_and_evacuation.md) |
 | 02 网络同步 | 待启动 | 已锁定 `WS2_32.dll` (34) + `WINMM.dll::timeGetTime` + 483 条同步字符串与 197 个锚点函数 |
-| 03 角色行为控制 | 待启动 | 已锁定 415 条行为/技能字符串与 164 个锚点函数 |
-| 04 Demo 复刻设计 | 待启动 | 待三大核心机制验证完成后汇总契约 |
+| 03 角色行为控制 | **核心闭环完成 (3/3)** | 已产出 [01 全局Tick与指令队列](03_behavior/01_unit_tick_and_order_queue.md)、[02 武器走A与独立炮塔](03_behavior/02_weapon_stutter_step_and_turrets.md)、[03 索敌技能与Behavior修改器](03_behavior/03_target_acquire_abil_and_behaviors.md) |
+| 04 Demo 复刻与学习路径 | **Stage 0~3 已落地** | 已建立 [学习路径](LEARNING_PATH.md) 与可运行确定性 2D 沙盒 [sc2_demo](04_demo_design/sc2_demo/README.md)（5/5 自动化测试通过）；下一步接入 Stage 4 武器走 A 与指令队列 |

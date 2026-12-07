@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <title>SC2 Pathfinding & Micro-Movement Clean-Room Demo (Stage 0-3)</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #020617;
+      color: #e2e8f0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 14px;
+      gap: 10px;
+    }
+    header {
+      width: 1088px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    h1 { font-size: 16px; color: #38bdf8; }
+    .stats { font-family: monospace; font-size: 12px; color: #94a3b8; display: flex; gap: 16px; }
+    .stats span b { color: #e2e8f0; }
+    .toolbar {
+      width: 1088px;
+      background: #0f172a;
+      border: 1px solid #1e293b;
+      border-radius: 8px;
+      padding: 8px 12px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      font-size: 12px;
+    }
+    .group { display: flex; gap: 6px; align-items: center; padding-right: 10px; border-right: 1px solid #1e293b; }
+    .group:last-child { border-right: none; }
+    button {
+      background: #1e293b;
+      color: #e2e8f0;
+      border: 1px solid #334155;
+      border-radius: 5px;
+      padding: 4px 9px;
+      cursor: pointer;
+      font-size: 12px;
+    }
+    button:hover { background: #334155; }
+    button.active { background: #0284c7; border-color: #38bdf8; color: #fff; }
+    label { display: flex; align-items: center; gap: 4px; cursor: pointer; color: #cbd5e1; }
+    canvas {
+      border: 1px solid #334155;
+      border-radius: 6px;
+      cursor: crosshair;
+      box-shadow: 0 12px 32px rgba(0,0,0,0.45);
+    }
+    .help {
+      width: 1088px;
+      font-size: 12px;
+      color: #94a3b8;
+      display: flex;
+      justify-content: space-between;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>SC2 寻路与微操移动复刻沙盒（Q20.12 定点数 + CDT + Funnel + 4-Pass 圆推挤 + 螺旋建筑）</h1>
+    <div class="stats">
+      <span>Tick: <b id="statTick">0</b></span>
+      <span>Units: <b id="statUnits">0</b></span>
+      <span>Lockstep Hash: <b id="statHash">0x00000000</b></span>
+      <span>Mode: <b id="statMode">select</b></span>
+    </div>
+  </header>
+
+  <div class="toolbar">
+    <div class="group">
+      <strong>SC2 手感测试预设:</strong>
+      <button data-preset="arrival_ball">1. 30机枪兵聚团停稳</button>
+      <button data-preset="radius_choke">2. 体型分流(窄口/宽口)</button>
+      <button data-preset="ultra_parting">3. 雷兽穿阵+自动归位</button>
+      <button data-preset="stack_unpack">4. 20叠兵散开+飞龙分离</button>
+      <button data-preset="hold_flank">5. H键堵口绕行</button>
+    </div>
+    <div class="group">
+      <strong>交互模式:</strong>
+      <button data-mode="select" class="active">框选/右键移动</button>
+      <button data-mode="build">造3×3建筑(B)</button>
+      <button data-mode="demolish">拆建筑(X)</button>
+      <button data-mode="spawn_from_bldg">建筑环扫出兵</button>
+      <button data-mode="spawn_marine">+机枪兵</button>
+      <button data-mode="spawn_ultralisk">+雷兽</button>
+      <button data-mode="spawn_mutalisk">+飞龙</button>
+    </div>
+    <div class="group">
+      <button id="btnPause">暂停 (Space)</button>
+      <button id="btnStep">单帧步进</button>
+    </div>
+    <div class="group">
+      <label><input type="checkbox" id="dbgCdt" checked /> CDT三角网</label>
+      <label><input type="checkbox" id="dbgRegion" /> 连通域</label>
+      <label><input type="checkbox" id="dbgPaths" checked /> Funnel路径</label>
+      <label><input type="checkbox" id="dbgArrival" checked /> 到达堆积圈</label>
+      <label><input type="checkbox" id="dbgAvoid" checked /> 避让向量</label>
+    </div>
+  </div>
+
+  <canvas id="canvas"></canvas>
+
+  <div class="help">
+    <span>操作：左键框选 | 右键移动 | A 全选 | H 键 Hold Position | S 停止 | B 造建筑(自动螺旋找空位+友军疏散) | X 拆建筑 | Space 暂停</span>
+    <span>颜色：蓝=机枪兵(r=0.375) 橙=劫掠者(r=0.56) 紫=雷兽(r=1.0, 硬推) 绿=飞龙(空中软分离) 红边=Hold</span>
+  </div>
+
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>

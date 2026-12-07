@@ -50,3 +50,21 @@
 
 ### 下一步计划
 - 转入 **专题 2（网络同步：确定性 Lockstep、Turn 调度、定点数算子与 Desync Checksum）**，或 **专题 3（角色行为控制：Order/Abil/Behavior/Effect 与微操状态机）**。
+
+---
+
+## Session 4 — 2026-12-08：双线并行（03 行为控制全栈逆向 + Stage 0~3 确定性 Demo 落地 + GitHub 同步）
+
+### Track A：角色行为控制专题 (`03_behavior/`, 3/3 闭环)
+1. **独立反汇编分析与 REA 留证**：基于 `03_behavior/static_index/` 25 份反汇编与 `evidence/rz-weapon-and-abil-fsm-96242.json`，完成以下 3 篇专题文档：
+   - `03_behavior/01_unit_tick_and_order_queue.md`：3-Pass 全局同步单位 Tick（`FUN_14057e900`）、侵入式尾指针循环单链表指令队列（`[unit+0x20]` + bit-0 尾标记 + 延迟析构 `DAT_14436a5e8`）、Shift 排队/抢占（`FUN_14073ea61`）、`CAbilMove` 四命令分发、`SmartPriority`（`FUN_14074c7f0`）与 Attack-Move 父子栈 + `AcquireLeashRadius` 回拉（`FUN_140741576`）。
+   - `03_behavior/02_weapon_stutter_step_and_turrets.md`：`CWeaponLegacy` 5 态 FSM（`FUN_1408f4b10`）、攻速缩放 + `RandomDelay` + 子帧余数结转 + `0x100` 下限 + 压缩比 `[+0x9C]`、**走 A 后摇取消二进制机理**（bit 22 不可打断窗 vs `FUN_1408f3020` 清零 `[+0x98]=0, [+0x4C]=0`）、多武器互斥与联动冷却（`FUN_140749db0`）、`AllowedMovement`（移动射击）与 6 模式独立炮塔（`CTurret`, `FUN_140818790` / `FUN_1407493d0`）。
+   - `03_behavior/03_target_acquire_abil_and_behaviors.md`：多武器索敌与 128-bit 过滤器（`FUN_1408ec630`）、4 槽近期攻击者缓存、两级排序 + Leash 路径校验、`CAbilEffect` 6 阶段施法、`CCost::Spend`（`FUN_140767bb0`）与两级订阅位图 `CBehavior` 属性修改器（`FUN_14071bb70` / `FUN_140824670`）。
+
+### Track B：学习路径与 Stage 0~3 确定性复刻 Demo (`04_demo_design/sc2_demo/`)
+1. 编写系统学习路径 [LEARNING_PATH.md](LEARNING_PATH.md)（Stage 0 ~ Stage 5）。
+2. 零依赖纯 ES Module + HTML5 Canvas 复刻 SC2 寻路与移动核心内核：`src/fixed.js`（Q20.12 + 15-bit `CFangle`）、`src/quadtree.js`、`src/navmesh.js`（Exact BigInt CDT + 双层地形 + 拆除重放）、`src/pathfinder.js`（6 步寻路 + `unitRadius` 即兴剪枝 + Funnel）、`src/simulation.js`（16 Hz 6 阶段移动 + 局部避让 + 4-Pass 非对称圆推挤 + 2D 面积到达圈 + 双螺旋建筑与友军疏散）、`src/app.js` + `index.html`。
+3. 编写并通过 `tests/sim.test.mjs` 全部 5 项自动化测试（含 250 tick Bit-Exact 确定性哈希一致性、窄口/宽口体型分流、30 机枪兵 30/30 聚团停稳、20 叠兵限速散开零穿墙、建筑螺旋+疏散+拆建恢复）。
+
+### GitHub 同步
+- 首次初始化推送 `NiceTry12138/Analysics` (`main`)，并同步提交本次双线并行成果。
