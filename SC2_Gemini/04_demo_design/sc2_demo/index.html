@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8" />
-  <title>SC2 Pathfinding & Micro-Movement Clean-Room Demo (Stage 0-3)</title>
+  <title>SC2 Pathfinding & Micro-Control Clean-Room Demo (Stage 0-4)</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -12,8 +12,8 @@
       display: flex;
       flex-direction: column;
       align-items: center;
-      padding: 14px;
-      gap: 10px;
+      padding: 12px;
+      gap: 8px;
     }
     header {
       width: 1088px;
@@ -21,34 +21,36 @@
       justify-content: space-between;
       align-items: center;
     }
-    h1 { font-size: 16px; color: #38bdf8; }
-    .stats { font-family: monospace; font-size: 12px; color: #94a3b8; display: flex; gap: 16px; }
+    h1 { font-size: 15px; color: #38bdf8; }
+    .stats { font-family: monospace; font-size: 12px; color: #94a3b8; display: flex; gap: 14px; }
     .stats span b { color: #e2e8f0; }
     .toolbar {
       width: 1088px;
       background: #0f172a;
       border: 1px solid #1e293b;
       border-radius: 8px;
-      padding: 8px 12px;
+      padding: 7px 10px;
       display: flex;
       flex-wrap: wrap;
-      gap: 8px;
+      gap: 7px;
       align-items: center;
       font-size: 12px;
     }
-    .group { display: flex; gap: 6px; align-items: center; padding-right: 10px; border-right: 1px solid #1e293b; }
+    .group { display: flex; gap: 5px; align-items: center; padding-right: 9px; border-right: 1px solid #1e293b; flex-wrap: wrap; }
     .group:last-child { border-right: none; }
     button {
       background: #1e293b;
       color: #e2e8f0;
       border: 1px solid #334155;
       border-radius: 5px;
-      padding: 4px 9px;
+      padding: 3px 8px;
       cursor: pointer;
       font-size: 12px;
     }
     button:hover { background: #334155; }
     button.active { background: #0284c7; border-color: #38bdf8; color: #fff; }
+    button.combat { border-color: #f43f5e; color: #fda4af; }
+    button.stim { border-color: #f97316; color: #fdba74; }
     label { display: flex; align-items: center; gap: 4px; cursor: pointer; color: #cbd5e1; }
     canvas {
       border: 1px solid #334155;
@@ -58,7 +60,7 @@
     }
     .help {
       width: 1088px;
-      font-size: 12px;
+      font-size: 11.5px;
       color: #94a3b8;
       display: flex;
       justify-content: space-between;
@@ -67,7 +69,7 @@
 </head>
 <body>
   <header>
-    <h1>SC2 寻路与微操移动复刻沙盒（Q20.12 定点数 + CDT + Funnel + 4-Pass 圆推挤 + 螺旋建筑）</h1>
+    <h1>SC2 寻路与微操控制沙盒（Stage 0-4：CDT + 4-Pass推挤 + 5态武器走A + 独立炮塔 + 兴奋剂Behavior）</h1>
     <div class="stats">
       <span>Tick: <b id="statTick">0</b></span>
       <span>Units: <b id="statUnits">0</b></span>
@@ -78,41 +80,50 @@
 
   <div class="toolbar">
     <div class="group">
-      <strong>SC2 手感测试预设:</strong>
-      <button data-preset="arrival_ball">1. 30机枪兵聚团停稳</button>
-      <button data-preset="radius_choke">2. 体型分流(窄口/宽口)</button>
-      <button data-preset="ultra_parting">3. 雷兽穿阵+自动归位</button>
-      <button data-preset="stack_unpack">4. 20叠兵散开+飞龙分离</button>
+      <strong>寻路手感预设:</strong>
+      <button data-preset="arrival_ball">1. 30机枪兵停稳</button>
+      <button data-preset="radius_choke">2. 体型分流</button>
+      <button data-preset="ultra_parting">3. 雷兽穿阵+归位</button>
+      <button data-preset="stack_unpack">4. 20叠兵+飞龙</button>
       <button data-preset="hold_flank">5. H键堵口绕行</button>
     </div>
     <div class="group">
-      <strong>交互模式:</strong>
-      <button data-mode="select" class="active">框选/右键移动</button>
-      <button data-mode="build">造3×3建筑(B)</button>
-      <button data-mode="demolish">拆建筑(X)</button>
-      <button data-mode="spawn_from_bldg">建筑环扫出兵</button>
-      <button data-mode="spawn_marine">+机枪兵</button>
-      <button data-mode="spawn_ultralisk">+雷兽</button>
-      <button data-mode="spawn_mutalisk">+飞龙</button>
+      <strong>微操战斗预设 (Stage 4):</strong>
+      <button class="combat" data-preset="stutter_step">6. 走A甩枪(10枪兵vs8叉)</button>
+      <button class="combat" data-preset="phoenix_kite">7. 移动射击(凤凰风筝飞龙)</button>
+      <button class="combat" data-preset="attack_move_leash">8. 坦克独立炮塔+A键阵线</button>
+    </div>
+    <div class="group">
+      <strong>指令:</strong>
+      <button data-mode="select" class="active">框选/智能右键</button>
+      <button data-mode="attack_move">攻击移动(A)</button>
+      <button data-mode="patrol">巡逻(P)</button>
+      <button class="stim" id="btnStim">兴奋剂(T)</button>
+      <button data-mode="build">造3×3(B)</button>
+      <button data-mode="demolish">拆(X)</button>
+      <button data-mode="spawn_from_bldg">建筑出兵</button>
+      <button data-mode="spawn_marine">+枪兵</button>
+      <button data-mode="spawn_tank">+坦克</button>
+      <button data-mode="spawn_phoenix">+凤凰</button>
+      <button data-mode="spawn_zealot">+敌狂热者</button>
     </div>
     <div class="group">
       <button id="btnPause">暂停 (Space)</button>
-      <button id="btnStep">单帧步进</button>
-    </div>
-    <div class="group">
-      <label><input type="checkbox" id="dbgCdt" checked /> CDT三角网</label>
+      <button id="btnStep">单帧</button>
+      <label><input type="checkbox" id="dbgCdt" checked /> CDT</label>
       <label><input type="checkbox" id="dbgRegion" /> 连通域</label>
-      <label><input type="checkbox" id="dbgPaths" checked /> Funnel路径</label>
-      <label><input type="checkbox" id="dbgArrival" checked /> 到达堆积圈</label>
-      <label><input type="checkbox" id="dbgAvoid" checked /> 避让向量</label>
+      <label><input type="checkbox" id="dbgPaths" checked /> 路径</label>
+      <label><input type="checkbox" id="dbgArrival" /> 到达圈</label>
+      <label><input type="checkbox" id="dbgAvoid" /> 避让</label>
+      <label><input type="checkbox" id="dbgCombat" checked /> 射程/前摇点</label>
     </div>
   </div>
 
   <canvas id="canvas"></canvas>
 
   <div class="help">
-    <span>操作：左键框选 | 右键移动 | A 全选 | H 键 Hold Position | S 停止 | B 造建筑(自动螺旋找空位+友军疏散) | X 拆建筑 | Space 暂停</span>
-    <span>颜色：蓝=机枪兵(r=0.375) 橙=劫掠者(r=0.56) 紫=雷兽(r=1.0, 硬推) 绿=飞龙(空中软分离) 红边=Hold</span>
+    <span>操作：左键框选 | 右键智能移动/集火(按住Shift排队) | A 攻击移动 | P 巡逻 | H 原地警戒 | T 兴奋剂(+50%移速/攻速) | B 造建筑 | X 拆</span>
+    <span>微操状态点：血条右侧红点=DamagePoint(不可打断 bit22=1)，黄点=Backswing(右键可瞬间取消走A!)</span>
   </div>
 
   <script type="module" src="./src/app.js"></script>

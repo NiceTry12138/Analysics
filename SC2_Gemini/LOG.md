@@ -67,4 +67,25 @@
 3. 编写并通过 `tests/sim.test.mjs` 全部 5 项自动化测试（含 250 tick Bit-Exact 确定性哈希一致性、窄口/宽口体型分流、30 机枪兵 30/30 聚团停稳、20 叠兵限速散开零穿墙、建筑螺旋+疏散+拆建恢复）。
 
 ### GitHub 同步
-- 首次初始化推送 `NiceTry12138/Analysics` (`main`)，并同步提交本次双线并行成果。
+- 首次初始化推送 `NiceTry12138/Analysics` (`main`)，并同步提交本次双线并行成果（`62865dd` / `327dc89`）。
+
+---
+
+## Session 5 — 2026-12-08：Round 2 双线并行（02 网络同步逆向闭环 + Stage 4 战斗微操 Demo 升级）
+
+### Track A：网络同步与帧锁步专题 (`02_networking/`, 2/2 闭环)
+1. **独立反汇编与 REA 留证**：提取 `lockstep_receive_turn_desync.asm`、`gameloop_checksum_rng.asm`、`prng_core.asm`，并生成 REA Rizin 证据 `evidence/rz-lockstep-sync-96242.json`。
+2. **产出 2 篇专题技术文档**：
+   - `02_networking/01_lockstep_turns_and_desync_checksums.md`：完整还原 `ReceiveTurn` 会话事件分发（`FUN_14136f92e`: `0x1002d`/`0x10030`/`0x10031`、`DESYNC`/`CATCHUP-DESYNC`）、Slicing-by-4 CRC-32 单对象哈希（`FUN_1408f4d80`, 表 `0x142ab95b0`）、16-bit 折叠 `GameSyncValue` + 74 维（`0x4A`）`GameChecksums` + 22 维 `SessionChecksums` 双环形历史缓冲（`FUN_14136bfac` / `FUN_141371540`）、16 槽位 `Desync.Partition` 等价类分组及 `PC`/`Mac` 跨平台诊断转储（`FUN_1405609d0`）。
+   - `02_networking/02_deterministic_prng_and_lockstep_demo_design.md`：完整还原 SC2 双并行库 × 15 路 8 字节 PRNG（`DAT_1443346a8` Sync Bank 0 vs `DAT_144334720` Non-Sync Bank 1，切换标志 `DAT_1443346a4`）、**4 连续质数周期 (`47, 53, 59, 61`) 无乘除查表旋转生成器**（`FUN_1401881e0` 217 B + `0x140188830` 120 B，噪声表 `0x142ab91e0`）、Q20.12 范围映射（`FUN_14216e130`）以及面向 Stage 5 Demo 的 Lockstep 集成蓝图。
+
+### Track B：Demo 升级至 Stage 4 战斗微操内核 (`04_demo_design/sc2_demo/`)
+1. 新增 `src/combat.js` 并升级 `src/simulation.js` / `src/app.js` / `index.html`：
+   - SC2 3-Pass 全局 Tick、指令队列（Shift 排队 / 抢占 / 智能右键 / Attack-Move 父子栈 + `AcquireLeashRadius` 脱战回拉与 16-tick 宽限防抖）。
+   - `CWeaponLegacy` 5 态 FSM：前摇不可打断窗（bit 22 保护）、后摇移动立即取消（Stutter-Step 走 A）、`RandomDelay`、子帧余数结转、`0x100` 下限与压缩比。
+   - 独立炮塔 `CTurret`（坦克）与移动射击 `AllowedMovement == 2`（凤凰）、4 槽近期攻击者索敌、两级位图 `CBehavior`（机枪兵兴奋剂 `T` 键 +50% 移速/攻速）。
+   - 新增 `stutter_step`、`phoenix_kite`、`attack_move_leash` 三个交互场景预设。
+2. 自动化测试 `tests/sim.test.mjs` 扩充至 **9/9 全部通过**（覆盖 Stage 0~4 确定性、寻路、聚团、叠兵、建筑、走 A 取消、Shift/Attack-Move 回拉、凤凰移动射击+独立炮塔、兴奋剂与满编战斗哈希一致性）。
+
+### GitHub 同步
+- 提交并推送 Round 2 双线并行全部文档、证据与 Stage 4 Demo 至 `NiceTry12138/Analysics` (`main`)。
