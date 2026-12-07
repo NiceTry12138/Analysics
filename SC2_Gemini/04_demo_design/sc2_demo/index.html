@@ -96,6 +96,7 @@
     <div class="group">
       <strong>指令:</strong>
       <button data-mode="select" class="active">框选/智能右键</button>
+      <button data-mode="move">移动(M)</button>
       <button data-mode="attack_move">攻击移动(A)</button>
       <button data-mode="patrol">巡逻(P)</button>
       <button class="stim" id="btnStim">兴奋剂(T)</button>
@@ -122,7 +123,7 @@
   <canvas id="canvas"></canvas>
 
   <div class="help">
-    <span>操作：左键框选 | 右键智能移动/集火(按住Shift排队) | A 攻击移动 | P 巡逻 | H 原地警戒 | T 兴奋剂(+50%移速/攻速) | B 造建筑 | X 拆</span>
+    <span>操作：左键框选 | 右键或Ctrl+左键移动/集火(Shift排队) | M 移动 | A 攻击移动 | P 巡逻 | H 原地警戒 | T 兴奋剂 | B 造建筑 | X 拆</span>
     <span>微操状态点：血条右侧红点=DamagePoint(不可打断 bit22=1)，黄点=Backswing(右键可瞬间取消走A!)</span>
   </div>
 

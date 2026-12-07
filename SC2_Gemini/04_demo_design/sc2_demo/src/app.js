@@ -31,9 +31,14 @@ const ui = {
 };
 
 let paused = false;
-let mode = 'select'; // 'select' | 'attack_move' | 'patrol' | 'build' | 'demolish' | 'spawn_*'
+let mode = 'select'; // 'select' | 'move' | 'attack_move' | 'patrol' | 'build' | 'demolish' | 'spawn_*'
 let dragBox = null;
 let mouseWorld = { x: 0, y: 0 };
+const clickMarkers = []; // { x, y, color, bornMs }
+
+function addClickMarker(wx, wy, color = '#4ade80') {
+  clickMarkers.push({ x: wx, y: wy, color, bornMs: performance.now() });
+}
 
 document.querySelectorAll('[data-preset]').forEach((btn) => {
   btn.addEventListener('click', () => {
@@ -101,8 +106,12 @@ canvas.addEventListener('mousemove', (e) => {
 canvas.addEventListener('mousedown', (e) => {
   const p = getMousePos(e);
   const shift = e.shiftKey;
+  // macOS Ctrl+Click fires e.button===0 with e.ctrlKey===true; treat both as Right-Click!
+  const isRightClick = (e.button === 2) || (e.button === 0 && e.ctrlKey);
 
-  if (e.button === 2) {
+  if (isRightClick) {
+    e.preventDefault();
+    dragBox = null;
     if (mode !== 'select') {
       setMode('select');
       return;
@@ -110,34 +119,62 @@ canvas.addEventListener('mousedown', (e) => {
     const clicked = findUnitAt(p.x, p.y);
     const tx = toFixed(p.x);
     const ty = toFixed(p.y);
+    let issued = 0;
     for (const u of sim.units) {
       if (u.selected && u.player === 1) {
         sim.issueSmartCommand(u, clicked, tx, ty, shift);
+        issued++;
       }
+    }
+    if (issued > 0) {
+      const isEnemy = clicked && clicked.player !== 1;
+      addClickMarker(p.x, p.y, isEnemy ? '#f43f5e' : '#4ade80');
     }
     return;
   }
 
   if (e.button === 0) {
+    if (mode === 'move') {
+      const tx = toFixed(p.x);
+      const ty = toFixed(p.y);
+      let issued = 0;
+      for (const u of sim.units) {
+        if (u.selected && u.player === 1) {
+          sim.issueMove(u, tx, ty, shift);
+          issued++;
+        }
+      }
+      if (issued > 0) addClickMarker(p.x, p.y, '#4ade80');
+      if (!shift) setMode('select');
+      return;
+    }
     if (mode === 'attack_move') {
       const clicked = findUnitAt(p.x, p.y);
       const tx = toFixed(p.x);
       const ty = toFixed(p.y);
+      let issued = 0;
       for (const u of sim.units) {
         if (u.selected && u.player === 1) {
           if (clicked && clicked.player !== u.player) sim.issueAttackTarget(u, clicked, shift);
           else sim.issueAttackMove(u, tx, ty, shift);
+          issued++;
         }
       }
+      if (issued > 0) addClickMarker(p.x, p.y, '#f43f5e');
       if (!shift) setMode('select');
       return;
     }
     if (mode === 'patrol') {
       const tx = toFixed(p.x);
       const ty = toFixed(p.y);
+      let issued = 0;
       for (const u of sim.units) {
-        if (u.selected && u.player === 1) sim.issuePatrol(u, tx, ty, shift);
+        if (u.selected && u.player === 1) {
+          sim.issuePatrol(u, tx, ty, shift);
+          issued++;
+        }
       }
+      if (issued > 0) addClickMarker(p.x, p.y, '#38bdf8');
       if (!shift) setMode('select');
       return;
     }
@@ -166,8 +203,8 @@ canvas.addEventListener('mousedown', (e) => {
   }
 });
 
-window.addEventListener('mouseup', () => {
-  if (!dragBox) return;
+window.addEventListener('mouseup', (e) => {
+  if (e.button !== 0 || e.ctrlKey || !dragBox) return;
   const minX = Math.min(dragBox.x0, dragBox.x1);
   const maxX = Math.max(dragBox.x0, dragBox.x1);
   const minY = Math.min(dragBox.y0, dragBox.y1);
@@ -194,6 +231,8 @@ window.addEventListener('keydown', (e) => {
     e.preventDefault();
     paused = !paused;
     document.getElementById('btnPause').textContent = paused ? '继续 (Space)' : '暂停 (Space)';
+  } else if (e.key === 'm' || e.key === 'M') {
+    setMode(mode === 'move' ? 'select' : 'move');
   } else if (e.key === 'a' || e.key === 'A') {
     setMode(mode === 'attack_move' ? 'select' : 'attack_move');
   } else if (e.key === 'p' || e.key === 'P') {
@@ -459,6 +498,22 @@ function render(alpha) {
       ctx.arc(ux + barW / 2 + 4, uy - rPx - 7, 3, 0, Math.PI * 2);
       ctx.fill();
     }
+  }
+
+  // Ground command ripple feedback (Move=Green, Attack=Red, Patrol=Cyan)
+  const nowMs = performance.now();
+  for (let i = clickMarkers.length - 1; i >= 0; i--) {
+    const m = clickMarkers[i];
+    const age = (nowMs - m.bornMs) / 360;
+    if (age >= 1) { clickMarkers.splice(i, 1); continue; }
+    ctx.save();
+    ctx.globalAlpha = 1 - age;
+    ctx.strokeStyle = m.color;
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.arc(m.x * TILE_PX, m.y * TILE_PX, 4 + age * 14, 0, Math.PI * 2);
+    ctx.stroke();
+    ctx.restore();
   }
 
   // Selection box
