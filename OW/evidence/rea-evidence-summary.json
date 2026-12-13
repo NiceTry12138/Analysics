@@ -1,0 +1,141 @@
+{
+  "target": {
+    "root_path": "/Volumes/新加卷/Overwatch",
+    "product": "Prometheus (pro)",
+    "branch": "kr",
+    "version": "2.23.1.0.151752",
+    "build_name": "prometheus-2_23_1_0-151752",
+    "analyzed_at": "2026-12-13",
+    "tool": "rea@6.10.1 + rizin 0.9.1"
+  },
+  "rea_evidence_ids": {
+    "inspect_desktop_application": "ev_414399d9d41b268daad693954fa310501928df81ed420227f2d7821454a4626a",
+    "overwatch_exe_hardening": "ev_f8444f208684c257e9e9b6fd759d7b500cdfc6df4b3d75ff5ecc793162ba6a5d",
+    "overwatch_exe_imports": "ev_4013a2622c97aca32acb54b1afd2df472f5e0b7c17b8811c4883292ab35d3e7b",
+    "overwatch_exe_load_config": "ev_e42815981ef118c3972570611e41c701183fad58ecfbe60d33b0105468e6be0b",
+    "overwatch_exe_rizin_info_sections": "ev_a11e6a06740183ee9dd39479d753cb99d84a3ee9b889efdbd4224ada32b37e2d",
+    "overwatch_exe_rizin_entry_tls_disasm": "ev_34775f0acfe0a7c8e24e1522128249abe8caa10bb32d2c987eb3ab15bce386c4",
+    "overwatch_exe_rizin_strings_full": "ev_34cf38843dcb7b1f3577e1296e710ee0658c04d4c8b4d0f16dcaf7b7dc4cfec5",
+    "overwatch_loader_rizin_info_exports": "ev_00975bff309e4cb49d3af9abfa53da305c296d6ddf1591060e741ba6854aa0b2",
+    "overwatch_loader_imports": "ev_28562a8568ec7521b343a0031cc593cf5c1e755c6cf91a62aee5930b865a088c",
+    "overwatch_loader_eidolon_run_disasm": "ev_14866437445a49e039d078a276cccb8437fba74b652e037f0ead92ae419e8602",
+    "overwatch_loader_rizin_strings_full": "ev_f4d3e5fca5d3cf757855b3679fb4105c7efa67fb989321d3d4221f2f8aba0629",
+    "overwatch_launcher_rizin_info": "ev_0706628d206eaef526e71870967b64f8fe5fa553a7695668c0355b0b02d996a2"
+  },
+  "binaries": {
+    "Overwatch.exe": {
+      "sha256": "e357f910ed896789c4b5a45325eced5b18ac04f955d1ac2e863a56781bd3738e",
+      "bytes": 64438992,
+      "image_base": "0x140000000",
+      "entry_point": "0x14265a4f8",
+      "tls_callbacks": ["0x14265a50c", "0x14265ac38", "0x1426b1670"],
+      "pdb": "D:\\Madness\\production\\Worker\\2_23_1_0\\_Bin\\Overwatch.pdb",
+      "pdata_runtime_functions": 197039,
+      "section_entropy": {
+        ".text": 7.9998,
+        ".rdata": 6.3164,
+        ".data": 4.529,
+        ".pdata": 7.0265,
+        "_RDATA": 6.0051,
+        ".rodata": 5.5017,
+        ".rsrc": 5.8292,
+        ".reloc": 5.4664
+      },
+      "imports": ["Overwatch_loader.dll!#1"],
+      "delay_imports": ["dbghelp.dll!MiniDumpWriteDump", "dbghelp.dll!EnumerateLoadedModules64"]
+    },
+    "Overwatch_loader.dll": {
+      "sha256": "b08d5e28000a3668315e8900b43c654780d96ecfeb58e82e3bcf6a0fcdaad6ae",
+      "bytes": 9334480,
+      "image_base": "0x180000000",
+      "pdb": "D:\\Jenkins\\workspace\\eidolon-generator_main\\pro_retail_workspace\\__build\\vs2022\\RelWithDebInfo\\loader.pdb",
+      "exports": {
+        "1": { "name": "eidolon_run", "va": "0x180071da0" },
+        "2": { "name": "g_warden_aegis_crash_callback_export", "va": "0x1804db098" }
+      },
+      "section_entropy": {
+        ".text": 7.1675,
+        ".rdata": 5.3256,
+        ".data": 7.8999,
+        ".eid": 7.5041
+      }
+    },
+    "Overwatch Launcher.exe": {
+      "sha256": "f597bb8d6254d7dddf6b86a49a7a085369745d79155bc09b125074c232a33cb2",
+      "bytes": 4942968,
+      "pdb": "D:\\BuildServer\\bna-2\\work-git\\bootstrapper-repository\\src\\Release\\Bootstrapper.pdb"
+    }
+  },
+  "observed_ecs_and_reflection_metrics": {
+    "ecs_worlds": {
+      "ClntLive": "0x142ea2698",
+      "ClntReplay": "0x142ea26a8",
+      "ClntGlobal": "0x142ea26b8"
+    },
+    "key_anchors": {
+      "teStructuredData": "0x1432b93f8",
+      "teEntityID": "0x1432bbef0",
+      "ecProj": "0x14302f420",
+      "Damage Zone": "0x143123718",
+      "Unknown Statescript Event": "0x14314f888",
+      "CustomGame.proto": "0x1434f9880",
+      "globalAdminVars": "0x1434fa218",
+      "domino_dmWorld": "0x1434f5638",
+      "domino_dmSweep": "0x1434f4e78",
+      "talentAndPerkCollections": "0x143066fc8",
+      "commandframe": "0x142eaab78"
+    },
+    "stu_instance_vtables": {
+      "count": 7444,
+      "slots_per_vtable": 19,
+      "stride_bytes": 152,
+      "rdata_range": ["0x142e9eb58", "0x1432b90a0"],
+      "shared_base_slot5": "0x1421659c0"
+    },
+    "stu_field_metadata_0x01000007": {
+      "count": 45207,
+      "stride_bytes": 24,
+      "data_range": ["0x14373f1c8", "0x143a594c8"]
+    },
+    "bitpacked_reflection_schema_0x142e9c200": {
+      "field_entries": 12708,
+      "struct_groups": 2054,
+      "max_fields_per_struct": 49,
+      "stride_bytes": 48,
+      "data_range": ["0x143783d90", "0x143a53d18"]
+    },
+    "major_vtable_families": [
+      { "count": 7444, "stride": "0x98", "anchor_fn": "0x1421659c0" },
+      { "count": 2189, "stride": "0x78", "anchor_fn": "0x1406c1830" },
+      { "count": 1786, "stride": "0x38", "anchor_fn": "0x1409afbd0" },
+      { "count": 966, "stride": "0x48", "anchor_fn": "0x140878950" },
+      { "count": 672, "stride": "0x60", "anchor_fn": "0x1408c6c20" },
+      { "count": 663, "stride": "0x60", "anchor_fn": "0x140fabaf0" },
+      { "count": 483, "stride": "0x1c8", "anchor_fn": "0x1420f26e0" }
+    ]
+  },
+  "casc_manifest_observations": {
+    "index_entries": 960298,
+    "encoding_decompressed_bytes": 103599614,
+    "root_entries": 279,
+    "Win_SPWin_RKR_EExt.cmf": {
+      "size_bytes": 35364640,
+      "format": "CMF v27",
+      "build": 151293,
+      "data_entries": 1219224,
+      "package_entries": 354,
+      "payload_entropy": 7.9972
+    },
+    "Win_SPWin_RKR_LzhCN_text_EExt.cmf": {
+      "size_bytes": 3416976,
+      "format": "CMF v27",
+      "data_entries": 117825,
+      "payload_entropy": 7.9972
+    },
+    "Win_SPWin_RKR_EExt.trg": {
+      "size_bytes": 46803080,
+      "format": "TRG v13",
+      "payload_entropy": 7.997
+    }
+  }
+}
