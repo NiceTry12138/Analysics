@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SC2 寻路原理交互图解目录</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+    @media (max-width: 720px) {
+      .cards { grid-template-columns: 1fr; }
+    }
+    .entry {
+      display: block;
+      text-decoration: none;
+      color: var(--foreground);
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      border-radius: 10px;
+      padding: 16px;
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+    .entry:hover {
+      border-color: var(--primary);
+      transform: translateY(-1px);
+    }
+    .entry .badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--primary);
+      color: var(--primary-foreground);
+      margin-bottom: 8px;
+    }
+    .entry h2 {
+      margin: 0 0 6px 0;
+      font-size: 15px;
+      font-weight: 600;
+    }
+    .entry p {
+      margin: 0;
+      font-size: 12px;
+      color: var(--muted-foreground);
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="page-header">
+      <h1>StarCraft II 寻路原理 — 交互实验与可视化图解</h1>
+      <div class="nav-actions">
+        <button id="themeToggle" type="button" class="nav-btn">切换明/暗主题</button>
+      </div>
+    </header>
+
+    <p style="margin: 0 0 14px 0; font-size: 13px; color: var(--muted-foreground);">
+      全部图解均已离线自包含，直接双击任意 HTML 文件即可在浏览器中交互操作，建议按编号顺序配合本目录下的 README.md 一起学习。
+    </p>
+
+    <div class="cards">
+      <a class="entry" href="terrain_grid_cdt.html">
+        <span class="badge">实验 01</span>
+        <h2>2.5D 顶点高度图 ↔ 运行时 Grid ↔ CDT 三层联动</h2>
+        <p>悬停任意位置同步对照三层数据：看缓丘如何被 CDT 忽略、斜坡如何打通高地与低地、以及叠加 2×2 切角建筑后 Grid 与 CDT 的双重变化。</p>
+      </a>
+
+      <a class="entry" href="step1_contour_extraction.html">
+        <span class="badge">实验 02</span>
+        <h2>Grid 轮廓提取：有效交界有向边与共线合并</h2>
+        <p>4 小步拆解：逐格检查 4 邻居丢弃内缝 → “左手摸墙”定箭头方向 → 十字路口左转拆环 → 叉积判零合并共线长边。</p>
+      </a>
+
+      <a class="entry" href="step2_predicates.html">
+        <span class="badge">实验 03</span>
+        <h2>三大纯整数几何谓词与 3D 抛物面抬升实验室</h2>
+        <p>自由拖动黄色顶点，实时看 orient2D 叉积与有向面积、inCircle 行列式与 3D 抛物面抬升剖面，以及双向跨立线段相交的陷阱验证。</p>
+      </a>
+
+      <a class="entry" href="cdt_steps.html">
+        <span class="badge">实验 04</span>
+        <h2>CDT 完整 7 步构建过程演示</h2>
+        <p>单步回放 10×10 地图从轮廓提取、初始外框、逐点 1 拆 3 / 2 拆 4、Lawson 空外接圆翻边、Sloan 约束边强行恢复到内部涂色与连通域泛洪。</p>
+      </a>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById("themeToggle")?.addEventListener("click", () => {
+      document.documentElement.classList.toggle("light");
+    });
+  </script>
+</body>
+</html>

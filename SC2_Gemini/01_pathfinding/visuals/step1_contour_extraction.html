@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>02. 步骤一详解：Grid 轮廓提取、左手摸墙有向边与共线合并</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="page-header">
+      <h1>02. 步骤一详解：Grid 轮廓提取、左手摸墙有向边与共线合并</h1>
+      <div class="nav-actions">
+        <a class="nav-btn" href="index.html">← 全部交互图解</a>
+        <button id="themeToggle" type="button" class="nav-btn">切换明/暗主题</button>
+      </div>
+    </header>
+    <main class="lab-card">
+
+  <div class="py-1.5 space-y-2.5 select-none">
+    <!-- Top 4-Substep Tabs + Prev/Next -->
+    <div class="flex flex-wrap items-center justify-between gap-2 pb-2 border-b border-[var(--card-border)] text-xs">
+      <div id="tabs" class="flex items-center gap-1 flex-wrap"></div>
+      <div class="flex items-center gap-1.5">
+        <button id="btnPrev" type="button"
+          class="px-2 py-1 rounded border border-[var(--card-border)] bg-[var(--card)] text-[var(--foreground)] hover:opacity-90 disabled:opacity-40 cursor-pointer">
+          ← 上一步
+        </button>
+        <button id="btnNext" type="button"
+          class="px-2 py-1 rounded border border-[var(--card-border)] bg-[var(--primary)] text-[var(--primary-foreground)] hover:opacity-90 disabled:opacity-40 cursor-pointer font-medium">
+          下一步 →
+        </button>
+      </div>
+    </div>
+
+    <!-- Main 2-Column Area -->
+    <div class="grid grid-cols-12 gap-3 items-start">
+      <div class="col-span-7">
+        <canvas id="cv" class="w-full h-[300px] rounded-lg border border-[var(--card-border)] block cursor-pointer"></canvas>
+      </div>
+
+      <div class="col-span-5 flex flex-col justify-between h-[300px] text-xs">
+        <div class="space-y-2">
+          <h3 id="title" class="text-sm font-semibold text-[var(--foreground)]"></h3>
+          <p id="desc" class="text-[var(--muted-foreground)] leading-relaxed"></p>
+          <ul id="bullets" class="space-y-1.5 text-[var(--foreground)] leading-snug list-disc pl-4"></ul>
+          <div id="tipBox" class="p-2 rounded bg-[var(--card)] border border-[var(--card-border)] text-[var(--muted-foreground)] leading-snug"></div>
+        </div>
+
+        <div class="pt-2 border-t border-[var(--card-border)] grid grid-cols-3 gap-1.5 text-center font-mono">
+          <div class="py-1 rounded bg-[var(--card)] border border-[var(--card-border)]">
+            <div class="text-[11px] text-[var(--muted-foreground)]">丢弃内缝</div>
+            <div id="mDrop" class="font-semibold text-[var(--foreground)] tabular-nums">—</div>
+          </div>
+          <div class="py-1 rounded bg-[var(--card)] border border-[var(--card-border)]">
+            <div class="text-[11px] text-[var(--muted-foreground)]">有效边数</div>
+            <div id="mEdges" class="font-semibold text-[var(--foreground)] tabular-nums">—</div>
+          </div>
+          <div class="py-1 rounded bg-[var(--card)] border border-[var(--card-border)]">
+            <div class="text-[11px] text-[var(--muted-foreground)]">闭合环数</div>
+            <div id="mLoops" class="font-semibold text-[var(--foreground)] tabular-nums">—</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+    </main>
+  </div>
+<script>
+    // 5x5 miniature grid: 1 = blocked (red), 0 = walkable (green)
+    const G = 5;
+    const BLOCKED = [
+      [1, 1], [2, 1], [3, 1], [1, 2], // L-shaped 4-cell obstacle
+      [2, 3],                         // Diagonal-touching cell creating pinch vertex (2,3)
+    ];
+    const isBlocked = (x, y) => BLOCKED.some(([bx, by]) => bx === x && by === y);
+
+    // 3 interior seams shared by two adjacent blocked cells
+    const INTERIOR_SEAMS = [
+      [[2, 1], [2, 2]],
+      [[3, 1], [3, 2]],
+      [[1, 2], [2, 2]],
+    ];
+
+    // Extract directed valid boundary edges ("walk along arrow => blocked cell is on LEFT hand")
+    // Screen coordinates: +x right, +y down
+    function extractRawEdges() {
+      const edges = [];
+      for (const [gx, gy] of BLOCKED) {
+        if (!isBlocked(gx, gy - 1)) edges.push({ a: [gx + 1, gy], b: [gx, gy], cell: [gx, gy], side: '上' });
+        if (!isBlocked(gx - 1, gy)) edges.push({ a: [gx, gy], b: [gx, gy + 1], cell: [gx, gy], side: '左' });
+        if (!isBlocked(gx, gy + 1)) edges.push({ a: [gx, gy + 1], b: [gx + 1, gy + 1], cell: [gx, gy], side: '下' });
+        if (!isBlocked(gx + 1, gy)) edges.push({ a: [gx + 1, gy + 1], b: [gx + 1, gy], cell: [gx, gy], side: '右' });
+      }
+      return edges;
+    }
+
+    const RAW_EDGES = extractRawEdges(); // 14 edges
+
+    // Two cleanly chained loops (using Left-Turn priority at pinch vertex (2,3))
+    const LOOP1_RAW = [[4,1],[3,1],[2,1],[1,1],[1,2],[1,3],[2,3],[2,2],[3,2],[4,2]];
+    const LOOP2_RAW = [[3,3],[2,3],[2,4],[3,4]];
+
+    // Collinear redundant vertices in LOOP1 (orient2D == 0)
+    const REDUNDANT_VERTS = [[3,1],[2,1],[1,2],[3,2]];
+    const LOOP1_MERGED = [[4,1],[1,1],[1,3],[2,3],[2,2],[4,2]];
+    const LOOP2_MERGED = [[3,3],[2,3],[2,4],[3,4]];
+
+    let step = 0; // 0..3
+    let selectedCell = [1, 1]; // Highlighted cell in step 0
+
+    const SUBSTEPS = [
+      {
+        tab: '1.1 判交界',
+        title: '1.1 逐格检查 4 邻居：区分内缝与外墙',
+        desc: '对每个红格检查上下左右 4 个邻居，只保留“一边红、一边绿”的交界边。',
+        bullets: [
+          '相邻都是红格（灰色虚线 ×）：在障碍物内部，不属于外墙，直接丢弃！',
+          '对面是绿格/边界（蓝色实线）：才是真正的有效交界边。',
+          '点一下左图任意红格，可以单独看它 4 条边的判定结果。',
+        ],
+        tip: '直觉：如果两块红砖贴在一起，中间贴合的缝被“埋在墙肚子里”，单位根本碰不到，所以不用存进 CDT。',
+        metrics: ['3 条', '14 条', '—'],
+      },
+      {
+        tab: '1.2 定方向',
+        title: '1.2 加上箭头：统一“左手摸墙”规则',
+        desc: '把每条有效交界边变成有向边：顺着箭头走，红格（阻挡物）永远在左手边！',
+        bullets: [
+          '上边朝左 (←)、左边朝下 (↓)、下边朝右 (→)、右边朝上 (↑)。',
+          '为什么必须加箭头？① 下一步顺着箭头就能自动首尾串环；② 以后涂色立刻知道箭头左边是障碍内部！',
+          '注意黄色圆圈 (2,3)：两个红格角碰角，形成 2 进 2 出的十字路口。',
+        ],
+        tip: '代码实现极简：每个红格就写 4 个 if，邻居可走就 push 一条对应方向的箭头边，总耗时 O(格数)。',
+        metrics: ['3 条', '14 条', '—'],
+      },
+      {
+        tab: '1.3 串闭环',
+        title: '1.3 首尾串成闭合环（十字路口左转拆环）',
+        desc: '从任意未访问箭头出发，按“终点 = 下一条起点”一路追踪，直到回到出发点。',
+        bullets: [
+          '普通角点只有 1 条出边，顺着走就行。',
+          '遇到十字路口 (2,3)：因为红格在左手边，优先选“左转 90°”贴着红格拐弯！',
+          '于是 (1,3)→(2,3) 左转向上走 (2,2) 闭合红环；(3,3)→(2,3) 左转向下走 (2,4) 闭合紫环，绝不粘成 8 字自交环！',
+        ],
+        tip: '结果得到 2 个完全独立的闭合多边形环（红环 10 条短边 + 紫环 4 条短边）。',
+        metrics: ['3 条', '14 条', '2 个'],
+      },
+      {
+        tab: '1.4 合并边',
+        title: '1.4 共线合并：删掉直线上的多余顶点',
+        desc: '扫描环上每组连续三点 prev → cur → next，算叉积 orient2D(prev, cur, next)。',
+        bullets: [
+          '若 orient2D == 0（三点共线），说明 cur 只是直线墙上的“多余接缝点”，直接删掉！',
+          '图中 4 个灰叉空心点 (3,1)、(2,1)、(1,2)、(3,2) 被全部删掉。',
+          '顶部 3 条短边瞬间合并为 1 条长边 (4,1)→(1,1)，轮廓边数从 14 条压到 10 条！',
+        ],
+        tip: '大地图里一排 20 个悬崖格，合并完只剩 2 个顶点和 1 条长约束边——这就是送进 Step 2 造 CDT 的最终输入！',
+        metrics: ['3 条', '10 条', '2 个'],
+      },
+    ];
+
+    const cv = document.getElementById('cv');
+    const tabsEl = document.getElementById('tabs');
+    const titleEl = document.getElementById('title');
+    const descEl = document.getElementById('desc');
+    const bulletsEl = document.getElementById('bullets');
+    const tipBoxEl = document.getElementById('tipBox');
+    const btnPrev = document.getElementById('btnPrev');
+    const btnNext = document.getElementById('btnNext');
+    const mDrop = document.getElementById('mDrop');
+    const mEdges = document.getElementById('mEdges');
+    const mLoops = document.getElementById('mLoops');
+
+    function getTheme() {
+      const isLight = document.documentElement.classList.contains('light');
+      return {
+        isLight,
+        bg: isLight ? '#f8fafc' : '#0f172a',
+        grid: isLight ? 'rgba(15,23,42,0.16)' : 'rgba(226,232,240,0.15)',
+        walkCell: isLight ? 'rgba(34,197,94,0.16)' : 'rgba(34,197,94,0.16)',
+        blockCell: isLight ? 'rgba(239,68,68,0.28)' : 'rgba(239,68,68,0.34)',
+        selCell: isLight ? 'rgba(239,68,68,0.46)' : 'rgba(239,68,68,0.55)',
+        text: isLight ? '#0f172a' : '#e2e8f0',
+        muted: isLight ? '#64748b' : '#94a3b8',
+      };
+    }
+
+    function getTf(w, h) {
+      const pad = 26;
+      const size = Math.min(w - pad * 2, h - pad * 2);
+      return { ox: (w - size) / 2, oy: (h - size) / 2, size, cell: size / G };
+    }
+
+    function drawDirectedEdge(ctx, x1, y1, x2, y2, color, width = 2.6, inset = 0) {
+      const dx = x2 - x1, dy = y2 - y1;
+      const len = Math.hypot(dx, dy);
+      if (len < 2) return;
+      const ux = dx / len, uy = dy / len;
+      // Optional slight inward shift (left-hand normal is (-uy, ux) in y-down coords? Wait: for (1,0)->(0,0), ux=-1,uy=0, left is +y -> (-uy, -ux)? Let's check: (ux,uy)=(-1,0), left=(0,+1)=(uy, -ux)!)
+      const lx = uy * inset, ly = -ux * inset;
+      const ax = x1 + lx + ux * 3, ay = y1 + ly + uy * 3;
+      const bx = x2 + lx - ux * 3, by = y2 + ly - uy * 3;
+
+      ctx.beginPath();
+      ctx.moveTo(ax, ay);
+      ctx.lineTo(bx, by);
+      ctx.strokeStyle = color;
+      ctx.lineWidth = width;
+      ctx.lineCap = 'round';
+      ctx.stroke();
+
+      // Arrowhead at 62% along segment
+      const mx = ax + (bx - ax) * 0.62;
+      const my = ay + (by - ay) * 0.62;
+      const hs = 6.2;
+      ctx.beginPath();
+      ctx.moveTo(mx + ux * 3, my + uy * 3);
+      ctx.lineTo(mx - ux * hs - uy * (hs * 0.58), my - uy * hs + ux * (hs * 0.58));
+      ctx.lineTo(mx - ux * hs + uy * (hs * 0.58), my - uy * hs - ux * (hs * 0.58));
+      ctx.closePath();
+      ctx.fillStyle = color;
+      ctx.fill();
+    }
+
+    function renderCanvas() {
+      const theme = getTheme();
+      const dpr = window.devicePixelRatio || 1;
+      const rect = cv.getBoundingClientRect();
+      const w = Math.max(200, Math.round(rect.width));
+      const h = Math.max(200, Math.round(rect.height));
+      if (cv.width !== w * dpr || cv.height !== h * dpr) {
+        cv.width = w * dpr;
+        cv.height = h * dpr;
+      }
+      const ctx = cv.getContext('2d');
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+      ctx.fillStyle = theme.bg;
+      ctx.fillRect(0, 0, w, h);
+
+      const tf = getTf(w, h);
+      const sx = (gx) => tf.ox + gx * tf.cell;
+      const sy = (gy) => tf.oy + gy * tf.cell;
+
+      // 1. Draw 5x5 cells
+      for (let gy = 0; gy < G; gy++) {
+        for (let gx = 0; gx < G; gx++) {
+          const blk = isBlocked(gx, gy);
+          const isSel = step === 0 && selectedCell[0] === gx && selectedCell[1] === gy;
+          ctx.fillStyle = isSel ? theme.selCell : (blk ? theme.blockCell : theme.walkCell);
+          ctx.fillRect(sx(gx), sy(gy), tf.cell, tf.cell);
+          ctx.strokeStyle = theme.grid;
+          ctx.lineWidth = 1;
+          ctx.strokeRect(sx(gx), sy(gy), tf.cell, tf.cell);
+
+          ctx.font = '10px ui-monospace, monospace';
+          ctx.fillStyle = theme.muted;
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'middle';
+          ctx.fillText(blk ? '红(阻)' : '绿', sx(gx + 0.5), sy(gy + 0.5));
+        }
+      }
+
+      // Axis coordinates (grid vertices 0..5)
+      ctx.font = '10px ui-monospace, monospace';
+      ctx.fillStyle = theme.muted;
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      for (let i = 0; i <= G; i++) {
+        ctx.fillText(String(i), sx(i), sy(0) - 12);
+        ctx.fillText(String(i), sx(0) - 12, sy(i));
+      }
+
+      // 2. Step-specific overlays
+      if (step === 0) {
+        // Draw discarded interior seams (dashed gray + X)
+        for (const [[x1, y1], [x2, y2]] of INTERIOR_SEAMS) {
+          ctx.save();
+          ctx.setLineDash([4, 4]);
+          ctx.beginPath();
+          ctx.moveTo(sx(x1), sy(y1));
+          ctx.lineTo(sx(x2), sy(y2));
+          ctx.strokeStyle = theme.muted;
+          ctx.lineWidth = 2.2;
+          ctx.stroke();
+          ctx.restore();
+          const mx = sx((x1 + x2) / 2), my = sy((y1 + y2) / 2);
+          ctx.font = 'bold 12px ui-sans-serif, system-ui, sans-serif';
+          ctx.fillStyle = theme.muted;
+          ctx.fillText('×', mx, my);
+        }
+
+        // Draw all valid boundary segments (undirected blue)
+        for (const e of RAW_EDGES) {
+          const isMine = e.cell[0] === selectedCell[0] && e.cell[1] === selectedCell[1];
+          ctx.beginPath();
+          ctx.moveTo(sx(e.a[0]), sy(e.a[1]));
+          ctx.lineTo(sx(e.b[0]), sy(e.b[1]));
+          ctx.strokeStyle = isMine ? '#0ea5e9' : 'rgba(14,165,233,0.45)';
+          ctx.lineWidth = isMine ? 3.6 : 2.0;
+          ctx.stroke();
+        }
+
+        // Highlight selected cell border
+        ctx.strokeStyle = '#facc15';
+        ctx.lineWidth = 2;
+        ctx.strokeRect(sx(selectedCell[0]) + 2, sy(selectedCell[1]) + 2, tf.cell - 4, tf.cell - 4);
+      } else if (step === 1) {
+        // Step 1.2: All 14 directed edges (arrows) + pinch vertex highlight
+        for (const e of RAW_EDGES) {
+          drawDirectedEdge(ctx, sx(e.a[0]), sy(e.a[1]), sx(e.b[0]), sy(e.b[1]), '#0ea5e9', 2.6, 0);
+        }
+        // Highlight pinch vertex (2,3)
+        ctx.beginPath();
+        ctx.arc(sx(2), sy(3), 9, 0, Math.PI * 2);
+        ctx.strokeStyle = '#facc15';
+        ctx.lineWidth = 2.4;
+        ctx.stroke();
+
+        ctx.font = 'bold 11px ui-sans-serif, system-ui, sans-serif';
+        ctx.fillStyle = '#facc15';
+        ctx.textAlign = 'right';
+        ctx.fillText('十字路口 (2,3)', sx(2) - 12, sy(3) + 14);
+        ctx.fillStyle = '#0ea5e9';
+        ctx.textAlign = 'center';
+        ctx.fillText('顺箭头走：红格永远在左手边', sx(2.5), sy(0.45));
+      } else if (step === 2) {
+        // Step 1.3: Chained into 2 clean loops with slight inward offset so pinch split is crystal-clear!
+        for (let i = 0; i < LOOP1_RAW.length; i++) {
+          const a = LOOP1_RAW[i], b = LOOP1_RAW[(i + 1) % LOOP1_RAW.length];
+          drawDirectedEdge(ctx, sx(a[0]), sy(a[1]), sx(b[0]), sy(b[1]), '#ef4444', 2.6, 3.5);
+        }
+        for (let i = 0; i < LOOP2_RAW.length; i++) {
+          const a = LOOP2_RAW[i], b = LOOP2_RAW[(i + 1) % LOOP2_RAW.length];
+          drawDirectedEdge(ctx, sx(a[0]), sy(a[1]), sx(b[0]), sy(b[1]), '#a855f7', 2.6, 3.5);
+        }
+        // Pinch vertex annotation
+        ctx.beginPath();
+        ctx.arc(sx(2), sy(3), 8, 0, Math.PI * 2);
+        ctx.strokeStyle = '#facc15';
+        ctx.lineWidth = 2;
+        ctx.stroke();
+        ctx.font = 'bold 11px ui-sans-serif, system-ui, sans-serif';
+        ctx.fillStyle = '#ef4444';
+        ctx.textAlign = 'center';
+        ctx.fillText('环 1（左转向上闭合）', sx(2.5), sy(0.55));
+        ctx.fillStyle = '#a855f7';
+        ctx.fillText('环 2（左转向左下闭合）', sx(3.4), sy(4.55));
+      } else if (step === 3) {
+        // Step 1.4: Collinear merge — show merged long arrows + crossed-out redundant vertices!
+        for (let i = 0; i < LOOP1_MERGED.length; i++) {
+          const a = LOOP1_MERGED[i], b = LOOP1_MERGED[(i + 1) % LOOP1_MERGED.length];
+          drawDirectedEdge(ctx, sx(a[0]), sy(a[1]), sx(b[0]), sy(b[1]), '#ef4444', 3.0, 2);
+        }
+        for (let i = 0; i < LOOP2_MERGED.length; i++) {
+          const a = LOOP2_MERGED[i], b = LOOP2_MERGED[(i + 1) % LOOP2_MERGED.length];
+          drawDirectedEdge(ctx, sx(a[0]), sy(a[1]), sx(b[0]), sy(b[1]), '#a855f7', 3.0, 2);
+        }
+        // Retained corner vertices (solid yellow)
+        for (const [vx, vy] of [...LOOP1_MERGED, ...LOOP2_MERGED]) {
+          ctx.beginPath();
+          ctx.arc(sx(vx), sy(vy), 4.2, 0, Math.PI * 2);
+          ctx.fillStyle = '#facc15';
+          ctx.fill();
+          ctx.strokeStyle = '#0f172a';
+          ctx.lineWidth = 1.3;
+          ctx.stroke();
+        }
+        // Deleted collinear vertices (hollow gray circle with X)
+        for (const [vx, vy] of REDUNDANT_VERTS) {
+          ctx.beginPath();
+          ctx.arc(sx(vx), sy(vy), 5.2, 0, Math.PI * 2);
+          ctx.fillStyle = theme.bg;
+          ctx.fill();
+          ctx.strokeStyle = theme.muted;
+          ctx.lineWidth = 1.6;
+          ctx.stroke();
+          ctx.font = 'bold 10px ui-sans-serif, system-ui, sans-serif';
+          ctx.fillStyle = theme.muted;
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'middle';
+          ctx.fillText('×', sx(vx), sy(vy) + 0.5);
+        }
+        ctx.font = 'bold 11px ui-sans-serif, system-ui, sans-serif';
+        ctx.fillStyle = '#22c55e';
+        ctx.textAlign = 'center';
+        ctx.fillText('3 条短边合并为 1 条长边 (4,1)→(1,1)', sx(2.5), sy(0.45));
+      }
+    }
+
+    function renderUI() {
+      tabsEl.innerHTML = '';
+      SUBSTEPS.forEach((s, i) => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.textContent = s.tab;
+        b.className = i === step
+          ? 'px-2.5 py-1 rounded font-semibold cursor-pointer bg-[var(--primary)] text-[var(--primary-foreground)]'
+          : 'px-2.5 py-1 rounded cursor-pointer border border-[var(--card-border)] bg-[var(--card)] text-[var(--muted-foreground)] hover:text-[var(--foreground)]';
+        b.addEventListener('click', () => { step = i; renderAll(); });
+        tabsEl.appendChild(b);
+      });
+
+      const s = SUBSTEPS[step];
+      titleEl.textContent = s.title;
+      descEl.textContent = s.desc;
+      bulletsEl.innerHTML = s.bullets.map((x) => `<li>${x}</li>`).join('');
+      tipBoxEl.textContent = s.tip;
+      [mDrop.textContent, mEdges.textContent, mLoops.textContent] = s.metrics;
+
+      btnPrev.disabled = step === 0;
+      btnNext.disabled = step === SUBSTEPS.length - 1;
+    }
+
+    function renderAll() {
+      renderUI();
+      renderCanvas();
+    }
+
+    cv.addEventListener('click', (e) => {
+      if (step !== 0) return;
+      const rect = cv.getBoundingClientRect();
+      const tf = getTf(rect.width, rect.height);
+      const gx = Math.floor((e.clientX - rect.left - tf.ox) / tf.cell);
+      const gy = Math.floor((e.clientY - rect.top - tf.oy) / tf.cell);
+      if (isBlocked(gx, gy)) {
+        selectedCell = [gx, gy];
+        renderCanvas();
+      }
+    });
+
+    btnPrev.addEventListener('click', () => { if (step > 0) { step--; renderAll(); } });
+    btnNext.addEventListener('click', () => { if (step < SUBSTEPS.length - 1) { step++; renderAll(); } });
+    window.addEventListener('resize', renderCanvas);
+    window.addEventListener('themechange', renderCanvas);
+    renderAll();
+  
+    document.getElementById("themeToggle")?.addEventListener("click", () => {
+      document.documentElement.classList.toggle("light");
+      window.dispatchEvent(new Event("themechange"));
+    });
+  </script>
+</body>
+</html>

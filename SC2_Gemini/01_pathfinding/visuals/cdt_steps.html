@@ -1,0 +1,1033 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>04. CDT 完整 7 步构建演示（含 Lawson 外接圆翻边与 Sloan 约束恢复）</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="page-header">
+      <h1>04. CDT 完整 7 步构建演示（含 Lawson 外接圆翻边与 Sloan 约束恢复）</h1>
+      <div class="nav-actions">
+        <a class="nav-btn" href="index.html">← 全部交互图解</a>
+        <button id="themeToggle" type="button" class="nav-btn">切换明/暗主题</button>
+      </div>
+    </header>
+    <main class="lab-card">
+
+  <div class="py-1.5 space-y-2.5 select-none">
+    <!-- Top Step Navigation Bar -->
+    <div class="flex flex-wrap items-center justify-between gap-2 pb-2 border-b border-[var(--card-border)] text-xs">
+      <div id="stepPills" class="flex items-center gap-1 flex-wrap"></div>
+      <div class="flex items-center gap-1.5">
+        <button id="btnPrev" type="button"
+          class="px-2 py-1 rounded border border-[var(--card-border)] bg-[var(--card)] text-[var(--foreground)] hover:opacity-90 disabled:opacity-40 cursor-pointer">
+          ← 上一步
+        </button>
+        <button id="btnNext" type="button"
+          class="px-2 py-1 rounded border border-[var(--card-border)] bg-[var(--primary)] text-[var(--primary-foreground)] hover:opacity-90 disabled:opacity-40 cursor-pointer font-medium">
+          下一步 →
+        </button>
+      </div>
+    </div>
+
+    <!-- Main 2-Column Interactive Area -->
+    <div class="grid grid-cols-12 gap-3 items-start">
+      <!-- Left: Live Geometry Canvas -->
+      <div class="col-span-7">
+        <canvas id="cv" class="w-full h-[310px] rounded-lg border border-[var(--card-border)] block"></canvas>
+      </div>
+
+      <!-- Right: Concrete Step Explanation & Micro-Controls -->
+      <div class="col-span-5 flex flex-col justify-between h-[310px] text-xs">
+        <div class="space-y-2">
+          <div class="flex items-center justify-between gap-2">
+            <h3 id="stepTitle" class="text-sm font-semibold text-[var(--foreground)]"></h3>
+            <span id="sc2Fn" class="font-mono text-[11px] px-1.5 py-0.5 rounded bg-[var(--card)] border border-[var(--card-border)] text-[var(--muted-foreground)]"></span>
+          </div>
+
+          <p id="stepSummary" class="text-[var(--muted-foreground)] leading-relaxed"></p>
+
+          <ul id="stepBullets" class="space-y-1.5 text-[var(--foreground)] leading-snug list-disc pl-4"></ul>
+
+          <!-- Step-specific Interactive Sub-Control -->
+          <div id="subControl" class="pt-1.5"></div>
+        </div>
+
+        <!-- Bottom Live Metrics -->
+        <div class="pt-2 border-t border-[var(--card-border)] grid grid-cols-3 gap-1.5 text-center font-mono">
+          <div class="py-1 rounded bg-[var(--card)] border border-[var(--card-border)]">
+            <div class="text-[11px] text-[var(--muted-foreground)]">顶点数</div>
+            <div id="mVerts" class="font-semibold text-[var(--foreground)] tabular-nums">—</div>
+          </div>
+          <div class="py-1 rounded bg-[var(--card)] border border-[var(--card-border)]">
+            <div class="text-[11px] text-[var(--muted-foreground)]">三角形</div>
+            <div id="mTris" class="font-semibold text-[var(--foreground)] tabular-nums">—</div>
+          </div>
+          <div class="py-1 rounded bg-[var(--card)] border border-[var(--card-border)]">
+            <div class="text-[11px] text-[var(--muted-foreground)]">约束边</div>
+            <div id="mCons" class="font-semibold text-[var(--foreground)] tabular-nums">—</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+    </main>
+  </div>
+<script>
+    // =========================================================================
+    // 1. Exact Integer CDT Engine + Full Snapshot Recorder on the 10x10 Map
+    // =========================================================================
+    const N = 10;
+    const SCALE = 100;
+
+    const orient = (ax, ay, bx, by, cx, cy) => (bx - ax) * (cy - ay) - (by - ay) * (cx - ax);
+
+    function inCircle(ax, ay, bx, by, cx, cy, dx, dy) {
+      const adx = ax - dx, ady = ay - dy;
+      const bdx = bx - dx, bdy = by - dy;
+      const cdx = cx - dx, cdy = cy - dy;
+      const ad2 = adx * adx + ady * ady;
+      const bd2 = bdx * bdx + bdy * bdy;
+      const cd2 = cdx * cdx + cdy * cdy;
+      return (
+        adx * (bdy * cd2 - cdy * bd2) -
+        ady * (bdx * cd2 - cdx * bd2) +
+        ad2 * (bdx * cdy - bdy * cdx) > 0
+      );
+    }
+
+    function segsCrossStrict(ax, ay, bx, by, cx, cy, dx, dy) {
+      const o1 = orient(ax, ay, bx, by, cx, cy);
+      const o2 = orient(ax, ay, bx, by, dx, dy);
+      const o3 = orient(cx, cy, dx, dy, ax, ay);
+      const o4 = orient(cx, cy, dx, dy, bx, by);
+      return ((o1 > 0 && o2 < 0) || (o1 < 0 && o2 > 0)) &&
+             ((o3 > 0 && o4 < 0) || (o3 < 0 && o4 > 0));
+    }
+
+    function circumcircle(a, b, c) {
+      const ax = a.fx, ay = a.fy, bx = b.fx, by = b.fy, cx = c.fx, cy = c.fy;
+      const d = 2 * (ax * (by - cy) + bx * (cy - ay) + cx * (ay - by));
+      if (Math.abs(d) < 1e-9) return null;
+      const ux = ((ax * ax + ay * ay) * (by - cy) + (bx * bx + by * by) * (cy - ay) + (cx * cx + cy * cy) * (ay - by)) / d;
+      const uy = ((ax * ax + ay * ay) * (cx - bx) + (bx * bx + by * by) * (ax - cx) + (cx * cx + cy * cy) * (bx - ax)) / d;
+      return { ux, uy, r: Math.hypot(ux - ax, uy - ay) };
+    }
+
+    function pointInPoly(px, py, pts) {
+      let inside = false;
+      for (let i = 0, j = pts.length - 1; i < pts.length; j = i++) {
+        const [xi, yi] = pts[i], [xj, yj] = pts[j];
+        if ((yi > py) !== (yj > py) && px < ((xj - xi) * (py - yi)) / (yj - yi) + xi) {
+          inside = !inside;
+        }
+      }
+      return inside;
+    }
+
+    const cCham = 0.35;
+    const OBSTACLE_POLYS = [
+      { name: '左悬崖', tag: 'cliff', pts: [[0, 4], [1, 4], [1, 5], [0, 5]] },
+      { name: 'L型主悬崖', tag: 'cliff', pts: [[3, 4], [5, 4], [5, 0], [6, 0], [6, 5], [3, 5]] },
+      {
+        name: '2×2切角建筑',
+        tag: 'building',
+        pts: [
+          [4 + cCham, 6], [6 - cCham, 6], [6, 6 + cCham], [6, 8 - cCham],
+          [6 - cCham, 8], [4 + cCham, 8], [4, 8 - cCham], [4, 6 + cCham],
+        ],
+      },
+    ];
+
+    function cloneState(verts, tris) {
+      return {
+        verts: verts.map((v) => ({ ...v })),
+        tris: tris.map((t) => ({ v: [...t.v], n: [...t.n], c: [...t.c], tag: t.tag || 'none', region: t.region || 0 })),
+      };
+    }
+
+    function buildTrace() {
+      const verts = [];
+      const vmap = new Map();
+      const addVert = (fx, fy) => {
+        const x = Math.round(fx * SCALE), y = Math.round(fy * SCALE);
+        const k = `${x},${y}`;
+        if (vmap.has(k)) return vmap.get(k);
+        const id = verts.length;
+        verts.push({ x, y, fx: x / SCALE, fy: y / SCALE });
+        vmap.set(k, id);
+        return id;
+      };
+
+      const v0 = addVert(0, 0), v1 = addVert(N, 0), v2 = addVert(N, N), v3 = addVert(0, N);
+      const tris = [
+        { v: [v0, v1, v2], n: [-1, -1, 1], c: [true, true, false], tag: 'none', region: 0 },
+        { v: [v0, v2, v3], n: [0, -1, -1], c: [false, true, true], tag: 'none', region: 0 },
+      ];
+
+      const snapInitBox = cloneState(verts, tris);
+
+      const findEdge = (ti, a, b) => {
+        const t = tris[ti];
+        for (let e = 0; e < 3; e++) if (t.v[e] === a && t.v[(e + 1) % 3] === b) return e;
+        return -1;
+      };
+      const setNeighbor = (ti, a, b, nb) => {
+        if (ti < 0) return;
+        const e = findEdge(ti, a, b);
+        if (e >= 0) tris[ti].n[e] = nb;
+      };
+      const flipEdge = (ti, e) => {
+        const t1 = tris[ti], ni = t1.n[e];
+        if (ni < 0) return false;
+        const t2 = tris[ni], a = t1.v[e], b = t1.v[(e + 1) % 3], c = t1.v[(e + 2) % 3];
+        const e2 = findEdge(ni, b, a);
+        if (e2 < 0) return false;
+        const d = t2.v[(e2 + 2) % 3];
+        if (
+          orient(verts[c].x, verts[c].y, verts[a].x, verts[a].y, verts[d].x, verts[d].y) <= 0 ||
+          orient(verts[c].x, verts[c].y, verts[d].x, verts[d].y, verts[b].x, verts[b].y) <= 0
+        ) return false;
+        const n_bc = t1.n[(e + 1) % 3], c_bc = t1.c[(e + 1) % 3];
+        const n_ca = t1.n[(e + 2) % 3], c_ca = t1.c[(e + 2) % 3];
+        const n_ad = t2.n[(e2 + 1) % 3], c_ad = t2.c[(e2 + 1) % 3];
+        const n_db = t2.n[(e2 + 2) % 3], c_db = t2.c[(e2 + 2) % 3];
+        t1.v = [c, a, d]; t1.n = [n_ca, n_ad, ni]; t1.c = [c_ca, c_ad, false];
+        t2.v = [c, d, b]; t2.n = [ti, n_db, n_bc]; t2.c = [false, c_db, c_bc];
+        setNeighbor(n_ca, a, c, ti);
+        setNeighbor(n_ad, d, a, ti);
+        setNeighbor(n_db, b, d, ni);
+        setNeighbor(n_bc, c, b, ni);
+        return true;
+      };
+
+      let lawsonShowcase = null; // Capture the cleanest circumcircle violation (the (3,5)-(6,5) flip!)
+      const insertSteps = [];
+
+      const legalize = (stack) => {
+        while (stack.length > 0) {
+          const [ti, e] = stack.pop();
+          const t1 = tris[ti];
+          if (t1.c[e]) continue;
+          const ni = t1.n[e];
+          if (ni < 0) continue;
+          const a = t1.v[e], b = t1.v[(e + 1) % 3], c = t1.v[(e + 2) % 3];
+          const e2 = findEdge(ni, b, a);
+          if (e2 < 0) continue;
+          const d = tris[ni].v[(e2 + 2) % 3];
+          if (inCircle(verts[a].x, verts[a].y, verts[b].x, verts[b].y, verts[c].x, verts[c].y, verts[d].x, verts[d].y)) {
+            const va = verts[a], vb = verts[b], vc = verts[c], vd = verts[d];
+            const isHeroFlip =
+              ((va.fx === 3 && va.fy === 5 && vb.fx === 6 && vb.fy === 5) ||
+               (va.fx === 6 && va.fy === 5 && vb.fx === 3 && vb.fy === 5));
+            let beforeSnap = null;
+            if (isHeroFlip && !lawsonShowcase) {
+              beforeSnap = cloneState(verts, tris);
+            }
+            if (flipEdge(ti, e)) {
+              if (beforeSnap) {
+                lawsonShowcase = {
+                  before: beforeSnap,
+                  after: cloneState(verts, tris),
+                  triBefore: [a, b, c],
+                  quad: [a, d, b, c],
+                  oldEdge: [a, b],
+                  newEdge: [c, d],
+                  badVert: d,
+                  cc: circumcircle(va, vb, vc),
+                };
+              }
+              stack.push([ti, 0], [ti, 1], [ni, 1], [ni, 2]);
+            }
+          }
+        }
+      };
+
+      // Insert obstacle vertices one by one and record each split
+      const polyIds = OBSTACLE_POLYS.map((p) => p.pts.map(([x, y]) => addVert(x, y)));
+      const allInsertVids = [];
+      const seenInsert = new Set([v0, v1, v2, v3]);
+      for (const ids of polyIds) {
+        for (const vid of ids) {
+          if (!seenInsert.has(vid)) {
+            seenInsert.add(vid);
+            allInsertVids.push(vid);
+          }
+        }
+      }
+
+      for (const vid of allInsertVids) {
+        const vp = verts[vid];
+        let splitMode = 'inside';
+        let newEdges = [];
+        for (let ti = 0; ti < tris.length; ti++) {
+          const t = tris[ti], [i0, i1, i2] = t.v;
+          if (i0 === vid || i1 === vid || i2 === vid) break;
+          const o0 = orient(verts[i0].x, verts[i0].y, verts[i1].x, verts[i1].y, vp.x, vp.y);
+          const o1 = orient(verts[i1].x, verts[i1].y, verts[i2].x, verts[i2].y, vp.x, vp.y);
+          const o2 = orient(verts[i2].x, verts[i2].y, verts[i0].x, verts[i0].y, vp.x, vp.y);
+          if (o0 < 0 || o1 < 0 || o2 < 0) continue;
+
+          const onE = o0 === 0 ? 0 : (o1 === 0 ? 1 : (o2 === 0 ? 2 : -1));
+          if (onE >= 0) {
+            splitMode = 'edge';
+            const a = t.v[onE], b = t.v[(onE + 1) % 3], c = t.v[(onE + 2) % 3];
+            const nb = t.n[onE], cE = t.c[onE];
+            const n_bc = t.n[(onE + 1) % 3], c_bc = t.c[(onE + 1) % 3];
+            const n_ca = t.n[(onE + 2) % 3], c_ca = t.c[(onE + 2) % 3];
+            const tiN = tris.length;
+            if (nb < 0) {
+              t.v = [a, vid, c]; t.n = [-1, tiN, n_ca]; t.c = [cE, false, c_ca];
+              tris.push({ v: [vid, b, c], n: [-1, n_bc, ti], c: [cE, c_bc, false], tag: 'none', region: 0 });
+              setNeighbor(n_bc, c, b, tiN);
+              newEdges = [[vid, a], [vid, b], [vid, c]];
+              const snapRaw = cloneState(verts.slice(0, vid + 1), tris);
+              legalize([[ti, 2], [tiN, 1]]);
+              insertSteps.push({ vid, splitMode, newEdges, raw: snapRaw, legal: cloneState(verts.slice(0, vid + 1), tris) });
+            } else {
+              const t2 = tris[nb], e2 = findEdge(nb, b, a), d = t2.v[(e2 + 2) % 3];
+              const n_ad = t2.n[(e2 + 1) % 3], c_ad = t2.c[(e2 + 1) % 3];
+              const n_db = t2.n[(e2 + 2) % 3], c_db = t2.c[(e2 + 2) % 3];
+              const nbN = tiN + 1;
+              t.v = [a, vid, c]; t.n = [nb, tiN, n_ca]; t.c = [cE, false, c_ca];
+              tris.push({ v: [vid, b, c], n: [nbN, n_bc, ti], c: [cE, c_bc, false], tag: 'none', region: 0 });
+              t2.v = [vid, a, d]; t2.n = [ti, n_ad, nbN]; t2.c = [cE, c_ad, false];
+              tris.push({ v: [b, vid, d], n: [tiN, nb, n_db], c: [cE, false, c_db], tag: 'none', region: 0 });
+              setNeighbor(n_bc, c, b, tiN); setNeighbor(n_db, b, d, nbN);
+              newEdges = [[vid, a], [vid, b], [vid, c], [vid, d]];
+              const snapRaw = cloneState(verts.slice(0, vid + 1), tris);
+              legalize([[ti, 2], [tiN, 1], [nb, 1], [nbN, 2]]);
+              insertSteps.push({ vid, splitMode, newEdges, raw: snapRaw, legal: cloneState(verts.slice(0, vid + 1), tris) });
+            }
+          } else {
+            splitMode = 'inside';
+            const [n0, n1, n2] = t.n, [c0, c1, c2] = t.c;
+            const tB = tris.length, tC = tris.length + 1;
+            t.v = [i0, i1, vid]; t.n = [n0, tB, tC]; t.c = [c0, false, false];
+            tris.push({ v: [i1, i2, vid], n: [n1, tC, ti], c: [c1, false, false], tag: 'none', region: 0 });
+            tris.push({ v: [i2, i0, vid], n: [n2, ti, tB], c: [c2, false, false], tag: 'none', region: 0 });
+            setNeighbor(n1, i2, i1, tB); setNeighbor(n2, i0, i2, tC);
+            newEdges = [[vid, i0], [vid, i1], [vid, i2]];
+            const snapRaw = cloneState(verts.slice(0, vid + 1), tris);
+            legalize([[ti, 0], [tB, 0], [tC, 0]]);
+            insertSteps.push({ vid, splitMode, newEdges, raw: snapRaw, legal: cloneState(verts.slice(0, vid + 1), tris) });
+          }
+          break;
+        }
+      }
+
+      // Step 5: Sloan Constraint Recovery
+      const snapBeforeSloan = cloneState(verts, tris);
+      let sloanShowcase = null;
+
+      const markConstrained = (u, v) => {
+        for (let ti = 0; ti < tris.length; ti++) {
+          const e = findEdge(ti, u, v);
+          if (e >= 0) {
+            tris[ti].c[e] = true;
+            const nb = tris[ti].n[e];
+            if (nb >= 0) {
+              const e2 = findEdge(nb, v, u);
+              if (e2 >= 0) tris[nb].c[e2] = true;
+            }
+            return true;
+          }
+        }
+        return false;
+      };
+
+      for (const ids of polyIds) {
+        for (let i = 0; i < ids.length; i++) {
+          const u = ids[i], v = ids[(i + 1) % ids.length];
+          if (markConstrained(u, v)) continue;
+          const vu = verts[u], vv = verts[v];
+          const crossingEdges = [];
+          for (let ti = 0; ti < tris.length; ti++) {
+            for (let e = 0; e < 3; e++) {
+              const a = tris[ti].v[e], b = tris[ti].v[(e + 1) % 3];
+              if (a >= b || a === u || a === v || b === u || b === v) continue;
+              if (segsCrossStrict(vu.x, vu.y, vv.x, vv.y, verts[a].x, verts[a].y, verts[b].x, verts[b].y)) {
+                crossingEdges.push([a, b]);
+              }
+            }
+          }
+          for (let iter = 0; iter < 50; iter++) {
+            if (markConstrained(u, v)) break;
+            let flipped = false;
+            for (let ti = 0; ti < tris.length; ti++) {
+              for (let e = 0; e < 3; e++) {
+                if (tris[ti].c[e]) continue;
+                const a = tris[ti].v[e], b = tris[ti].v[(e + 1) % 3];
+                if (a === u || a === v || b === u || b === v) continue;
+                if (segsCrossStrict(vu.x, vu.y, vv.x, vv.y, verts[a].x, verts[a].y, verts[b].x, verts[b].y)) {
+                  if (flipEdge(ti, e)) { flipped = true; break; }
+                }
+              }
+              if (flipped) break;
+            }
+            if (!flipped) break;
+          }
+          markConstrained(u, v);
+          if (!sloanShowcase) {
+            sloanShowcase = {
+              before: snapBeforeSloan,
+              targetEdge: [u, v],
+              crossingEdges,
+            };
+          }
+        }
+      }
+      // Lock remaining existing constraints cleanly
+      const snapAfterSloan = cloneState(verts, tris);
+      if (sloanShowcase) sloanShowcase.after = snapAfterSloan;
+
+      // Step 6: Tag triangles by centroid (surfaceTag)
+      for (const t of tris) {
+        const cx = (verts[t.v[0]].fx + verts[t.v[1]].fx + verts[t.v[2]].fx) / 3;
+        const cy = (verts[t.v[0]].fy + verts[t.v[1]].fy + verts[t.v[2]].fy) / 3;
+        t.tag = 'walk';
+        for (const p of OBSTACLE_POLYS) {
+          if (pointInPoly(cx, cy, p.pts)) { t.tag = p.tag; break; }
+        }
+      }
+      const snapTagged = cloneState(verts, tris);
+
+      // Step 7: Connected-region BFS flood-fill (triToRegion)
+      const bfsEdges = [];
+      let nextRegion = 1;
+      // Pick a starting walkable triangle near low ground (8, 8)
+      const startWalk = tris.findIndex((t) => {
+        if (t.tag !== 'walk') return false;
+        const cx = (verts[t.v[0]].fx + verts[t.v[1]].fx + verts[t.v[2]].fx) / 3;
+        const cy = (verts[t.v[0]].fy + verts[t.v[1]].fy + verts[t.v[2]].fy) / 3;
+        return cx > 7 && cy > 7;
+      });
+      const order = [];
+      if (startWalk >= 0) order.push(startWalk);
+      for (let i = 0; i < tris.length; i++) if (i !== startWalk) order.push(i);
+
+      for (const seed of order) {
+        if (tris[seed].tag !== 'walk' || tris[seed].region > 0) continue;
+        const reg = nextRegion++;
+        tris[seed].region = reg;
+        const q = [seed];
+        let head = 0;
+        while (head < q.length) {
+          const cur = q[head++];
+          for (let e = 0; e < 3; e++) {
+            const nb = tris[cur].n[e];
+            if (nb >= 0 && !tris[cur].c[e] && tris[nb].tag === 'walk' && tris[nb].region === 0) {
+              tris[nb].region = reg;
+              bfsEdges.push([cur, nb]);
+              q.push(nb);
+            }
+          }
+        }
+      }
+      const snapRegions = cloneState(verts, tris);
+
+      return {
+        allVerts: verts,
+        snapInitBox,
+        insertSteps,
+        lawsonShowcase,
+        sloanShowcase,
+        snapTagged,
+        snapRegions,
+        bfsEdges,
+      };
+    }
+
+    const TRACE = buildTrace();
+
+    // =========================================================================
+    // 2. Step Definitions & Interactive Sub-States
+    // =========================================================================
+    let curStep = 0; // 0..6
+    let insertIdx = 1; // Default on vertex #2 = (1,4) which is a crisp 1-to-3 interior split!
+    let lawsonAfter = false;
+    let sloanAfter = false;
+
+    const STEPS = [
+      {
+        pill: '1 轮廓',
+        title: 'Step 1：Grid 轮廓提取',
+        fn: '轮廓提取',
+        summary: '从 10×10 离散 Grid 中抽取阻挡边界，合并共线格边，建筑直接取切角八边形。',
+        bullets: [
+          '100 个格子中只追踪“可走/不可走”交界边，共线边直接合并（如右侧 4 格合并成 1 条长边 (5,0)→(5,4)）。',
+          '建筑不走格子锯齿，直接用切角八边形 SFootprintShape（8 顶点）。',
+          '输出：18 个障碍顶点 + 18 条必须保留的约束边。',
+        ],
+      },
+      {
+        pill: '2 外框',
+        title: 'Step 2：量化 + 初始外框',
+        fn: 'CNavMesh 初始化',
+        summary: '所有坐标量化到整数子格，用地图四角先铺出 2 个逆时针（CCW）初始大三角形。',
+        bullets: [
+          '地图四角 (0,0)-(10,0)-(10,10)-(0,10) 沿对角线拆成 T0 和 T1。',
+          '每个三角形只占 16 字节：存 3 个顶点索引、3 个邻接三角形 ID、3 个约束边位 (约束标志位)。',
+          '地图 4 条外边框直接锁为约束边（实线）。',
+        ],
+      },
+      {
+        pill: '3 插点',
+        title: 'Step 3：逐点插入劈分',
+        fn: '增量插点',
+        summary: '逐个插入轮廓顶点：用 orient2D 叉积定位所在三角形，再把三角形切碎。',
+        bullets: [
+          '若点落在三角形内部 → 1 拆为 3（连向三个角点）。',
+          '若点恰好落在某条边上 → 共享该边的两三角 2 拆为 4（若原边是约束边，两段继承约束标志）。',
+          '点下面按钮可逐一查看全部 18 个顶点的实时劈分。',
+        ],
+      },
+      {
+        pill: '4 外接圆翻边',
+        title: 'Step 4：空外接圆翻边 (Lawson)',
+        fn: 'Lawson Flipping',
+        summary: '检查非约束共享边：若对面顶点落入三角形外接圆内，立刻翻转对角线消除细长三角！',
+        bullets: [
+          '实测现场：蓝三角 Δ((3,5),(6,5),(4.35,6)) 的虚线外接圆（r=1.62）把红点 (5,4) 包在圆内（仅 0.39R）！',
+          '整数行列式 inCircle > 0 触发翻转：拆掉橙虚边 (3,5)-(6,5)，改连青边 (5,4)-(4.35,6)。',
+          '注意副作用：纯 DT 竟然把悬崖底墙 (3,5)-(6,5) 给翻没了！（下一步立刻修复）',
+        ],
+      },
+      {
+        pill: '5 约束恢复',
+        title: 'Step 5：强行恢复约束边 (Sloan)',
+        fn: '约束边恢复',
+        summary: '这就是 CDT 里“C（约束）”的真正含义：翻掉所有横穿墙壁的斜边，锁死 约束标志位！',
+        bullets: [
+          '检测发现悬崖墙 (3,5)-(6,5)（红虚线）被刚才的斜边 (5,4)-(4.35,6)（橙线）横穿切断。',
+          '验证两侧拼成的四边形严格凸 → 翻转对角线，墙边 (3,5)-(6,5) 精确归位！',
+          '将其半边 约束标志位 (isConstrained) 置 1，永久锁定为不可翻转、不可穿越的硬墙。',
+        ],
+      },
+      {
+        pill: '6 涂色',
+        title: 'Step 6：内部涂色与悬崖标注',
+        fn: '内部涂色',
+        summary: '此时约束边已将整张网严密切开，按重心内外判定给每个三角形写 surfaceTag。',
+        bullets: [
+          '悬崖多边形内部三角形标 surfaceTag = 0（红色不可走）；建筑内部标 2（紫色阻挡）。',
+          '自由空间三角形标 surfaceTag = 1（绿色可走），斜坡处无约束边自然打通。',
+          '静态网同时把 257×257 悬崖表的 4-bit 悬崖等级写入每个顶点的 bits 24..27。',
+        ],
+      },
+      {
+        pill: '7 连通域',
+        title: 'Step 7：连通域泛洪 + Hint 桶',
+        fn: '连通域泛洪',
+        summary: '沿非约束边对可走三角形跑 BFS，生成 triToRegion[65536] 与空间热身缓存。',
+        bullets: [
+          '青色箭头为真实 BFS 扩散路径：低地穿过斜坡直达高地，全部标为连通域 R1！',
+          '以后寻路只需比对 region[起点] == region[终点]，不同直接 O(1) 秒判不可达。',
+          '虚线网格为空间 Hint 桶（SC2 为 16×16），记录每桶上次命中的三角形以加速点定位。',
+        ],
+      },
+    ];
+
+    // =========================================================================
+    // 3. Canvas Rendering
+    // =========================================================================
+    const cv = document.getElementById('cv');
+    const stepPillsEl = document.getElementById('stepPills');
+    const stepTitleEl = document.getElementById('stepTitle');
+    const sc2FnEl = document.getElementById('sc2Fn');
+    const stepSummaryEl = document.getElementById('stepSummary');
+    const stepBulletsEl = document.getElementById('stepBullets');
+    const subControlEl = document.getElementById('subControl');
+    const btnPrev = document.getElementById('btnPrev');
+    const btnNext = document.getElementById('btnNext');
+    const mVerts = document.getElementById('mVerts');
+    const mTris = document.getElementById('mTris');
+    const mCons = document.getElementById('mCons');
+
+    function getTheme() {
+      const isLight = document.documentElement.classList.contains('light');
+      return {
+        isLight,
+        bg: isLight ? '#f8fafc' : '#0f172a',
+        grid: isLight ? 'rgba(15,23,42,0.12)' : 'rgba(226,232,240,0.10)',
+        triEdge: isLight ? 'rgba(15,118,110,0.52)' : 'rgba(56,189,248,0.45)',
+        triFill: isLight ? 'rgba(148,163,184,0.08)' : 'rgba(148,163,184,0.08)',
+        walkFill: isLight ? 'rgba(34,197,94,0.20)' : 'rgba(34,197,94,0.22)',
+        cliffFill: isLight ? 'rgba(239,68,68,0.26)' : 'rgba(239,68,68,0.34)',
+        bldgFill: isLight ? 'rgba(168,85,247,0.28)' : 'rgba(168,85,247,0.35)',
+        text: isLight ? '#0f172a' : '#e2e8f0',
+        muted: isLight ? '#64748b' : '#94a3b8',
+      };
+    }
+
+    function countConstrainedEdges(state) {
+      const seen = new Set();
+      for (const t of state.tris) {
+        for (let e = 0; e < 3; e++) {
+          if (!t.c[e]) continue;
+          const a = t.v[e], b = t.v[(e + 1) % 3];
+          seen.add(a < b ? `${a}_${b}` : `${b}_${a}`);
+        }
+      }
+      return seen.size;
+    }
+
+    function drawMesh(ctx, tf, state, theme, opts = {}) {
+      const sx = (fx) => tf.ox + fx * tf.cell;
+      const sy = (fy) => tf.oy + fy * tf.cell;
+
+      for (let ti = 0; ti < state.tris.length; ti++) {
+        const t = state.tris[ti];
+        const a = state.verts[t.v[0]], b = state.verts[t.v[1]], c = state.verts[t.v[2]];
+        ctx.beginPath();
+        ctx.moveTo(sx(a.fx), sy(a.fy));
+        ctx.lineTo(sx(b.fx), sy(b.fy));
+        ctx.lineTo(sx(c.fx), sy(c.fy));
+        ctx.closePath();
+
+        if (opts.colored) {
+          if (t.tag === 'cliff') ctx.fillStyle = theme.cliffFill;
+          else if (t.tag === 'building') ctx.fillStyle = theme.bldgFill;
+          else ctx.fillStyle = theme.walkFill;
+        } else {
+          ctx.fillStyle = theme.triFill;
+        }
+        ctx.fill();
+        ctx.strokeStyle = theme.triEdge;
+        ctx.lineWidth = 1.0;
+        ctx.stroke();
+      }
+
+      // Constrained edges
+      for (let ti = 0; ti < state.tris.length; ti++) {
+        const t = state.tris[ti];
+        for (let e = 0; e < 3; e++) {
+          if (!t.c[e]) continue;
+          const a = state.verts[t.v[e]], b = state.verts[t.v[(e + 1) % 3]];
+          const isOuter = (a.x === 0 && b.x === 0) || (a.x === N * SCALE && b.x === N * SCALE) ||
+                          (a.y === 0 && b.y === 0) || (a.y === N * SCALE && b.y === N * SCALE);
+          const isBldg = t.tag === 'building' || (t.n[e] >= 0 && state.tris[t.n[e]].tag === 'building');
+          ctx.beginPath();
+          ctx.moveTo(sx(a.fx), sy(a.fy));
+          ctx.lineTo(sx(b.fx), sy(b.fy));
+          ctx.strokeStyle = isOuter ? theme.muted : (isBldg ? '#a855f7' : '#ef4444');
+          ctx.lineWidth = isOuter ? 1.4 : 2.4;
+          ctx.stroke();
+        }
+      }
+
+      // Vertex dots
+      for (const v of state.verts) {
+        ctx.beginPath();
+        ctx.arc(sx(v.fx), sy(v.fy), 2.3, 0, Math.PI * 2);
+        ctx.fillStyle = theme.text;
+        ctx.fill();
+      }
+    }
+
+    function drawArrow(ctx, x1, y1, x2, y2, color) {
+      const dx = x2 - x1, dy = y2 - y1;
+      const len = Math.hypot(dx, dy);
+      if (len < 4) return;
+      const ux = dx / len, uy = dy / len;
+      const mx = x1 + dx * 0.62, my = y1 + dy * 0.62;
+      ctx.beginPath();
+      ctx.moveTo(x1, y1);
+      ctx.lineTo(x2, y2);
+      ctx.strokeStyle = color;
+      ctx.lineWidth = 1.3;
+      ctx.stroke();
+      ctx.beginPath();
+      ctx.moveTo(mx, my);
+      ctx.lineTo(mx - ux * 5 - uy * 3, my - uy * 5 + ux * 3);
+      ctx.lineTo(mx - ux * 5 + uy * 3, my - uy * 5 - ux * 3);
+      ctx.closePath();
+      ctx.fillStyle = color;
+      ctx.fill();
+    }
+
+    function renderCanvas() {
+      const theme = getTheme();
+      const dpr = window.devicePixelRatio || 1;
+      const rect = cv.getBoundingClientRect();
+      const w = Math.max(200, Math.round(rect.width));
+      const h = Math.max(200, Math.round(rect.height));
+      if (cv.width !== w * dpr || cv.height !== h * dpr) {
+        cv.width = w * dpr;
+        cv.height = h * dpr;
+      }
+      const ctx = cv.getContext('2d');
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+      ctx.fillStyle = theme.bg;
+      ctx.fillRect(0, 0, w, h);
+
+      const pad = 20;
+      const size = Math.min(w - pad * 2, h - pad * 2);
+      const tf = { ox: (w - size) / 2, oy: (h - size) / 2, size, cell: size / N };
+      const sx = (fx) => tf.ox + fx * tf.cell;
+      const sy = (fy) => tf.oy + fy * tf.cell;
+
+      // Subtle background 10x10 reference grid
+      ctx.strokeStyle = theme.grid;
+      ctx.lineWidth = 0.7;
+      for (let i = 0; i <= N; i++) {
+        ctx.beginPath(); ctx.moveTo(sx(i), sy(0)); ctx.lineTo(sx(i), sy(N)); ctx.stroke();
+        ctx.beginPath(); ctx.moveTo(sx(0), sy(i)); ctx.lineTo(sx(N), sy(i)); ctx.stroke();
+      }
+      // Axis ticks
+      ctx.font = '10px ui-monospace, monospace';
+      ctx.fillStyle = theme.muted;
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      for (let i = 0; i <= N; i += 2) {
+        ctx.fillText(String(i), sx(i), sy(0) - 9);
+        ctx.fillText(String(i), sx(0) - 10, sy(i));
+      }
+
+      let metricState = null;
+
+      if (curStep === 0) {
+        // Step 1: Grid -> Extracted Contours
+        // Draw ramp cells subtly
+        ctx.fillStyle = 'rgba(245,158,11,0.28)';
+        ctx.fillRect(sx(1), sy(4), tf.cell * 2, tf.cell);
+        ctx.fillStyle = theme.text;
+        ctx.font = '11px ui-sans-serif, system-ui, sans-serif';
+        ctx.fillText('斜坡(不封边)', sx(2), sy(4.5));
+
+        // Draw raw blocked grid tiles
+        const cliffCells = [[0,4],[3,4],[4,4],[5,4],[5,3],[5,2],[5,1],[5,0]];
+        ctx.fillStyle = theme.cliffFill;
+        for (const [gx, gy] of cliffCells) ctx.fillRect(sx(gx), sy(gy), tf.cell, tf.cell);
+        ctx.fillStyle = theme.bldgFill;
+        ctx.fillRect(sx(4), sy(6), tf.cell * 2, tf.cell * 2);
+
+        // Draw extracted merged contours
+        for (const p of OBSTACLE_POLYS) {
+          ctx.beginPath();
+          p.pts.forEach(([x, y], i) => (i === 0 ? ctx.moveTo(sx(x), sy(y)) : ctx.lineTo(sx(x), sy(y))));
+          ctx.closePath();
+          ctx.strokeStyle = p.tag === 'building' ? '#a855f7' : '#ef4444';
+          ctx.lineWidth = 2.6;
+          ctx.stroke();
+          for (const [x, y] of p.pts) {
+            ctx.beginPath();
+            ctx.arc(sx(x), sy(y), 3.3, 0, Math.PI * 2);
+            ctx.fillStyle = '#fde047';
+            ctx.fill();
+            ctx.strokeStyle = '#0f172a';
+            ctx.lineWidth = 1;
+            ctx.stroke();
+          }
+        }
+        // Highlight merged long edge (5,0)->(5,4)
+        ctx.font = '11px ui-sans-serif, system-ui, sans-serif';
+        ctx.fillStyle = '#ef4444';
+        ctx.textAlign = 'left';
+        ctx.fillText('← 4格合并成1条长边', sx(6.15), sy(2.0));
+        ctx.fillStyle = '#a855f7';
+        ctx.fillText('切角八边形 →', sx(1.3), sy(7.0));
+
+        mVerts.textContent = '18+4';
+        mTris.textContent = '0';
+        mCons.textContent = '18+4';
+        return;
+      }
+
+      if (curStep === 1) {
+        // Step 2: Initial 2-triangle bounding box
+        metricState = TRACE.snapInitBox;
+        drawMesh(ctx, tf, metricState, theme);
+        ctx.font = 'bold 13px ui-monospace, monospace';
+        ctx.fillStyle = theme.isLight ? '#0369a1' : '#38bdf8';
+        ctx.fillText('T0 (CCW)', sx(6.7), sy(3.3));
+        ctx.fillText('T1 (CCW)', sx(3.3), sy(6.7));
+      } else if (curStep === 2) {
+        // Step 3: Vertex insertion split
+        const stepObj = TRACE.insertSteps[insertIdx];
+        metricState = stepObj.raw;
+        drawMesh(ctx, tf, metricState, theme);
+        const vp = metricState.verts[stepObj.vid];
+        // Highlight newly split edges in bright cyan
+        ctx.strokeStyle = '#06b6d4';
+        ctx.lineWidth = 2.5;
+        for (const [u, v] of stepObj.newEdges) {
+          const a = metricState.verts[u], b = metricState.verts[v];
+          ctx.beginPath();
+          ctx.moveTo(sx(a.fx), sy(a.fy));
+          ctx.lineTo(sx(b.fx), sy(b.fy));
+          ctx.stroke();
+        }
+        // Highlight inserted vertex
+        ctx.beginPath();
+        ctx.arc(sx(vp.fx), sy(vp.fy), 5.5, 0, Math.PI * 2);
+        ctx.fillStyle = '#facc15';
+        ctx.fill();
+        ctx.strokeStyle = '#0f172a';
+        ctx.lineWidth = 1.6;
+        ctx.stroke();
+
+        ctx.font = 'bold 11px ui-monospace, monospace';
+        ctx.fillStyle = theme.text;
+        ctx.textAlign = 'left';
+        const tag = stepObj.splitMode === 'inside' ? '1拆3' : '2拆4';
+        ctx.fillText(`P(${vp.fx},${vp.fy}) [${tag}]`, sx(vp.fx) + 8, sy(vp.fy) - 6);
+      } else if (curStep === 3) {
+        // Step 4: Real Lawson Circumcircle Flip (flipNo 18)
+        const ls = TRACE.lawsonShowcase;
+        metricState = lawsonAfter ? ls.after : ls.before;
+        drawMesh(ctx, tf, metricState, theme);
+
+        const va = metricState.verts[ls.oldEdge[0]];
+        const vb = metricState.verts[ls.oldEdge[1]];
+        const vc = metricState.verts[ls.newEdge[0]];
+        const vd = metricState.verts[ls.newEdge[1]];
+
+        if (!lawsonAfter) {
+          // Shade violating triangle ABC
+          ctx.beginPath();
+          ctx.moveTo(sx(va.fx), sy(va.fy));
+          ctx.lineTo(sx(vb.fx), sy(vb.fy));
+          ctx.lineTo(sx(vc.fx), sy(vc.fy));
+          ctx.closePath();
+          ctx.fillStyle = 'rgba(56,189,248,0.28)';
+          ctx.fill();
+
+          // Draw real dashed circumcircle!
+          ctx.save();
+          ctx.setLineDash([5, 4]);
+          ctx.beginPath();
+          ctx.arc(sx(ls.cc.ux), sy(ls.cc.uy), ls.cc.r * tf.cell, 0, Math.PI * 2);
+          ctx.strokeStyle = '#38bdf8';
+          ctx.lineWidth = 2;
+          ctx.stroke();
+          ctx.restore();
+
+          // Illegal shared edge (A,B) in dashed orange
+          ctx.save();
+          ctx.setLineDash([4, 3]);
+          ctx.beginPath();
+          ctx.moveTo(sx(va.fx), sy(va.fy));
+          ctx.lineTo(sx(vb.fx), sy(vb.fy));
+          ctx.strokeStyle = '#f97316';
+          ctx.lineWidth = 3;
+          ctx.stroke();
+          ctx.restore();
+
+          // Offending vertex D strictly inside circle
+          ctx.beginPath();
+          ctx.arc(sx(vd.fx), sy(vd.fy), 5.5, 0, Math.PI * 2);
+          ctx.fillStyle = '#ef4444';
+          ctx.fill();
+          ctx.strokeStyle = '#ffffff';
+          ctx.lineWidth = 1.5;
+          ctx.stroke();
+
+          ctx.font = 'bold 11px ui-sans-serif, system-ui, sans-serif';
+          ctx.fillStyle = '#ef4444';
+          ctx.textAlign = 'left';
+          ctx.fillText('D(5,4) 在外接圆内!', sx(vd.fx) + 8, sy(vd.fy) - 8);
+        } else {
+          // Highlight new legal diagonal (C,D)
+          ctx.beginPath();
+          ctx.moveTo(sx(vc.fx), sy(vc.fy));
+          ctx.lineTo(sx(vd.fx), sy(vd.fy));
+          ctx.strokeStyle = '#06b6d4';
+          ctx.lineWidth = 3.2;
+          ctx.stroke();
+
+          ctx.font = 'bold 11px ui-sans-serif, system-ui, sans-serif';
+          ctx.fillStyle = '#06b6d4';
+          ctx.textAlign = 'left';
+          ctx.fillText('已翻为新边 (5,4)-(4.35,6)', sx(5.2), sy(4.6));
+        }
+      } else if (curStep === 4) {
+        // Step 5: Real Sloan Constraint Edge Recovery!
+        const sl = TRACE.sloanShowcase;
+        metricState = sloanAfter ? sl.after : sl.before;
+        drawMesh(ctx, tf, metricState, theme);
+
+        const tu = metricState.verts[sl.targetEdge[0]];
+        const tv = metricState.verts[sl.targetEdge[1]];
+
+        if (!sloanAfter) {
+          // Draw missing constraint wall edge in bold dashed red
+          ctx.save();
+          ctx.setLineDash([5, 4]);
+          ctx.beginPath();
+          ctx.moveTo(sx(tu.fx), sy(tu.fy));
+          ctx.lineTo(sx(tv.fx), sy(tv.fy));
+          ctx.strokeStyle = '#ef4444';
+          ctx.lineWidth = 3.2;
+          ctx.stroke();
+          ctx.restore();
+
+          // Draw crossing Delaunay edge(s) in bold orange
+          for (const [ca, cb] of sl.crossingEdges) {
+            const p1 = metricState.verts[ca], p2 = metricState.verts[cb];
+            ctx.beginPath();
+            ctx.moveTo(sx(p1.fx), sy(p1.fy));
+            ctx.lineTo(sx(p2.fx), sy(p2.fy));
+            ctx.strokeStyle = '#f97316';
+            ctx.lineWidth = 3.2;
+            ctx.stroke();
+          }
+
+          ctx.font = 'bold 11px ui-sans-serif, system-ui, sans-serif';
+          ctx.fillStyle = '#ef4444';
+          ctx.textAlign = 'right';
+          ctx.fillText('缺失的悬崖墙 (3,5)-(6,5)', sx(2.9), sy(5.3));
+          ctx.fillStyle = '#f97316';
+          ctx.textAlign = 'left';
+          ctx.fillText('← 穿墙斜边', sx(5.15), sy(4.35));
+        } else {
+          // Highlight restored & locked constraint edge (约束标志位 = 1)
+          ctx.beginPath();
+          ctx.moveTo(sx(tu.fx), sy(tu.fy));
+          ctx.lineTo(sx(tv.fx), sy(tv.fy));
+          ctx.strokeStyle = '#22c55e';
+          ctx.lineWidth = 3.6;
+          ctx.stroke();
+
+          ctx.font = 'bold 11px ui-sans-serif, system-ui, sans-serif';
+          ctx.fillStyle = '#22c55e';
+          ctx.textAlign = 'left';
+          ctx.fillText('✓ 墙边恢复并锁死 约束标志位', sx(6.2), sy(5.1));
+        }
+      } else if (curStep === 5) {
+        // Step 6: Interior Tagging by Centroid
+        metricState = TRACE.snapTagged;
+        drawMesh(ctx, tf, metricState, theme, { colored: true });
+        for (const t of metricState.tris) {
+          const cx = (metricState.verts[t.v[0]].fx + metricState.verts[t.v[1]].fx + metricState.verts[t.v[2]].fx) / 3;
+          const cy = (metricState.verts[t.v[0]].fy + metricState.verts[t.v[1]].fy + metricState.verts[t.v[2]].fy) / 3;
+          ctx.beginPath();
+          ctx.arc(sx(cx), sy(cy), 2.1, 0, Math.PI * 2);
+          ctx.fillStyle = t.tag === 'walk' ? '#16a34a' : (t.tag === 'building' ? '#a855f7' : '#ef4444');
+          ctx.fill();
+        }
+      } else if (curStep === 6) {
+        // Step 7: Connected Region BFS + Hint Buckets
+        metricState = TRACE.snapRegions;
+        drawMesh(ctx, tf, metricState, theme, { colored: true });
+
+        // Draw 4x4 Hint Grid dashed overlay (conceptual 16x16 in SC2)
+        ctx.save();
+        ctx.setLineDash([3, 3]);
+        ctx.strokeStyle = theme.isLight ? 'rgba(100,116,139,0.45)' : 'rgba(148,163,184,0.38)';
+        ctx.lineWidth = 1;
+        for (let i = 1; i < 4; i++) {
+          const pos = (N * i) / 4;
+          ctx.beginPath(); ctx.moveTo(sx(pos), sy(0)); ctx.lineTo(sx(pos), sy(N)); ctx.stroke();
+          ctx.beginPath(); ctx.moveTo(sx(0), sy(pos)); ctx.lineTo(sx(N), sy(pos)); ctx.stroke();
+        }
+        ctx.restore();
+
+        // Draw BFS spanning arrows across non-constrained edges
+        const centroids = metricState.tris.map((t) => ({
+          x: (metricState.verts[t.v[0]].fx + metricState.verts[t.v[1]].fx + metricState.verts[t.v[2]].fx) / 3,
+          y: (metricState.verts[t.v[0]].fy + metricState.verts[t.v[1]].fy + metricState.verts[t.v[2]].fy) / 3,
+        }));
+        for (const [u, v] of TRACE.bfsEdges) {
+          drawArrow(ctx, sx(centroids[u].x), sy(centroids[u].y), sx(centroids[v].x), sy(centroids[v].y), '#0ea5e9');
+        }
+        // Label R1 on roomy walkable triangles
+        ctx.font = 'bold 9px ui-monospace, monospace';
+        ctx.fillStyle = theme.text;
+        ctx.textAlign = 'center';
+        for (let ti = 0; ti < metricState.tris.length; ti++) {
+          const t = metricState.tris[ti];
+          if (t.tag === 'walk') {
+            ctx.fillText(`R${t.region}`, sx(centroids[ti].x), sy(centroids[ti].y) - 5);
+          }
+        }
+      }
+
+      if (metricState) {
+        mVerts.textContent = String(metricState.verts.length);
+        mTris.textContent = String(metricState.tris.length);
+        mCons.textContent = String(countConstrainedEdges(metricState));
+      }
+    }
+
+    // =========================================================================
+    // 4. UI State Sync
+    // =========================================================================
+    function renderUI() {
+      // Step pills
+      stepPillsEl.innerHTML = '';
+      STEPS.forEach((s, idx) => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.textContent = s.pill;
+        const active = idx === curStep;
+        b.className = active
+          ? 'px-2 py-1 rounded font-semibold cursor-pointer bg-[var(--primary)] text-[var(--primary-foreground)]'
+          : 'px-2 py-1 rounded cursor-pointer border border-[var(--card-border)] bg-[var(--card)] text-[var(--muted-foreground)] hover:text-[var(--foreground)]';
+        b.addEventListener('click', () => { curStep = idx; renderAll(); });
+        stepPillsEl.appendChild(b);
+      });
+
+      const s = STEPS[curStep];
+      stepTitleEl.textContent = s.title;
+      sc2FnEl.textContent = s.fn;
+      stepSummaryEl.textContent = s.summary;
+      stepBulletsEl.innerHTML = s.bullets.map((b) => `<li>${b}</li>`).join('');
+
+      btnPrev.disabled = curStep === 0;
+      btnNext.disabled = curStep === STEPS.length - 1;
+
+      // Step-specific micro-controls
+      subControlEl.innerHTML = '';
+      if (curStep === 2) {
+        const total = TRACE.insertSteps.length;
+        const curV = TRACE.insertSteps[insertIdx];
+        const vp = curV.raw.verts[curV.vid];
+        subControlEl.innerHTML = `
+          <div class="flex items-center justify-between gap-2 p-2 rounded bg-[var(--card)] border border-[var(--card-border)]">
+            <button id="subPrev" type="button" class="px-2 py-0.5 rounded border border-[var(--card-border)] cursor-pointer disabled:opacity-40" ${insertIdx === 0 ? 'disabled' : ''}>上一点</button>
+            <span class="font-mono tabular-nums">第 ${insertIdx + 1}/${total} 点 (${vp.fx},${vp.fy})</span>
+            <button id="subNext" type="button" class="px-2 py-0.5 rounded border border-[var(--card-border)] cursor-pointer disabled:opacity-40" ${insertIdx === total - 1 ? 'disabled' : ''}>下一点</button>
+          </div>`;
+        document.getElementById('subPrev')?.addEventListener('click', () => { insertIdx = Math.max(0, insertIdx - 1); renderAll(); });
+        document.getElementById('subNext')?.addEventListener('click', () => { insertIdx = Math.min(total - 1, insertIdx + 1); renderAll(); });
+      } else if (curStep === 3) {
+        subControlEl.innerHTML = `
+          <button id="toggleLawson" type="button" class="w-full py-1.5 px-2.5 rounded font-medium cursor-pointer border border-[var(--primary)] bg-[var(--card)] text-[var(--foreground)] hover:opacity-90">
+            ${lawsonAfter ? '↺ 回到翻边前（查看外接圆违规）' : '▶ 执行 Lawson 对角线翻转！'}
+          </button>`;
+        document.getElementById('toggleLawson').addEventListener('click', () => { lawsonAfter = !lawsonAfter; renderAll(); });
+      } else if (curStep === 4) {
+        subControlEl.innerHTML = `
+          <button id="toggleSloan" type="button" class="w-full py-1.5 px-2.5 rounded font-medium cursor-pointer border border-[var(--primary)] bg-[var(--card)] text-[var(--foreground)] hover:opacity-90">
+            ${sloanAfter ? '↺ 回到翻边前（查看穿墙斜边）' : '▶ 执行 Sloan 翻边恢复悬崖墙！'}
+          </button>`;
+        document.getElementById('toggleSloan').addEventListener('click', () => { sloanAfter = !sloanAfter; renderAll(); });
+      }
+    }
+
+    function renderAll() {
+      renderUI();
+      renderCanvas();
+    }
+
+    btnPrev.addEventListener('click', () => { if (curStep > 0) { curStep--; renderAll(); } });
+    btnNext.addEventListener('click', () => { if (curStep < STEPS.length - 1) { curStep++; renderAll(); } });
+    window.addEventListener('resize', renderCanvas);
+    window.addEventListener('themechange', renderCanvas);
+
+    renderAll();
+  
+    document.getElementById("themeToggle")?.addEventListener("click", () => {
+      document.documentElement.classList.toggle("light");
+      window.dispatchEvent(new Event("themechange"));
+    });
+  </script>
+</body>
+</html>

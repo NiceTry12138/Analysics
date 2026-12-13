@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>01. 顶点逻辑高度图 (2.5D) ↔ 运行时 Grid ↔ CDT 导航网格三层联动</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="page-header">
+      <h1>01. 顶点逻辑高度图 (2.5D) ↔ 运行时 Grid ↔ CDT 导航网格三层联动</h1>
+      <div class="nav-actions">
+        <a class="nav-btn" href="index.html">← 全部交互图解</a>
+        <button id="themeToggle" type="button" class="nav-btn">切换明/暗主题</button>
+      </div>
+    </header>
+    <main class="lab-card">
+
+  <div class="py-1.5 space-y-2.5 select-none">
+    <!-- Top Controls -->
+    <div class="flex flex-wrap items-center justify-between gap-2 pb-2 border-b border-[var(--card-border)] text-xs">
+      <div class="flex items-center gap-2 flex-wrap">
+        <button id="btnBuilding" type="button"
+          class="px-2.5 py-1 rounded-md border border-[var(--card-border)] bg-[var(--card)] text-[var(--foreground)] hover:opacity-90 transition cursor-pointer font-medium">
+          + 叠加 2×2 切角建筑 (navMesh1)
+        </button>
+        <button id="btnPath" type="button"
+          class="px-2.5 py-1 rounded-md border border-[var(--card-border)] bg-[var(--card)] text-[var(--foreground)] hover:opacity-90 transition cursor-pointer font-medium">
+          显示 2D 寻路 → 2.5D 贴地
+        </button>
+      </div>
+      <span class="text-[var(--muted-foreground)]">悬停任意位置，同步对照三层数据</span>
+    </div>
+
+    <!-- 3 Synchronized Panels -->
+    <div class="grid grid-cols-3 gap-2.5">
+      <div class="space-y-1">
+        <div class="flex items-center justify-between text-xs">
+          <span class="font-semibold text-[var(--foreground)]">1. 顶点逻辑高度图 (2.5D)</span>
+          <span class="font-mono text-[var(--muted-foreground)]">11×11 顶点</span>
+        </div>
+        <canvas id="cvHeight" class="w-full h-[238px] rounded-lg border border-[var(--card-border)] block"></canvas>
+      </div>
+
+      <div class="space-y-1">
+        <div class="flex items-center justify-between text-xs">
+          <span class="font-semibold text-[var(--foreground)]">2. 运行时 Grid 栅格 (2D)</span>
+          <span class="font-mono text-[var(--muted-foreground)]">10×10 = 100 格</span>
+        </div>
+        <canvas id="cvGrid" class="w-full h-[238px] rounded-lg border border-[var(--card-border)] block cursor-crosshair"></canvas>
+      </div>
+
+      <div class="space-y-1">
+        <div class="flex items-center justify-between text-xs">
+          <span class="font-semibold text-[var(--foreground)]">3. CDT 导航网格 (2D)</span>
+          <span id="cdtCount" class="font-mono text-[var(--muted-foreground)]">—</span>
+        </div>
+        <canvas id="cvCdt" class="w-full h-[238px] rounded-lg border border-[var(--card-border)] block cursor-crosshair"></canvas>
+      </div>
+    </div>
+
+    <!-- Compact Legend + Synced Hover Inspector -->
+    <div class="flex flex-wrap items-center justify-between gap-2 pt-1.5 border-t border-[var(--card-border)] text-xs">
+      <div class="flex items-center gap-3 flex-wrap text-[var(--muted-foreground)]">
+        <span class="inline-flex items-center gap-1"><i class="inline-block w-2.5 h-2.5 rounded-sm bg-[#22c55e]"></i>低地(L0)</span>
+        <span class="inline-flex items-center gap-1"><i class="inline-block w-2.5 h-2.5 rounded-sm bg-[#38bdf8]"></i>高地(L1)</span>
+        <span class="inline-flex items-center gap-1"><i class="inline-block w-2.5 h-2.5 rounded-sm bg-[#f59e0b]"></i>斜坡(连通)</span>
+        <span class="inline-flex items-center gap-1"><i class="inline-block w-2.5 h-2.5 rounded-sm bg-[#ef4444]"></i>悬崖墙/约束边</span>
+        <span class="inline-flex items-center gap-1"><i class="inline-block w-2.5 h-2.5 rounded-sm bg-[#a855f7]"></i>建筑切角</span>
+      </div>
+      <div id="inspector" class="font-mono tabular-nums text-[var(--foreground)]">
+        格 (7, 2) | 缓丘 z=0.52 | 悬崖 L0 | CDT 忽略连续高度
+      </div>
+    </div>
+  </div>
+
+  
+    </main>
+  </div>
+<script>
+    // =========================================================================
+    // 1. 10x10 SC2-style Mini-Map Definition (11x11 vertices, 10x10 cells)
+    // =========================================================================
+    const N = 10;
+    const SCALE = 100; // Integer scale for exact CDT predicates
+
+    let showBuilding = false;
+    let showPath = true;
+    let hoverPt = { x: 7.5, y: 2.5 }; // Default highlight on the gentle hill!
+
+    // Vertex logical height z[vy][vx] (11 x 11)
+    const vHeight = Array.from({ length: N + 1 }, (_, vy) =>
+      Array.from({ length: N + 1 }, (_, vx) => {
+        // High plateau top-left (vx in 0..5, vy in 0..4)
+        if (vx <= 5 && vy <= 4) return 2.0;
+        // Gentle walkable hill in low ground around (8, 2) — z rises, cliff stays 0!
+        if (vx >= 6 && vy <= 4) {
+          const d2 = (vx - 8) * (vx - 8) + (vy - 2) * (vy - 2);
+          return Number((0.62 * Math.exp(-d2 / 2.4)).toFixed(2));
+        }
+        return 0.0;
+      })
+    );
+
+    // Cell attributes: type = 'high' | 'low' | 'ramp' | 'cliff' | 'building'
+    function getCellInfo(gx, gy) {
+      if (gx < 0 || gy < 0 || gx >= N || gy >= N) return null;
+      if (showBuilding && gx >= 6 && gx <= 7 && gy >= 6 && gy <= 7) {
+        return { type: 'building', cliff: 0, walkable: false, label: '建筑占位(2×2)' };
+      }
+      if (gx <= 4 && gy <= 3) {
+        return { type: 'high', cliff: 1, walkable: true, label: '高地(可走)' };
+      }
+      if (gy === 4 && (gx === 1 || gx === 2)) {
+        return { type: 'ramp', cliff: 0, walkable: true, label: '斜坡(无约束边)' };
+      }
+      if ((gy === 4 && (gx === 0 || gx >= 3 && gx <= 5)) || (gx === 5 && gy <= 3)) {
+        return { type: 'cliff', cliff: 1, walkable: false, label: '悬崖断层(禁走)' };
+      }
+      const isHill = gx >= 6 && gx <= 9 && gy <= 3;
+      return {
+        type: 'low',
+        cliff: 0,
+        walkable: true,
+        label: isHill ? '缓丘低地(可走)' : '平地(可走)',
+      };
+    }
+
+    // Bilinear sample of vertex logical height at continuous (x, y)
+    function sampleHeight(x, y) {
+      const cx = Math.max(0, Math.min(N - 0.0001, x));
+      const cy = Math.max(0, Math.min(N - 0.0001, y));
+      const ix = Math.floor(cx), iy = Math.floor(cy);
+      const fx = cx - ix, fy = cy - iy;
+      const z00 = vHeight[iy][ix];
+      const z10 = vHeight[iy][ix + 1];
+      const z01 = vHeight[iy + 1][ix];
+      const z11 = vHeight[iy + 1][ix + 1];
+      return (z00 * (1 - fx) + z10 * fx) * (1 - fy) + (z01 * (1 - fx) + z11 * fx) * fy;
+    }
+
+    // Extracted obstacle polygons (simulating Contour Extraction from Grid + Building Footprint)
+    function getObstaclePolys() {
+      const polys = [
+        {
+          tag: 'cliff',
+          pts: [[0, 4], [1, 4], [1, 5], [0, 5]], // Left cliff cell (0,4)
+        },
+        {
+          tag: 'cliff',
+          pts: [[3, 4], [5, 4], [5, 0], [6, 0], [6, 5], [3, 5]], // L-shaped main cliff
+        },
+      ];
+      if (showBuilding) {
+        // 2x2 chamfered octagon building at [6,6]..[8,8]
+        const c = 0.35;
+        polys.push({
+          tag: 'building',
+          pts: [
+            [6 + c, 6], [8 - c, 6], [8, 6 + c], [8, 8 - c],
+            [8 - c, 8], [6 + c, 8], [6, 8 - c], [6, 6 + c],
+          ],
+        });
+      }
+      return polys;
+    }
+
+    // =========================================================================
+    // 2. Exact Integer 2D Constrained Delaunay Triangulation (CDT)
+    // =========================================================================
+    function orient(ax, ay, bx, by, cx, cy) {
+      return (bx - ax) * (cy - ay) - (by - ay) * (cx - ax);
+    }
+
+    function inCircle(ax, ay, bx, by, cx, cy, dx, dy) {
+      const adx = ax - dx, ady = ay - dy;
+      const bdx = bx - dx, bdy = by - dy;
+      const cdx = cx - dx, cdy = cy - dy;
+      const ad2 = adx * adx + ady * ady;
+      const bd2 = bdx * bdx + bdy * bdy;
+      const cd2 = cdx * cdx + cdy * cdy;
+      const det =
+        adx * (bdy * cd2 - cdy * bd2) -
+        ady * (bdx * cd2 - cdx * bd2) +
+        ad2 * (bdx * cdy - bdy * cdx);
+      return det > 0;
+    }
+
+    function segsCrossStrict(ax, ay, bx, by, cx, cy, dx, dy) {
+      const o1 = orient(ax, ay, bx, by, cx, cy);
+      const o2 = orient(ax, ay, bx, by, dx, dy);
+      const o3 = orient(cx, cy, dx, dy, ax, ay);
+      const o4 = orient(cx, cy, dx, dy, bx, by);
+      return ((o1 > 0 && o2 < 0) || (o1 < 0 && o2 > 0)) &&
+             ((o3 > 0 && o4 < 0) || (o3 < 0 && o4 > 0));
+    }
+
+    function pointInPoly(px, py, pts) {
+      let inside = false;
+      for (let i = 0, j = pts.length - 1; i < pts.length; j = i++) {
+        const [xi, yi] = pts[i], [xj, yj] = pts[j];
+        if ((yi > py) !== (yj > py) && px < ((xj - xi) * (py - yi)) / (yj - yi) + xi) {
+          inside = !inside;
+        }
+      }
+      return inside;
+    }
+
+    function buildCDT() {
+      const verts = [];
+      const vertMap = new Map();
+      const addVert = (fx, fy) => {
+        const x = Math.round(fx * SCALE);
+        const y = Math.round(fy * SCALE);
+        const key = `${x},${y}`;
+        if (vertMap.has(key)) return vertMap.get(key);
+        const id = verts.length;
+        verts.push({ x, y, fx: x / SCALE, fy: y / SCALE });
+        vertMap.set(key, id);
+        return id;
+      };
+
+      // Bounding box CCW in math coords (y-down screen coords: orient > 0 means CW on screen, consistent everywhere)
+      const v0 = addVert(0, 0), v1 = addVert(N, 0), v2 = addVert(N, N), v3 = addVert(0, N);
+      const tris = [
+        { v: [v0, v1, v2], n: [-1, -1, 1], c: [true, true, false], tag: 'walk' },
+        { v: [v0, v2, v3], n: [0, -1, -1], c: [false, true, true], tag: 'walk' },
+      ];
+
+      const findEdge = (ti, a, b) => {
+        const t = tris[ti];
+        for (let e = 0; e < 3; e++) {
+          if (t.v[e] === a && t.v[(e + 1) % 3] === b) return e;
+        }
+        return -1;
+      };
+
+      const setNeighbor = (ti, a, b, nb) => {
+        if (ti < 0) return;
+        const e = findEdge(ti, a, b);
+        if (e >= 0) tris[ti].n[e] = nb;
+      };
+
+      const flipEdge = (ti, e) => {
+        const t1 = tris[ti];
+        const ni = t1.n[e];
+        if (ni < 0) return false;
+        const t2 = tris[ni];
+        const a = t1.v[e], b = t1.v[(e + 1) % 3], c = t1.v[(e + 2) % 3];
+        const e2 = findEdge(ni, b, a);
+        if (e2 < 0) return false;
+        const d = t2.v[(e2 + 2) % 3];
+
+        // Must be strictly convex quad (c, a, d, b)
+        const va = verts[a], vb = verts[b], vc = verts[c], vd = verts[d];
+        if (orient(vc.x, vc.y, va.x, va.y, vd.x, vd.y) <= 0) return false;
+        if (orient(vc.x, vc.y, vd.x, vd.y, vb.x, vb.y) <= 0) return false;
+
+        const n_bc = t1.n[(e + 1) % 3], c_bc = t1.c[(e + 1) % 3];
+        const n_ca = t1.n[(e + 2) % 3], c_ca = t1.c[(e + 2) % 3];
+        const n_ad = t2.n[(e2 + 1) % 3], c_ad = t2.c[(e2 + 1) % 3];
+        const n_db = t2.n[(e2 + 2) % 3], c_db = t2.c[(e2 + 2) % 3];
+
+        // Replace t1=(c,a,d) and t2=(c,d,b)
+        t1.v = [c, a, d]; t1.n = [n_ca, n_ad, ni]; t1.c = [c_ca, c_ad, false];
+        t2.v = [c, d, b]; t2.n = [ti, n_db, n_bc]; t2.c = [false, c_db, c_bc];
+
+        setNeighbor(n_ca, a, c, ti);
+        setNeighbor(n_ad, d, a, ti);
+        setNeighbor(n_db, b, d, ni);
+        setNeighbor(n_bc, c, b, ni);
+        return true;
+      };
+
+      const legalize = (stack) => {
+        let guard = 0;
+        while (stack.length > 0 && guard++ < 500) {
+          const [ti, e] = stack.pop();
+          const t1 = tris[ti];
+          if (t1.c[e]) continue;
+          const ni = t1.n[e];
+          if (ni < 0) continue;
+          const a = t1.v[e], b = t1.v[(e + 1) % 3], c = t1.v[(e + 2) % 3];
+          const e2 = findEdge(ni, b, a);
+          if (e2 < 0) continue;
+          const d = tris[ni].v[(e2 + 2) % 3];
+          const va = verts[a], vb = verts[b], vc = verts[c], vd = verts[d];
+          if (inCircle(va.x, va.y, vb.x, vb.y, vc.x, vc.y, vd.x, vd.y)) {
+            if (flipEdge(ti, e)) {
+              stack.push([ti, 0], [ti, 1], [ni, 1], [ni, 2]);
+            }
+          }
+        }
+      };
+
+      const insertVertex = (vid) => {
+        const vp = verts[vid];
+        for (let ti = 0; ti < tris.length; ti++) {
+          const t = tris[ti];
+          const [i0, i1, i2] = t.v;
+          if (i0 === vid || i1 === vid || i2 === vid) return;
+          const vA = verts[i0], vB = verts[i1], vC = verts[i2];
+          const o0 = orient(vA.x, vA.y, vB.x, vB.y, vp.x, vp.y);
+          const o1 = orient(vB.x, vB.y, vC.x, vC.y, vp.x, vp.y);
+          const o2 = orient(vC.x, vC.y, vA.x, vA.y, vp.x, vp.y);
+          if (o0 < 0 || o1 < 0 || o2 < 0) continue;
+
+          // On an edge?
+          const onEdge = o0 === 0 ? 0 : (o1 === 0 ? 1 : (o2 === 0 ? 2 : -1));
+          if (onEdge >= 0) {
+            const a = t.v[onEdge], b = t.v[(onEdge + 1) % 3], c = t.v[(onEdge + 2) % 3];
+            const nb = t.n[onEdge], cEdge = t.c[onEdge];
+            const n_bc = t.n[(onEdge + 1) % 3], c_bc = t.c[(onEdge + 1) % 3];
+            const n_ca = t.n[(onEdge + 2) % 3], c_ca = t.c[(onEdge + 2) % 3];
+
+            const tiNew = tris.length;
+            if (nb < 0) {
+              // Boundary edge split
+              t.v = [a, vid, c]; t.n = [-1, tiNew, n_ca]; t.c = [cEdge, false, c_ca];
+              tris.push({ v: [vid, b, c], n: [-1, n_bc, ti], c: [cEdge, c_bc, false], tag: 'walk' });
+              setNeighbor(n_bc, c, b, tiNew);
+              legalize([[ti, 2], [tiNew, 1]]);
+            } else {
+              const t2 = tris[nb];
+              const e2 = findEdge(nb, b, a);
+              const d = t2.v[(e2 + 2) % 3];
+              const n_ad = t2.n[(e2 + 1) % 3], c_ad = t2.c[(e2 + 1) % 3];
+              const n_db = t2.n[(e2 + 2) % 3], c_db = t2.c[(e2 + 2) % 3];
+              const nbNew = tiNew + 1;
+
+              t.v = [a, vid, c]; t.n = [nb, tiNew, n_ca]; t.c = [cEdge, false, c_ca];
+              tris.push({ v: [vid, b, c], n: [nbNew, n_bc, ti], c: [cEdge, c_bc, false], tag: 'walk' });
+              t2.v = [vid, a, d]; t2.n = [ti, n_ad, nbNew]; t2.c = [cEdge, c_ad, false];
+              tris.push({ v: [b, vid, d], n: [tiNew, nb, n_db], c: [cEdge, false, c_db], tag: 'walk' });
+
+              setNeighbor(n_bc, c, b, tiNew);
+              setNeighbor(n_db, b, d, nbNew);
+              legalize([[ti, 2], [tiNew, 1], [nb, 1], [nbNew, 2]]);
+            }
+            return;
+          }
+
+          // Strictly inside triangle: split into 3
+          const [n0, n1, n2] = t.n;
+          const [c0, c1, c2] = t.c;
+          const tB = tris.length, tC = tris.length + 1;
+          t.v = [i0, i1, vid]; t.n = [n0, tB, tC]; t.c = [c0, false, false];
+          tris.push({ v: [i1, i2, vid], n: [n1, tC, ti], c: [c1, false, false], tag: 'walk' });
+          tris.push({ v: [i2, i0, vid], n: [n2, ti, tB], c: [c2, false, false], tag: 'walk' });
+          setNeighbor(n1, i2, i1, tB);
+          setNeighbor(n2, i0, i2, tC);
+          legalize([[ti, 0], [tB, 0], [tC, 0]]);
+          return;
+        }
+      };
+
+      const markConstrained = (u, v) => {
+        for (let ti = 0; ti < tris.length; ti++) {
+          const e = findEdge(ti, u, v);
+          if (e >= 0) {
+            tris[ti].c[e] = true;
+            const nb = tris[ti].n[e];
+            if (nb >= 0) {
+              const e2 = findEdge(nb, v, u);
+              if (e2 >= 0) tris[nb].c[e2] = true;
+            }
+            return true;
+          }
+        }
+        return false;
+      };
+
+      const enforceConstraint = (u, v) => {
+        if (markConstrained(u, v)) return;
+        const vu = verts[u], vv = verts[v];
+        // Collect crossing edges and flip until none cross
+        for (let iter = 0; iter < 120; iter++) {
+          if (markConstrained(u, v)) return;
+          let flipped = false;
+          for (let ti = 0; ti < tris.length; ti++) {
+            const t = tris[ti];
+            for (let e = 0; e < 3; e++) {
+              if (t.c[e]) continue;
+              const a = t.v[e], b = t.v[(e + 1) % 3];
+              if (a === u || a === v || b === u || b === v) continue;
+              if (segsCrossStrict(vu.x, vu.y, vv.x, vv.y, verts[a].x, verts[a].y, verts[b].x, verts[b].y)) {
+                if (flipEdge(ti, e)) {
+                  flipped = true;
+                  break;
+                }
+              }
+            }
+            if (flipped) break;
+          }
+          if (!flipped) break;
+        }
+        markConstrained(u, v);
+      };
+
+      const polys = getObstaclePolys();
+      const polyIds = polys.map((p) => p.pts.map(([x, y]) => addVert(x, y)));
+      for (const ids of polyIds) {
+        for (const vid of ids) insertVertex(vid);
+      }
+      for (const ids of polyIds) {
+        for (let i = 0; i < ids.length; i++) {
+          enforceConstraint(ids[i], ids[(i + 1) % ids.length]);
+        }
+      }
+      // Re-legalize non-constrained edges after constraints
+      const allEdges = [];
+      for (let ti = 0; ti < tris.length; ti++) {
+        for (let e = 0; e < 3; e++) if (!tris[ti].c[e]) allEdges.push([ti, e]);
+      }
+      legalize(allEdges);
+
+      // Tag triangles (surfaceTag)
+      for (const t of tris) {
+        const cx = (verts[t.v[0]].fx + verts[t.v[1]].fx + verts[t.v[2]].fx) / 3;
+        const cy = (verts[t.v[0]].fy + verts[t.v[1]].fy + verts[t.v[2]].fy) / 3;
+        t.tag = 'walk';
+        for (const p of polys) {
+          if (pointInPoly(cx, cy, p.pts)) {
+            t.tag = p.tag;
+            break;
+          }
+        }
+      }
+
+      return { verts, tris, polys };
+    }
+
+    function locateTri(cdt, fx, fy) {
+      const x = fx * SCALE, y = fy * SCALE;
+      for (let ti = 0; ti < cdt.tris.length; ti++) {
+        const t = cdt.tris[ti];
+        const a = cdt.verts[t.v[0]], b = cdt.verts[t.v[1]], c = cdt.verts[t.v[2]];
+        if (
+          orient(a.x, a.y, b.x, b.y, x, y) >= 0 &&
+          orient(b.x, b.y, c.x, c.y, x, y) >= 0 &&
+          orient(c.x, c.y, a.x, a.y, x, y) >= 0
+        ) return ti;
+      }
+      return -1;
+    }
+
+    // Example path from low ground (8.4, 8.6) -> around cliff/building -> up ramp -> high ground (2.0, 1.8)
+    function getSamplePath() {
+      if (showBuilding) {
+        return [[8.6, 8.4], [8.35, 6.2], [5.4, 5.45], [2.45, 5.2], [2.1, 3.6], [1.9, 1.8]];
+      }
+      return [[8.6, 8.4], [2.65, 5.35], [2.15, 3.65], [1.9, 1.8]];
+    }
+
+    // =========================================================================
+    // 3. Rendering All 3 Synchronized Canvases
+    // =========================================================================
+    const cvHeight = document.getElementById('cvHeight');
+    const cvGrid = document.getElementById('cvGrid');
+    const cvCdt = document.getElementById('cvCdt');
+    const cdtCountEl = document.getElementById('cdtCount');
+    const inspectorEl = document.getElementById('inspector');
+
+    let cdt = buildCDT();
+
+    function getTheme() {
+      const isLight = document.documentElement.classList.contains('light');
+      return {
+        isLight,
+        bg: isLight ? '#f8fafc' : '#0f172a',
+        gridLine: isLight ? 'rgba(15,23,42,0.16)' : 'rgba(226,232,240,0.15)',
+        text: isLight ? '#0f172a' : '#e2e8f0',
+        muted: isLight ? '#475569' : '#94a3b8',
+        walkTriFill: isLight ? 'rgba(34,197,94,0.18)' : 'rgba(34,197,94,0.20)',
+        walkTriStroke: isLight ? 'rgba(15,118,110,0.50)' : 'rgba(56,189,248,0.45)',
+        cliffFill: isLight ? 'rgba(239,68,68,0.28)' : 'rgba(239,68,68,0.34)',
+        bldgFill: isLight ? 'rgba(168,85,247,0.30)' : 'rgba(168,85,247,0.36)',
+        hoverStroke: isLight ? '#0f172a' : '#ffffff',
+        pathColor: isLight ? '#2563eb' : '#fde047',
+      };
+    }
+
+    function setupCanvas(cv) {
+      const dpr = window.devicePixelRatio || 1;
+      const rect = cv.getBoundingClientRect();
+      const w = Math.max(120, Math.round(rect.width));
+      const h = Math.max(120, Math.round(rect.height));
+      if (cv.width !== w * dpr || cv.height !== h * dpr) {
+        cv.width = w * dpr;
+        cv.height = h * dpr;
+      }
+      const ctx = cv.getContext('2d');
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      return { ctx, w, h };
+    }
+
+    // Panel 1: 2.5D Isometric Vertex Heightmap
+    function drawHeightmap(theme) {
+      const { ctx, w, h } = setupCanvas(cvHeight);
+      ctx.fillStyle = theme.bg;
+      ctx.fillRect(0, 0, w, h);
+
+      const scaleX = Math.min(w / 22.5, h / 14.5);
+      const scaleY = scaleX * 0.56;
+      const scaleZ = scaleX * 1.18;
+      const cx0 = w * 0.5;
+      const cy0 = h * 0.27;
+
+      const proj = (x, y, z) => ({
+        sx: cx0 + (x - y) * scaleX,
+        sy: cy0 + (x + y) * scaleY - z * scaleZ,
+      });
+
+      const hoverGx = Math.floor(Math.min(N - 0.01, Math.max(0, hoverPt.x)));
+      const hoverGy = Math.floor(Math.min(N - 0.01, Math.max(0, hoverPt.y)));
+
+      // Painter's algorithm: back (gx+gy=0) to front (gx+gy=18)
+      for (let sum = 0; sum <= 2 * (N - 1); sum++) {
+        for (let gx = 0; gx < N; gx++) {
+          const gy = sum - gx;
+          if (gy < 0 || gy >= N) continue;
+
+          const p00 = proj(gx, gy, vHeight[gy][gx]);
+          const p10 = proj(gx + 1, gy, vHeight[gy][gx + 1]);
+          const p11 = proj(gx + 1, gy + 1, vHeight[gy + 1][gx + 1]);
+          const p01 = proj(gx, gy + 1, vHeight[gy + 1][gx]);
+
+          const cell = getCellInfo(gx, gy);
+          const avgZ = (vHeight[gy][gx] + vHeight[gy][gx + 1] + vHeight[gy + 1][gx + 1] + vHeight[gy + 1][gx]) / 4;
+
+          let fill = '#22c55e';
+          if (cell.type === 'high') fill = theme.isLight ? '#38bdf8' : '#0284c7';
+          else if (cell.type === 'ramp') fill = '#f59e0b';
+          else if (cell.type === 'cliff') fill = theme.isLight ? '#f87171' : '#b91c1c';
+          else if (cell.type === 'building') fill = '#a855f7';
+          else {
+            // Subtle shading on gentle hill
+            const shade = Math.round(avgZ * 55);
+            fill = theme.isLight
+              ? `rgb(${74 - shade / 2}, ${210 - shade / 4}, ${125 + shade / 2})`
+              : `rgb(${28 + shade}, ${135 + shade}, ${82 + shade / 2})`;
+          }
+
+          ctx.beginPath();
+          ctx.moveTo(p00.sx, p00.sy);
+          ctx.lineTo(p10.sx, p10.sy);
+          ctx.lineTo(p11.sx, p11.sy);
+          ctx.lineTo(p01.sx, p01.sy);
+          ctx.closePath();
+          ctx.fillStyle = fill;
+          ctx.fill();
+          ctx.strokeStyle = theme.isLight ? 'rgba(15,23,42,0.22)' : 'rgba(15,23,42,0.45)';
+          ctx.lineWidth = 0.8;
+          ctx.stroke();
+
+          // Highlight hovered cell & its 4 vertex dots
+          if (gx === hoverGx && gy === hoverGy) {
+            ctx.strokeStyle = theme.hoverStroke;
+            ctx.lineWidth = 2;
+            ctx.stroke();
+            for (const pt of [p00, p10, p11, p01]) {
+              ctx.beginPath();
+              ctx.arc(pt.sx, pt.sy, 2.7, 0, Math.PI * 2);
+              ctx.fillStyle = '#fde047';
+              ctx.fill();
+            }
+          }
+        }
+      }
+
+      // Draw 3D building extrusion if enabled
+      if (showBuilding) {
+        const bPts = getObstaclePolys().find((p) => p.tag === 'building').pts;
+        const bh = 1.15;
+        ctx.fillStyle = 'rgba(168,85,247,0.82)';
+        ctx.strokeStyle = theme.isLight ? '#581c87' : '#f3e8ff';
+        ctx.lineWidth = 1;
+        // Top cap
+        ctx.beginPath();
+        bPts.forEach(([x, y], i) => {
+          const p = proj(x, y, bh);
+          if (i === 0) ctx.moveTo(p.sx, p.sy);
+          else ctx.lineTo(p.sx, p.sy);
+        });
+        ctx.closePath();
+        ctx.fill();
+        ctx.stroke();
+      }
+
+      // Project 2D path onto 2.5D terrain surface
+      if (showPath) {
+        const path = getSamplePath();
+        ctx.beginPath();
+        let first = true;
+        for (let i = 0; i < path.length - 1; i++) {
+          const [x0, y0] = path[i], [x1, y1] = path[i + 1];
+          const steps = 14;
+          for (let s = 0; s <= steps; s++) {
+            const t = s / steps;
+            const x = x0 + (x1 - x0) * t;
+            const y = y0 + (y1 - y0) * t;
+            const p = proj(x, y, sampleHeight(x, y) + 0.14);
+            if (first) { ctx.moveTo(p.sx, p.sy); first = false; }
+            else ctx.lineTo(p.sx, p.sy);
+          }
+        }
+        ctx.strokeStyle = theme.pathColor;
+        ctx.lineWidth = 2.4;
+        ctx.stroke();
+      }
+
+      // Annotations
+      ctx.font = '11px ui-sans-serif, system-ui, sans-serif';
+      ctx.fillStyle = theme.text;
+      const pHigh = proj(2.2, 1.5, 2.35);
+      ctx.fillText('高地 z=2.0', pHigh.sx - 26, pHigh.sy);
+      const pRamp = proj(2.0, 4.6, 1.0);
+      ctx.fillText('斜坡', pRamp.sx - 12, pRamp.sy + 4);
+      const pHill = proj(8.1, 2.0, 0.9);
+      ctx.fillText('缓丘 z≈0.6', pHill.sx - 24, pHill.sy);
+    }
+
+    // Shared 2D box transform for Panels 2 & 3
+    function get2DTransform(w, h) {
+      const pad = 14;
+      const size = Math.min(w - pad * 2, h - pad * 2);
+      const ox = (w - size) / 2;
+      const oy = (h - size) / 2;
+      return { ox, oy, size, cell: size / N };
+    }
+
+    // Panel 2: 2D Runtime Grid
+    function drawGrid(theme) {
+      const { ctx, w, h } = setupCanvas(cvGrid);
+      ctx.fillStyle = theme.bg;
+      ctx.fillRect(0, 0, w, h);
+      const tf = get2DTransform(w, h);
+
+      const hoverGx = Math.floor(Math.min(N - 0.01, Math.max(0, hoverPt.x)));
+      const hoverGy = Math.floor(Math.min(N - 0.01, Math.max(0, hoverPt.y)));
+
+      for (let gy = 0; gy < N; gy++) {
+        for (let gx = 0; gx < N; gx++) {
+          const cell = getCellInfo(gx, gy);
+          const rx = tf.ox + gx * tf.cell;
+          const ry = tf.oy + gy * tf.cell;
+
+          if (cell.type === 'high') ctx.fillStyle = theme.isLight ? 'rgba(56,189,248,0.42)' : 'rgba(56,189,248,0.34)';
+          else if (cell.type === 'ramp') ctx.fillStyle = 'rgba(245,158,11,0.52)';
+          else if (cell.type === 'cliff') ctx.fillStyle = theme.cliffFill;
+          else if (cell.type === 'building') ctx.fillStyle = theme.bldgFill;
+          else ctx.fillStyle = theme.isLight ? 'rgba(34,197,94,0.22)' : 'rgba(34,197,94,0.20)';
+
+          ctx.fillRect(rx, ry, tf.cell, tf.cell);
+          ctx.strokeStyle = theme.gridLine;
+          ctx.lineWidth = 0.8;
+          ctx.strokeRect(rx, ry, tf.cell, tf.cell);
+
+          // Tiny cliff level number or X
+          ctx.font = '9px ui-monospace, monospace';
+          ctx.fillStyle = theme.muted;
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'middle';
+          const txt = cell.type === 'cliff' ? '×' : (cell.type === 'building' ? 'B' : (cell.type === 'ramp' ? '↗' : `L${cell.cliff}`));
+          ctx.fillText(txt, rx + tf.cell / 2, ry + tf.cell / 2);
+        }
+      }
+
+      // Highlight hovered cell
+      ctx.strokeStyle = theme.hoverStroke;
+      ctx.lineWidth = 2;
+      ctx.strokeRect(tf.ox + hoverGx * tf.cell, tf.oy + hoverGy * tf.cell, tf.cell, tf.cell);
+
+      // Subtle dashed circle noting gentle hill has L0 (walkable!)
+      ctx.setLineDash([3, 3]);
+      ctx.strokeStyle = theme.isLight ? '#15803d' : '#86efac';
+      ctx.lineWidth = 1.1;
+      ctx.beginPath();
+      ctx.arc(tf.ox + 8 * tf.cell, tf.oy + 2 * tf.cell, 1.35 * tf.cell, 0, Math.PI * 2);
+      ctx.stroke();
+      ctx.setLineDash([]);
+    }
+
+    // Panel 3: 2D CDT NavMesh
+    function drawCDT(theme) {
+      const { ctx, w, h } = setupCanvas(cvCdt);
+      ctx.fillStyle = theme.bg;
+      ctx.fillRect(0, 0, w, h);
+      const tf = get2DTransform(w, h);
+      const sx = (fx) => tf.ox + fx * tf.cell;
+      const sy = (fy) => tf.oy + fy * tf.cell;
+
+      const hoverTri = locateTri(cdt, hoverPt.x, hoverPt.y);
+
+      // Fill triangles
+      for (let ti = 0; ti < cdt.tris.length; ti++) {
+        const t = cdt.tris[ti];
+        const a = cdt.verts[t.v[0]], b = cdt.verts[t.v[1]], c = cdt.verts[t.v[2]];
+        ctx.beginPath();
+        ctx.moveTo(sx(a.fx), sy(a.fy));
+        ctx.lineTo(sx(b.fx), sy(b.fy));
+        ctx.lineTo(sx(c.fx), sy(c.fy));
+        ctx.closePath();
+
+        if (t.tag === 'cliff') ctx.fillStyle = theme.cliffFill;
+        else if (t.tag === 'building') ctx.fillStyle = theme.bldgFill;
+        else ctx.fillStyle = ti === hoverTri ? 'rgba(56,189,248,0.45)' : theme.walkTriFill;
+        ctx.fill();
+
+        // Non-constrained internal Delaunay edges (thin)
+        ctx.strokeStyle = theme.walkTriStroke;
+        ctx.lineWidth = 0.9;
+        ctx.stroke();
+      }
+
+      // Draw Constrained Edges (约束标志位) thick red / purple!
+      for (let ti = 0; ti < cdt.tris.length; ti++) {
+        const t = cdt.tris[ti];
+        for (let e = 0; e < 3; e++) {
+          if (!t.c[e]) continue;
+          const a = cdt.verts[t.v[e]], b = cdt.verts[t.v[(e + 1) % 3]];
+          // Outer map border subtle, inner obstacle walls bold red
+          const isOuter = (a.x === 0 && b.x === 0) || (a.x === N * SCALE && b.x === N * SCALE) ||
+                          (a.y === 0 && b.y === 0) || (a.y === N * SCALE && b.y === N * SCALE);
+          ctx.beginPath();
+          ctx.moveTo(sx(a.fx), sy(a.fy));
+          ctx.lineTo(sx(b.fx), sy(b.fy));
+          const isBldgEdge = t.tag === 'building' || (t.n[e] >= 0 && cdt.tris[t.n[e]].tag === 'building');
+          ctx.strokeStyle = isOuter ? theme.muted : (isBldgEdge ? '#a855f7' : '#ef4444');
+          ctx.lineWidth = isOuter ? 1.2 : 2.2;
+          ctx.stroke();
+        }
+      }
+
+      // Vertices dots
+      for (const v of cdt.verts) {
+        ctx.beginPath();
+        ctx.arc(sx(v.fx), sy(v.fy), 2.1, 0, Math.PI * 2);
+        ctx.fillStyle = theme.text;
+        ctx.fill();
+      }
+
+      // Highlight hovered triangle outline
+      if (hoverTri >= 0) {
+        const t = cdt.tris[hoverTri];
+        const a = cdt.verts[t.v[0]], b = cdt.verts[t.v[1]], c = cdt.verts[t.v[2]];
+        ctx.beginPath();
+        ctx.moveTo(sx(a.fx), sy(a.fy));
+        ctx.lineTo(sx(b.fx), sy(b.fy));
+        ctx.lineTo(sx(c.fx), sy(c.fy));
+        ctx.closePath();
+        ctx.strokeStyle = theme.hoverStroke;
+        ctx.lineWidth = 2;
+        ctx.stroke();
+      }
+
+      // 2D Funnel smooth path
+      if (showPath) {
+        const path = getSamplePath();
+        ctx.beginPath();
+        path.forEach(([x, y], i) => {
+          if (i === 0) ctx.moveTo(sx(x), sy(y));
+          else ctx.lineTo(sx(x), sy(y));
+        });
+        ctx.strokeStyle = theme.pathColor;
+        ctx.lineWidth = 2.4;
+        ctx.stroke();
+        // Start & Goal markers
+        const [sx0, sy0] = path[0];
+        const [gx0, gy0] = path[path.length - 1];
+        for (const [px, py, col] of [[sx0, sy0, '#22c55e'], [gx0, gy0, '#38bdf8']]) {
+          ctx.beginPath();
+          ctx.arc(sx(px), sy(py), 4, 0, Math.PI * 2);
+          ctx.fillStyle = col;
+          ctx.fill();
+          ctx.strokeStyle = '#0f172a';
+          ctx.lineWidth = 1.2;
+          ctx.stroke();
+        }
+      }
+
+      const walkCount = cdt.tris.filter((t) => t.tag === 'walk').length;
+      cdtCountEl.textContent = `${walkCount} 可走 / 共 ${cdt.tris.length} 三角`;
+    }
+
+    function updateInspector() {
+      const gx = Math.floor(Math.min(N - 0.01, Math.max(0, hoverPt.x)));
+      const gy = Math.floor(Math.min(N - 0.01, Math.max(0, hoverPt.y)));
+      const cell = getCellInfo(gx, gy);
+      const zVals = [
+        vHeight[gy][gx],
+        vHeight[gy][gx + 1],
+        vHeight[gy + 1][gx + 1],
+        vHeight[gy + 1][gx],
+      ].map((z) => z.toFixed(1));
+      const triIdx = locateTri(cdt, hoverPt.x, hoverPt.y);
+      const triTag = triIdx >= 0 ? cdt.tris[triIdx].tag : '—';
+      const tagCn = triTag === 'walk' ? '1:可走' : (triTag === 'building' ? '2:建筑阻挡' : '0:悬崖不可走');
+      inspectorEl.textContent =
+        `格(${gx},${gy}) | 4角z=[${zVals.join(',')}] | Grid:${cell.label} L${cell.cliff} | CDT:#${triIdx}(${tagCn})`;
+    }
+
+    function renderAll() {
+      const theme = getTheme();
+      drawHeightmap(theme);
+      drawGrid(theme);
+      drawCDT(theme);
+      updateInspector();
+    }
+
+    // Mouse hover sync on Grid & CDT canvases
+    function attachHover(cv) {
+      cv.addEventListener('mousemove', (e) => {
+        const rect = cv.getBoundingClientRect();
+        const tf = get2DTransform(rect.width, rect.height);
+        const fx = (e.clientX - rect.left - tf.ox) / tf.cell;
+        const fy = (e.clientY - rect.top - tf.oy) / tf.cell;
+        if (fx >= 0 && fx <= N && fy >= 0 && fy <= N) {
+          hoverPt = { x: fx, y: fy };
+          renderAll();
+        }
+      });
+    }
+    attachHover(cvGrid);
+    attachHover(cvCdt);
+
+    // Button toggles
+    const btnBuilding = document.getElementById('btnBuilding');
+    const btnPath = document.getElementById('btnPath');
+    function syncBtnStyle() {
+      btnBuilding.style.borderColor = showBuilding ? 'var(--primary)' : 'var(--card-border)';
+      btnBuilding.textContent = showBuilding ? '✓ 已叠加 2×2 切角建筑 (navMesh1)' : '+ 叠加 2×2 切角建筑 (navMesh1)';
+      btnPath.style.borderColor = showPath ? 'var(--primary)' : 'var(--card-border)';
+      btnPath.textContent = showPath ? '✓ 显示 2D 寻路 → 2.5D 贴地' : '显示 2D 寻路 → 2.5D 贴地';
+    }
+    btnBuilding.addEventListener('click', () => {
+      showBuilding = !showBuilding;
+      cdt = buildCDT();
+      syncBtnStyle();
+      renderAll();
+    });
+    btnPath.addEventListener('click', () => {
+      showPath = !showPath;
+      syncBtnStyle();
+      renderAll();
+    });
+
+    syncBtnStyle();
+    window.addEventListener('resize', renderAll);
+    window.addEventListener('themechange', renderAll);
+    renderAll();
+  
+    document.getElementById("themeToggle")?.addEventListener("click", () => {
+      document.documentElement.classList.toggle("light");
+      window.dispatchEvent(new Event("themechange"));
+    });
+  </script>
+</body>
+</html>
